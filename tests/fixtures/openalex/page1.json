@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "count": 2,
+  "next_cursor": "CURSOR2"
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4406018315",
+   "doi": "https://doi.org/10.1007/978-3-031-71518-1_57",
+   "title": "TinyML Acceleration with MAX78000",
+   "display_name": "TinyML Acceleration with MAX78000",
+   "publication_date": "2025-01-03",
+   "publication_year": 2025,
+   "ids": {
+    "openalex": "https://openalex.org/W4406018315",
+    "doi": "https://doi.org/10.1007/978-3-031-71518-1_57"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ali Dabbous"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I83816512",
+       "display_name": "University of Genoa",
+       "ror": "https://ror.org/0107c5v14",
+       "country_code": "IT"
+      }
+     ]
+    },
+    {
+     "author": {
+      "display_name": "Luca Lazzaroni"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I83816512",
+       "display_name": "University of Genoa",
+       "ror": "https://ror.org/0107c5v14",
+       "country_code": "IT"
+      }
+     ]
+    },
+    {
+     "author": {
+      "display_name": "Francesco Bellotti"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I83816512",
+       "display_name": "University of Genoa",
+       "ror": "https://ror.org/0107c5v14",
+       "country_code": "IT"
+      }
+     ]
+    }
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0
+    ],
+    "deploy": [
+     1
+    ],
+    "a": [
+     2
+    ],
+    "CNN": [
+     3
+    ],
+    "on": [
+     4
+    ],
+    "MAX78000.": [
+     5
+    ]
+   },
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1007/978-3-031-71518-1_57",
+    "pdf_url": null,
+    "source": {
+     "display_name": "Lecture notes in electrical engineering"
+    }
+   },
+   "locations": [
+    {
+     "landing_page_url": "https://doi.org/10.1007/978-3-031-71518-1_57",
+     "pdf_url": null,
+     "source": {
+      "display_name": "Lecture notes in electrical engineering"
+     }
+    },
+    {
+     "landing_page_url": "https://hdl.handle.net/11567/1239055",
+     "pdf_url": null,
+     "source": {
+      "display_name": "CINECA IRIS Institutial Research Information System (University of Genoa)"
+     }
+    }
+   ],
+   "type": "conference-paper"
+  }
+ ]
+}

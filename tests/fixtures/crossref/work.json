@@ -1,0 +1,1 @@
+{"status": "ok", "message-type": "work", "message": {"DOI": "10.1000/test.1", "title": ["A test"], "abstract": "<jats:title>Abstract</jats:title><jats:p>We quantize a CNN to 4 bits and run it on a <jats:italic>GAP9</jats:italic> MCU.</jats:p>"}}

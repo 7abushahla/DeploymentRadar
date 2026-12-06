@@ -1,0 +1,71 @@
+{
+ "id": "https://openalex.org/W4408047675",
+ "doi": "https://doi.org/10.48550/arxiv.2612.00001",
+ "title": "Embedded Artificial Intelligence for IoT Applications Using the MAX78000",
+ "display_name": "Embedded Artificial Intelligence for IoT Applications Using the MAX78000",
+ "publication_date": "2025-01-01",
+ "publication_year": 2025,
+ "ids": {
+  "openalex": "https://openalex.org/W999",
+  "doi": "https://doi.org/10.48550/arxiv.2612.00001"
+ },
+ "authorships": [
+  {
+   "author": {
+    "display_name": "Martina Balbi"
+   },
+   "institutions": [
+    {
+     "id": "https://openalex.org/I117023288",
+     "display_name": "Analog Devices (United States)",
+     "ror": "https://ror.org/01545pm61",
+     "country_code": "US"
+    }
+   ]
+  },
+  {
+   "author": {
+    "display_name": "Lance Doherty"
+   },
+   "institutions": [
+    {
+     "id": "https://openalex.org/I117023288",
+     "display_name": "Analog Devices (United States)",
+     "ror": "https://ror.org/01545pm61",
+     "country_code": "US"
+    }
+   ]
+  },
+  {
+   "author": {
+    "display_name": "Thomas Watteyne"
+   },
+   "institutions": [
+    {
+     "id": "https://openalex.org/I117023288",
+     "display_name": "Analog Devices (United States)",
+     "ror": "https://ror.org/01545pm61",
+     "country_code": "US"
+    }
+   ]
+  }
+ ],
+ "abstract_inverted_index": null,
+ "primary_location": {
+  "landing_page_url": "https://arxiv.org/abs/2612.00001",
+  "pdf_url": "https://arxiv.org/pdf/2612.00001",
+  "source": {
+   "display_name": "arXiv (Cornell University)"
+  }
+ },
+ "locations": [
+  {
+   "landing_page_url": "https://arxiv.org/abs/2612.00001",
+   "pdf_url": "https://arxiv.org/pdf/2612.00001",
+   "source": {
+    "display_name": "arXiv (Cornell University)"
+   }
+  }
+ ],
+ "type": "article"
+}

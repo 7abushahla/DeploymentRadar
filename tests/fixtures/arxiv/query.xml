@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/NnOHsXaC1zM/YKDjuCUKl57Wqyc</id>
+  <title>arXiv Query: search_query=cat:cs.AR&amp;id_list=&amp;start=0&amp;max_results=2</title>
+  <updated>2026-12-06T09:29:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.AR&amp;start=0&amp;max_results=2&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>2</opensearch:itemsPerPage>
+  <opensearch:totalResults>9884</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.06132v1</id>
+    <title>Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs</title>
+    <updated>2026-12-03T17:35:11Z</updated>
+    <link href="https://arxiv.org/abs/2612.06132v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.06132v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support. Consequently, optimizations tuned for one GPU are often suboptimal, or even counterproductive, on another. This problem is compounded by aggressive kernel fusion, which produces diverse call shapes that favor different execution strategies. To address these challenges, we present Celeritas, a code-generation framework that specializes CKKS kernels to the target GPU and fused kernel shape. Guided by an architectural analysis of FHE bottlenecks, Celeritas adapts algorithms and implementations to each GPU's limiting resource, tailoring traffic- or instruction-reducing optimizations to the target GPU's hardware balance. Additionally, Celeritas leverages Tensor Cores in various formats, and implements kernel variants that specialize work mapping and tiling strategies to kernel dimensions. On the NVIDIA B300 GPU, Celeritas runs CKKS bootstrapping in 6.6 ms, 2.0x faster than Cerium, and in 3.8 ms with multi-GPU scaling. Applications run 1.8-2.2x faster: on eight B300s, ResNet-50 classifies an encrypted ImageNet image in 0.89 s, encrypted BERT-Base runs in 4.5 s, and Llama3-8B prefill runs in 22 s. Celeritas on a next-generation VR200 GPU bootstraps in 4.4 ms, and four VR200s roughly match the speed of eight B300s.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T17:35:11Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Siddharth Jayashankar</name>
+    </author>
+    <author>
+      <name>Michael B. Sullivan</name>
+    </author>
+    <author>
+      <name>Simon Langowski</name>
+    </author>
+    <author>
+      <name>Wenting Zheng</name>
+    </author>
+    <author>
+      <name>Dimitrios Skarlatos</name>
+    </author>
+    <author>
+      <name>Christos Kozyrakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.05937v1</id>
+    <title>Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC</title>
+    <updated>2026-12-03T15:40:43Z</updated>
+    <link href="https://arxiv.org/abs/2612.05937v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.05937v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs.
+  However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly, quantum resource estimation hinges on broad assumptions about logical cycle times without modeling the classical compute needed to meet these cycle times.
+  To address these gaps, we introduce an open-source, end-to-end framework for compiling and simulating FTQC program execution. Our framework takes physical circuits describing fault-tolerant logical primitives and uses an LLVM-based compiler to lower them into executable RISC-V assembly with vector quantum instructions that directly encode the SIMD structure of FTQC primitives. Over several optimization passes, our compiler reduces program size up to 41$\times$ relative to a scalar ISA encoding. Our simulator extends gem5's RISC-V CPU model and adds a parameterized quantum controller model to simulate the new quantum instructions and fine-grained host-controller interactions cycle by cycle. We perform extensive design space explorations (DSEs) over $&gt;$30,000 simulations, reducing our vector architecture's execution time up to 5.47$\times$ via iterative fine-tuning. The vector architecture speeds up execution by up to 128$\times$ relative to a DSE-optimized scalar baseline. Overall, our framework enables low-cost DSE and compiler-architecture co-design, while our results position vectorization as a powerful enabler of scalable FTQC execution.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-03T15:40:43Z</published>
+    <arxiv:comment>14 pages, 14 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Alexander Knapen</name>
+    </author>
+    <author>
+      <name>Yuewen Hou</name>
+    </author>
+    <author>
+      <name>Michael J. Keiser</name>
+    </author>
+    <author>
+      <name>Chad Rigetti</name>
+    </author>
+    <author>
+      <name>Gokul Subramanian Ravi</name>
+    </author>
+  </entry>
+</feed>

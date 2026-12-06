@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "count": 2,
+  "next_cursor": null
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4408047675",
+   "doi": "https://doi.org/10.1109/access.2025.3546557",
+   "title": "Embedded Artificial Intelligence for IoT Applications Using the MAX78000",
+   "display_name": "Embedded Artificial Intelligence for IoT Applications Using the MAX78000",
+   "publication_date": "2025-01-01",
+   "publication_year": 2025,
+   "ids": {
+    "openalex": "https://openalex.org/W4408047675",
+    "doi": "https://doi.org/10.1109/access.2025.3546557"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Martina Balbi"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I117023288",
+       "display_name": "Analog Devices (United States)",
+       "ror": "https://ror.org/01545pm61",
+       "country_code": "US"
+      }
+     ]
+    },
+    {
+     "author": {
+      "display_name": "Lance Doherty"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I117023288",
+       "display_name": "Analog Devices (United States)",
+       "ror": "https://ror.org/01545pm61",
+       "country_code": "US"
+      }
+     ]
+    },
+    {
+     "author": {
+      "display_name": "Thomas Watteyne"
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I117023288",
+       "display_name": "Analog Devices (United States)",
+       "ror": "https://ror.org/01545pm61",
+       "country_code": "US"
+      }
+     ]
+    }
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0
+    ],
+    "deploy": [
+     1
+    ],
+    "a": [
+     2
+    ],
+    "CNN": [
+     3
+    ],
+    "on": [
+     4
+    ],
+    "MAX78000.": [
+     5
+    ]
+   },
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1109/access.2025.3546557",
+    "pdf_url": null,
+    "source": {
+     "display_name": "IEEE Access"
+    }
+   },
+   "locations": [
+    {
+     "landing_page_url": "https://doi.org/10.1109/access.2025.3546557",
+     "pdf_url": null,
+     "source": {
+      "display_name": "IEEE Access"
+     }
+    },
+    {
+     "landing_page_url": "https://inria.hal.science/hal-04982025",
+     "pdf_url": "https://inria.hal.science/hal-04982025v1/file/Embedded_Artificial_Intelligence_for_IoT_Applications_using_the_MAX78000_version_HAL.pdf",
+     "source": {
+      "display_name": "HAL"
+     }
+    },
+    {
+     "landing_page_url": "https://doaj.org/article/0b1e99f6485f4d21a609b2bcaaf40462",
+     "pdf_url": null,
+     "source": {
+      "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)"
+     }
+    }
+   ],
+   "type": "article"
+  }
+ ]
+}

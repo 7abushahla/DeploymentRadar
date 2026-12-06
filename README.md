@@ -20,6 +20,7 @@ Tests never touch the network and never call a model.
 ## Environment
 
 - `RADAR_CONTACT_EMAIL` (optional): contact address sent to OpenAlex's polite pool. Never commit it.
+- `OPENALEX_API_KEY` (recommended): free OpenAlex key with its own daily budget (https://openalex.org/settings/api). Never commit it.
 - `RADAR_MODEL_BACKEND`: `cli` (default, Claude Code in print mode with a subscription token) or `api`
   (`ANTHROPIC_API_KEY`).
 
