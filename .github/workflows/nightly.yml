@@ -1,7 +1,7 @@
 name: nightly
 on:
-  schedule:
-    - cron: "0 22 * * *"   # 02:00 in the UAE
+  # The schedule is off until the owner completes the one-time setup in docs/operations.md.
+  # Re-enable with:  schedule: [{cron: "0 22 * * *"}]   (02:00 in the UAE)
   workflow_dispatch:
     inputs:
       cap:
