@@ -82,3 +82,9 @@ def test_execution_level_accuracy_over_in_scope_gold(reg):
 def test_items_missing_from_predictions_are_excluded(reg):
     s = score([], [_gold("a", platforms=[("GAP9", "gap9", "deployed-on")])], reg)
     assert s["items"] == 0 and s["platform_role"]["fn"] == 0
+
+
+def test_deployed_on_field_ignores_baselines(reg):
+    s = score([_pred("a", platforms=[("GAP9", "gap9", "deployed-on"), ("Loihi 2", "loihi-2", "compared-against")])],
+              [_gold("a", platforms=[("GAP9", "gap9", "deployed-on")])], reg)
+    assert s["deployed_on"]["f1"] == 1.0 and s["platform_role"]["fp"] == 1

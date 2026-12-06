@@ -28,9 +28,10 @@ def _ancestors(registry: Registry, key: str) -> list[str]:
         return []
 
 
-def _match_platforms(pred: list[dict], gold: list[dict], registry: Registry) -> tuple[int, int, int]:
-    gold_pairs = [(_key(g), g["role"]) for g in gold if g["role"] in SCORED_ROLES]
-    pred_pairs = [(_key(p), p["role"]) for p in pred if p["role"] in SCORED_ROLES]
+def _match_platforms(pred: list[dict], gold: list[dict], registry: Registry,
+                     roles: tuple[str, ...] = SCORED_ROLES) -> tuple[int, int, int]:
+    gold_pairs = [(_key(g), g["role"]) for g in gold if g["role"] in roles]
+    pred_pairs = [(_key(p), p["role"]) for p in pred if p["role"] in roles]
     gold_pairs, pred_pairs = list(dict.fromkeys(gold_pairs)), list(dict.fromkeys(pred_pairs))
     unmatched = list(gold_pairs)
     tp = 0
@@ -66,7 +67,7 @@ def _match_set(pred: set[str], gold: set[str]) -> tuple[int, int, int]:
 
 def score(preds: list[dict], golds: list[dict], registry: Registry) -> dict:
     by_id = {p["item_id"]: p for p in preds}
-    totals = {f: [0, 0, 0, 0] for f in ("platform_role", "application", "precision", "toolchain")}
+    totals = {f: [0, 0, 0, 0] for f in ("platform_role", "deployed_on", "application", "precision", "toolchain")}
     scope = [0, 0, 0]
     level_hits = level_n = 0
     items = untagged = 0
@@ -82,6 +83,7 @@ def score(preds: list[dict], golds: list[dict], registry: Registry) -> dict:
         t = tags or {}
         fields = {
             "platform_role": (exp.get("platforms"), None),
+            "deployed_on": (exp.get("platforms"), None),
             "application": (exp.get("applications"), {_key(a) for a in t.get("applications", [])}),
             "precision": (exp.get("precision"), set(t.get("precision", []))),
             "toolchain": (exp.get("toolchains"), {_key(a) for a in t.get("toolchains", [])}),
@@ -91,6 +93,8 @@ def score(preds: list[dict], golds: list[dict], registry: Registry) -> dict:
                 continue
             if field == "platform_role":
                 tp, fp, fn = _match_platforms(t.get("platforms", []), gold_value, registry)
+            elif field == "deployed_on":
+                tp, fp, fn = _match_platforms(t.get("platforms", []), gold_value, registry, ("deployed-on",))
             elif field == "precision":
                 tp, fp, fn = _match_set(pred_set, set(gold_value))
             else:

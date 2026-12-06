@@ -8,7 +8,9 @@ Measured on 6 December 2026. The tables below are generated from `eval/results/`
    platform-with-role F1 0.59 on abstracts. Full text, which only arXiv papers have, reaches 0.47. The gate is 0.85.
    Application F1 is 0.63 on abstracts and 0.67 on full text, against a gate of 0.80.
 2. **On the measure the shares use, the gap is smaller.** Counting only `deployed-on` platforms, abstracts reach F1
-   0.62 (precision 0.77, recall 0.52) and full text 0.70 (precision 0.61, recall 0.83).
+   0.62 (precision 0.77, recall 0.52) and full text 0.70 (precision 0.61, recall 0.83). After the match-only aliases
+   of recommendation 4 (ODIN, MorphIC, SpiNN-5, Jetson TX2 and others), rescored without new model calls: abstracts
+   0.65 (precision 0.81, recall 0.54), full text 0.83 (precision 0.76, recall 0.92).
 3. **The tagger misses almost nothing it can see.** On abstracts, every missed platform is absent from the text the
    tagger received. In 28 cases the abstract does not name the board, and in 15 there is no abstract. The limit is
    the input, not the reading.
@@ -47,6 +49,12 @@ Measured on 6 December 2026. The tables below are generated from `eval/results/`
 6. **Keep the trend panels locked** (`PUBLISH_TRENDS = False`). The feeds, the paper pages and the corrections stay
    live, since every item there is marked machine-tagged.
 
+
+## Decisions (author, 6 December 2026)
+
+All six recommendations approved. The gate now measures deployed-on F1 and application F1 (`config.GATE`). The match-only
+aliases are in the registry. The nightly run tags from full text where it exists. The 37 disputed labels are in
+`eval/gold/DISPUTES.md` for the author's verdict. The backfill is on hold and the trend panels stay locked.
 
 ## 1. Volume
 
@@ -92,21 +100,21 @@ arXiv query: `(abs:microcontroller OR abs:tinyml OR abs:neuromorphic OR abs:"edg
 
 ## 2. Tagger quality
 
-| Set | Input | Model | Items | Untagged | Platform-role F1 | Application F1 | Precision F1 | Toolchain F1 | In-scope P / R | Execution level acc. | Gate |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| gold | abstract | claude-haiku-5-5 | 113 | 0 | 0.52 | 0.56 | 0.29 | 0.11 | 0.78 / 0.97 | 0.57 | failed (platform role 0.52 < 0.85; application 0.56 < 0.80) |
-| gold | abstract | claude-haiku-5-5 | 113 | 0 | 0.57 | 0.59 | 0.34 | 0.11 | 0.95 / 0.88 | 0.53 | failed (platform role 0.57 < 0.85; application 0.59 < 0.80) |
-| gold | abstract | claude-sonnet-5-5 | 113 | 0 | 0.49 | 0.62 | 0.50 | 0.11 | 0.81 / 0.97 | 0.53 | failed (platform role 0.49 < 0.85; application 0.62 < 0.80) |
-| gold | abstract | claude-sonnet-5-5 | 113 | 0 | 0.59 | 0.63 | 0.50 | 0.11 | 0.94 / 0.91 | 0.53 | failed (platform role 0.59 < 0.85; application 0.63 < 0.80) |
-| gold | fulltext | claude-haiku-5-5 | 43 | 0 | 0.42 | 0.62 | 0.67 | 0.83 | 0.63 / 1.00 | 0.89 | failed (platform role 0.42 < 0.85; application 0.62 < 0.80) |
-| gold | fulltext | claude-sonnet-5-5 | 43 | 0 | 0.37 | 0.67 | 0.57 | 0.67 | 0.61 / 1.00 | 0.95 | failed (platform role 0.37 < 0.85; application 0.67 < 0.80) |
-| gold | fulltext | claude-sonnet-5-5 | 43 | 0 | 0.47 | 0.67 | 0.67 | 0.67 | 0.90 / 1.00 | 0.95 | failed (platform role 0.47 < 0.85; application 0.67 < 0.80) |
-| stream | abstract | claude-haiku-5-5 | 100 | 0 | 0.25 | 0.62 | 0.00 | 0.00 | 0.35 / 1.00 | 0.86 | failed (platform role 0.25 < 0.85; application 0.62 < 0.80) |
-| stream | abstract | claude-haiku-5-5 | 100 | 0 | 0.33 | 0.50 | 0.00 | 0.00 | 0.50 / 0.71 | 0.57 | failed (platform role 0.33 < 0.85; application 0.50 < 0.80) |
-| stream | abstract | claude-sonnet-5-5 | 100 | 0 | 0.21 | 0.67 | 1.00 | 0.00 | 0.64 / 1.00 | 0.86 | failed (platform role 0.21 < 0.85; application 0.67 < 0.80) |
-| stream | abstract | claude-sonnet-5-5 | 100 | 0 | 0.67 | 0.73 | 1.00 | 0.00 | 0.57 / 0.57 | 0.57 | failed (platform role 0.67 < 0.85; application 0.73 < 0.80) |
+| Set | Input | Model | Prompt | Items | Untagged | Deployed-on F1 | Platform-role F1 | Application F1 | Precision F1 | Toolchain F1 | In-scope P / R | Execution level acc. | Gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| gold | abstract | claude-haiku-5-5 | 1 | 113 | 0 | n/a | 0.52 | 0.56 | 0.29 | 0.11 | 0.78 / 0.97 | 0.57 | not measured (deployed-on) |
+| gold | abstract | claude-haiku-5-5 | 2 | 113 | 0 | 0.64 | 0.61 | 0.59 | 0.34 | 0.11 | 0.95 / 0.88 | 0.53 | failed (deployed-on 0.64 < 0.85; application 0.59 < 0.80) |
+| gold | abstract | claude-sonnet-5-5 | 1 | 113 | 0 | n/a | 0.49 | 0.62 | 0.50 | 0.11 | 0.81 / 0.97 | 0.53 | not measured (deployed-on) |
+| gold | abstract | claude-sonnet-5-5 | 2 | 113 | 0 | 0.65 | 0.62 | 0.63 | 0.50 | 0.11 | 0.94 / 0.91 | 0.53 | failed (deployed-on 0.65 < 0.85; application 0.63 < 0.80) |
+| gold | fulltext | claude-haiku-5-5 | 1 | 43 | 0 | n/a | 0.42 | 0.62 | 0.67 | 0.83 | 0.63 / 1.00 | 0.89 | not measured (deployed-on) |
+| gold | fulltext | claude-sonnet-5-5 | 1 | 43 | 0 | n/a | 0.37 | 0.67 | 0.57 | 0.67 | 0.61 / 1.00 | 0.95 | not measured (deployed-on) |
+| gold | fulltext | claude-sonnet-5-5 | 2 | 43 | 0 | 0.83 | 0.53 | 0.67 | 0.67 | 0.67 | 0.90 / 1.00 | 0.95 | failed (deployed-on 0.83 < 0.85; application 0.67 < 0.80) |
+| stream | abstract | claude-haiku-5-5 | 1 | 100 | 0 | n/a | 0.25 | 0.62 | 0.00 | 0.00 | 0.35 / 1.00 | 0.86 | not measured (deployed-on) |
+| stream | abstract | claude-haiku-5-5 | 2 | 100 | 0 | 0.36 | 0.33 | 0.50 | 0.00 | 0.00 | 0.50 / 0.71 | 0.57 | failed (deployed-on 0.36 < 0.85; application 0.50 < 0.80) |
+| stream | abstract | claude-sonnet-5-5 | 1 | 100 | 0 | n/a | 0.21 | 0.67 | 1.00 | 0.00 | 0.64 / 1.00 | 0.86 | not measured (deployed-on) |
+| stream | abstract | claude-sonnet-5-5 | 2 | 100 | 0 | 0.67 | 0.67 | 0.73 | 1.00 | 0.00 | 0.57 / 0.57 | 0.57 | failed (deployed-on 0.67 < 0.85; application 0.73 < 0.80) |
 
-Gate: platform-role F1 >= 0.85 and application F1 >= 0.80. Full text is scored only on items with an arXiv version.
+Gate: deployed-on F1 >= 0.85 and application F1 >= 0.80. Full text is scored only on items with an arXiv version.
 
 ## 3. What abstracts miss
 
@@ -114,8 +122,8 @@ Platform-role recall (share of gold platform roles found).
 
 | Model | Abstract | Full text |
 |---|---|---|
-| claude-haiku-5-5 | 0.48 | 0.77 |
-| claude-sonnet-5-5 | 0.52 | 0.81 |
+| claude-haiku-5-5 | 0.52 | 0.77 |
+| claude-sonnet-5-5 | 0.54 | 0.88 |
 
 ## 4. Affiliation coverage of fresh arXiv-only preprints
 
@@ -167,4 +175,3 @@ At a nightly budget of 2,000,000 tokens, a weekly flow of 91 items and 78755 bac
 
 - No configuration passes the gate yet. Before the backfill, revise the prompt, use full text, or use the stronger model, then rerun the gold set.
 - Go or no-go for the backfill is the author's decision on this report.
-

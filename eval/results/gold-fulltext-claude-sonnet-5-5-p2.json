@@ -194,7 +194,7 @@
       "name": "eIQ Neutron NPU",
       "role": "deployed-on",
       "evidence": "using its eIQ Neutron NPU accelerator",
-      "entity_id": null
+      "entity_id": "nxp-mcxn94"
      },
      {
       "name": "Cortex-M33",
@@ -336,7 +336,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "SpiNNaker",
@@ -348,13 +348,13 @@
       "name": "SpiNN3",
       "role": "deployed-on",
       "evidence": "The smaller SpiNN3 system is composed of four chips",
-      "entity_id": null
+      "entity_id": "spinnaker"
      },
      {
       "name": "SpiNN5",
       "role": "deployed-on",
       "evidence": "the larger SpiNN5 board consists of 48 chips",
-      "entity_id": null
+      "entity_id": "spinnaker"
      },
      {
       "name": "Loihi",
@@ -378,7 +378,7 @@
       "name": "DYNAPs",
       "role": "mentioned",
       "evidence": "BrainScaleS [ 22 ], DYNAPs [ 15 ], Loihi [ 5 ]",
-      "entity_id": null
+      "entity_id": "dynap-se"
      }
     ],
     "applications": [
@@ -953,7 +953,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "compared it to NVIDIA's Jetson Xavier edge AI platform",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      },
      {
       "name": "Jetson Nano",
@@ -1895,7 +1895,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -1960,7 +1960,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "NVIDIA® / Pascal 256 CUDA cores @ 1300 MHz / Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -2022,7 +2022,7 @@
       "name": "SYNS61210",
       "role": "deployed-on",
       "evidence": "Xylo Audio 2 (SYNS61210) Neuromorphic processor device",
-      "entity_id": null
+      "entity_id": "xylo"
      },
      {
       "name": "Loihi",
@@ -2046,7 +2046,7 @@
       "name": "MOVIDIUS",
       "role": "compared-against",
       "evidence": "MOVIDIUS [ 1 ] 210 647 437 1.5 2.2",
-      "entity_id": null
+      "entity_id": "intel-movidius"
      }
     ],
     "applications": [
@@ -2170,7 +2170,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "ODIN neuromorphic processor was fabricated in ST Microelectronics 28-nm fully-depleted silicon-on-insulator (FDSOI) CMOS process",
-      "entity_id": null
+      "entity_id": "odin-asic"
      },
      {
       "name": "Loihi",
@@ -2194,13 +2194,13 @@
       "name": "DYNAPs",
       "role": "compared-against",
       "evidence": "ROLLS [ 23 ] and DYNAPs [ 24 ]",
-      "entity_id": null
+      "entity_id": "dynap-se"
      },
      {
       "name": "ROLLS",
       "role": "compared-against",
       "evidence": "ROLLS [ 23 ] and DYNAPs [ 24 ]",
-      "entity_id": null
+      "entity_id": "rolls"
      },
      {
       "name": "BrainScaleS",
@@ -2253,7 +2253,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "MorphIC was prototyped in the UMC 8-metal 65-nm low-power (LP) CMOS process.",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      },
      {
       "name": "TrueNorth",
@@ -2602,12 +2602,21 @@
   "items": 43,
   "untagged": 0,
   "platform_role": {
-   "tp": 21,
-   "fp": 43,
-   "fn": 5,
-   "p": 0.328125,
-   "r": 0.8076923076923077,
-   "f1": 0.46666666666666673,
+   "tp": 23,
+   "fp": 37,
+   "fn": 3,
+   "p": 0.38333333333333336,
+   "r": 0.8846153846153846,
+   "f1": 0.5348837209302326,
+   "n": 43
+  },
+  "deployed_on": {
+   "tp": 22,
+   "fp": 7,
+   "fn": 2,
+   "p": 0.7586206896551724,
+   "r": 0.9166666666666666,
+   "f1": 0.830188679245283,
    "n": 43
   },
   "application": {
@@ -2656,30 +2665,18 @@
  },
  "unresolved": {
   "platforms": {
-   "DYNAPs": 2,
    "LoAS": 2,
-   "Jetson TX2": 2,
    "NDP100": 1,
    "VEGA": 1,
-   "eIQ Neutron NPU": 1,
-   "Spikey": 1,
-   "SpiNN3": 1,
-   "SpiNN5": 1,
    "Braindrop": 1,
    "NeuroFlex": 1,
    "SparTen": 1,
-   "Jetson Xavier": 1,
    "SwiftTron": 1,
    "Cortex-A78AE": 1,
    "SCAMP5": 1,
    "Spoon": 1,
-   "SYNS61210": 1,
    "Jetson": 1,
-   "MOVIDIUS": 1,
    "Lakemont x86 CPUs": 1,
-   "ODIN": 1,
-   "ROLLS": 1,
-   "MorphIC": 1,
    "APEX": 1,
    "Cortex-A53": 1,
    "CV32E40X": 1,
@@ -2718,5 +2715,5 @@
    "tactile digit classification": 1
   }
  },
- "updated": "2026-12-06T11:27:58Z"
+ "updated": "2026-12-06T11:35:33Z"
 }

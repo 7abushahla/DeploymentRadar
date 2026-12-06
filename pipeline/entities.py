@@ -26,6 +26,7 @@ class Registry:
         self._entities = entities
         self._by_norm: dict[str, str] = {}
         self._by_compact: dict[str, str | None] = {}
+        self._match_only: dict[str, str] = {}
         for eid, entity in entities.items():
             for alias in {entity["id"], entity["name"], *entity["aliases"]}:
                 norm = normalize(alias)
@@ -36,6 +37,12 @@ class Registry:
                 key = norm.replace(" ", "")
                 prior = self._by_compact.get(key, eid)
                 self._by_compact[key] = eid if prior == eid else None  # None marks an ambiguous compact form
+            for alias in entity.get("match_aliases") or []:
+                norm = normalize(alias)
+                owner = self._by_norm.get(norm) or self._match_only.get(norm)
+                if owner is not None and owner != eid:
+                    raise ValueError(f"alias {norm!r} claimed by {owner!r} and {eid!r}")
+                self._match_only[norm] = eid
 
     @classmethod
     def load(cls, directory: Path) -> "Registry":
@@ -75,6 +82,8 @@ class Registry:
         eid = self._by_norm.get(normalize(name))
         if eid is None:
             eid = self._by_compact.get(compact(name))
+        if eid is None:
+            eid = self._match_only.get(normalize(name))
         if eid is not None:
             return eid if type is None or self._entities[eid]["type"] == type else None
         found = self.find_within(name, (type,) if type else None)

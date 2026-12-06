@@ -20,7 +20,7 @@ def test_contact_email_absent_is_none(monkeypatch):
 
 
 def test_gate_values():
-    assert config.GATE == {"platform_role_f1": 0.85, "application_f1": 0.80}
+    assert config.GATE == {"deployed_on_f1": 0.85, "application_f1": 0.80}
 
 
 def test_dotenv_loads_without_overriding(tmp_path, monkeypatch):

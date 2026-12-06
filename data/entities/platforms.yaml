@@ -264,6 +264,9 @@
   parent: null
   vendor: nxp
   class: mcu-npu
+  match_aliases:
+  - eIQ Neutron NPU
+  - Neutron NPU
 - id: ti-mspm0g5187
   name: TI MSPM0G5187
   type: platform
@@ -463,7 +466,7 @@
   type: platform
   aliases:
   - Jetson Xavier NX
-  parent: null
+  parent: jetson-xavier
   vendor: nvidia
   class: other-edge
 - id: raspberry-pi-4
@@ -521,6 +524,8 @@
   parent: null
   vendor: intel
   class: neuromorphic
+  match_aliases:
+  - Lakemont
 - id: loihi-2
   name: Intel Loihi 2
   type: platform
@@ -544,6 +549,11 @@
   parent: null
   vendor: university-of-manchester
   class: neuromorphic
+  match_aliases:
+  - SpiNN3
+  - SpiNN5
+  - SpiNN-3
+  - SpiNN-5
 - id: spinnaker-2
   name: SpiNNaker2
   type: platform
@@ -584,6 +594,9 @@
   parent: null
   vendor: synsense
   class: neuromorphic
+  match_aliases:
+  - SYNS61210
+  - SYNS61201
 - id: akida
   name: BrainChip Akida (all)
   type: platform
@@ -640,6 +653,9 @@
   parent: null
   vendor: synsense
   class: neuromorphic
+  match_aliases:
+  - DYNAPs
+  - DYNAP
 - id: dynap-se2
   name: DYNAP-SE2
   type: platform
@@ -694,6 +710,8 @@
   parent: null
   vendor: null
   class: neuromorphic
+  match_aliases:
+  - ODIN
 - id: reckon-asic
   name: ReckOn ASIC
   type: platform
@@ -701,6 +719,8 @@
   parent: null
   vendor: null
   class: neuromorphic
+  match_aliases:
+  - ReckOn
 - id: morphic-asic
   name: MorphIC ASIC
   type: platform
@@ -708,6 +728,8 @@
   parent: null
   vendor: null
   class: neuromorphic
+  match_aliases:
+  - MorphIC
 - id: hiaer-spike
   name: HiAER-Spike
   type: platform
@@ -828,3 +850,51 @@
   parent: null
   vendor: null
   class: neuromorphic
+- id: jetson-xavier
+  name: NVIDIA Jetson Xavier (all)
+  type: platform
+  aliases:
+  - Jetson Xavier
+  - NVIDIA Jetson Xavier
+  - Jetson AGX Xavier
+  parent: null
+  vendor: nvidia
+  class: other-edge
+- id: jetson-tx2
+  name: NVIDIA Jetson TX2
+  type: platform
+  aliases:
+  - Jetson TX2
+  - NVIDIA Jetson TX2
+  parent: null
+  vendor: nvidia
+  class: other-edge
+- id: spikey
+  name: Spikey
+  type: platform
+  aliases: []
+  match_aliases:
+  - Spikey
+  parent: null
+  vendor: heidelberg-university
+  class: neuromorphic
+- id: rolls
+  name: ROLLS
+  type: platform
+  aliases: []
+  match_aliases:
+  - ROLLS
+  parent: null
+  vendor: null
+  class: neuromorphic
+- id: intel-movidius
+  name: Intel Movidius (Myriad)
+  type: platform
+  aliases:
+  - Movidius
+  - Intel Movidius
+  - Myriad X
+  - Neural Compute Stick
+  parent: null
+  vendor: intel
+  class: edge-npu

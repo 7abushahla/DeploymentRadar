@@ -45,7 +45,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           RADAR_MODEL_BACKEND: cli
           CAP: ${{ inputs.cap || '150' }}
-        run: uv run python -m pipeline.tag_queue --cap "$CAP" --time-budget-min 150
+        run: uv run python -m pipeline.tag_queue --cap "$CAP" --input fulltext --time-budget-min 150
       - name: Commit the data (also after a failed step)
         if: ${{ !cancelled() }}
         env:

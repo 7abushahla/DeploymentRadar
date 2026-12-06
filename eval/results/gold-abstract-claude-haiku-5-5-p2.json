@@ -1501,7 +1501,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "SpiNNaker",
@@ -2168,7 +2168,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "compared it to NVIDIA's Jetson Xavier edge AI platform",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [],
@@ -3092,7 +3092,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "our method on Loihi consumed 75 times less energy per inference as compared to DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -3373,7 +3373,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "we present ODIN, a 0.086-mm$^2$ 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS",
-      "entity_id": null
+      "entity_id": "odin-asic"
      }
     ],
     "applications": [
@@ -3419,7 +3419,7 @@
       "name": "ReckOn",
       "role": "deployed-on",
       "evidence": "We propose a 0.45-mm$^2$ spiking RNN processor enabling task-agnostic online learning over seconds",
-      "entity_id": null
+      "entity_id": "reckon-asic"
      }
     ],
     "applications": [
@@ -3502,7 +3502,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "we demonstrate MorphIC, a quad-core binary-weight digital neuromorphic processor",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      }
     ],
     "applications": [
@@ -3999,7 +3999,7 @@
       "name": "NVIDIA Jetson Xavier",
       "role": "compared-against",
       "evidence": "a comparison in terms of estimation accuracy and power efficiency between the original CNNs deployed on an NVIDIA Jetson Xavier and the SNNs is being conducted",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [
@@ -4560,12 +4560,21 @@
   "items": 113,
   "untagged": 0,
   "platform_role": {
-   "tp": 43,
-   "fp": 18,
-   "fn": 46,
-   "p": 0.7049180327868853,
-   "r": 0.48314606741573035,
-   "f1": 0.5733333333333334,
+   "tp": 46,
+   "fp": 15,
+   "fn": 43,
+   "p": 0.7540983606557377,
+   "r": 0.5168539325842697,
+   "f1": 0.6133333333333334,
+   "n": 113
+  },
+  "deployed_on": {
+   "tp": 44,
+   "fp": 9,
+   "fn": 41,
+   "p": 0.8301886792452831,
+   "r": 0.5176470588235295,
+   "f1": 0.6376811594202898,
    "n": 113
   },
   "application": {
@@ -4617,15 +4626,8 @@
    "MAX78000's CNN accelerator": 1,
    "microcontroller": 1,
    "Crazyflie": 1,
-   "Spikey": 1,
-   "Jetson Xavier": 1,
-   "Jetson TX2": 1,
-   "ODIN": 1,
-   "ReckOn": 1,
-   "MorphIC": 1,
    "μBrain": 1,
    "Arduino Due": 1,
-   "NVIDIA Jetson Xavier": 1,
    "Intel Compute Stick": 1
   },
   "toolchains": {
@@ -4661,5 +4663,5 @@
    "object tracking and path prediction": 1
   }
  },
- "updated": "2026-12-06T11:16:47Z"
+ "updated": "2026-12-06T11:35:33Z"
 }

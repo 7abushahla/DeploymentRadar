@@ -5,6 +5,7 @@ from pipeline.measure.report import gate_line, render
 
 def _scores(pr, app):
     return {"items": 10, "untagged": 0, "platform_role": {"f1": pr, "p": pr, "r": pr, "n": 10},
+            "deployed_on": {"f1": pr, "p": pr, "r": pr, "n": 10},
             "application": {"f1": app, "p": app, "r": app, "n": 8}, "precision": {"f1": None, "n": 0},
             "toolchain": {"f1": 0.5, "n": 4}, "in_scope": {"f1": 0.9, "p": 0.9, "r": 0.9, "n": 10},
             "execution_level_accuracy": 0.7}
@@ -32,3 +33,9 @@ def test_render_includes_volume_and_feeds(tmp_path):
          "entries": 5, "newest_entry": "2026-12-01"}], "with_feed": 1, "total": 1}))
     md = render(tmp_path)
     assert "| 2016 | 200 |" in md and "Vendor One" in md and "400" in md
+
+
+def test_gate_uses_deployed_on():
+    s = _scores(0.5, 0.85)
+    s["deployed_on"] = {"f1": 0.9, "p": 0.9, "r": 0.9, "n": 10}  # platform-role 0.5 no longer decides
+    assert gate_line(s) == "passed"

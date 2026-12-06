@@ -11,8 +11,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 TAG_MODEL = "claude-sonnet-5-5"
 COMPARE_MODEL = "claude-haiku-5-5"
 
-# Gate before the backfill (design, Section 8.6). The author may adjust.
-GATE = {"platform_role_f1": 0.85, "application_f1": 0.80}
+# Gate before the backfill (design, Section 8.6). Since 6 December 2026 (author) it measures deployed-on platforms,
+# which is what the shares count, instead of platform-with-role.
+GATE = {"deployed_on_f1": 0.85, "application_f1": 0.80}
 
 # Execution levels that count in the shares (design, Section 10, item 1).
 SHARE_LEVELS = ("measured-on-device", "ran-on-device-unmeasured")

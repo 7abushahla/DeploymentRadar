@@ -4,17 +4,88 @@
   "title": "Registry entity",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "type", "aliases", "parent", "vendor"],
+  "required": [
+    "id",
+    "name",
+    "type",
+    "aliases",
+    "parent",
+    "vendor"
+  ],
   "properties": {
-    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
-    "name": {"type": "string", "minLength": 1},
-    "type": {"enum": ["platform", "toolchain", "vendor", "application"]},
-    "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-    "parent": {"type": ["string", "null"]},
-    "vendor": {"type": ["string", "null"]},
-    "class": {"enum": [null, "mcu", "mcu-npu", "edge-npu", "fpga", "neuromorphic", "other-edge"]},
-    "specs": {"type": "object"}
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "platform",
+        "toolchain",
+        "vendor",
+        "application"
+      ]
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "parent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "vendor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "class": {
+      "enum": [
+        null,
+        "mcu",
+        "mcu-npu",
+        "edge-npu",
+        "fpga",
+        "neuromorphic",
+        "other-edge"
+      ]
+    },
+    "specs": {
+      "type": "object"
+    },
+    "match_aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Names matched when resolving a tagged name, never used by the keyword filter (short or common words)."
+    }
   },
-  "if": {"properties": {"type": {"const": "platform"}}},
-  "then": {"required": ["class"], "properties": {"class": {"type": "string"}}}
+  "if": {
+    "properties": {
+      "type": {
+        "const": "platform"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "class"
+    ],
+    "properties": {
+      "class": {
+        "type": "string"
+      }
+    }
+  }
 }

@@ -10,7 +10,7 @@ from pathlib import Path
 
 from pipeline.config import GATE
 
-GATE_FIELDS = (("platform_role", "platform_role_f1", "platform role"), ("application", "application_f1", "application"))
+GATE_FIELDS = (("deployed_on", "deployed_on_f1", "deployed-on"), ("application", "application_f1", "application"))
 
 
 def _f(x, digits=2) -> str:
@@ -57,18 +57,19 @@ def _volume(v: dict | None) -> list[str]:
 
 def _quality(runs: list[dict]) -> list[str]:
     out = ["## 2. Tagger quality", "",
-           "| Set | Input | Model | Items | Untagged | Platform-role F1 | Application F1 | Precision F1 | "
-           "Toolchain F1 | In-scope P / R | Execution level acc. | Gate |",
-           "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+           "| Set | Input | Model | Prompt | Items | Untagged | Deployed-on F1 | Platform-role F1 | Application F1 | "
+           "Precision F1 | Toolchain F1 | In-scope P / R | Execution level acc. | Gate |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     if not runs:
         return out + ["", "No evaluation runs yet.", ""]
     for r in sorted(runs, key=lambda r: (r["set"], r["input"], r["model"])):
         s = r["scores"]
-        out.append(f"| {r['set']} | {r['input']} | {r['model']} | {s['items']} | {s['untagged']} | "
+        out.append(f"| {r['set']} | {r['input']} | {r['model']} | {r.get('prompt_version')} | {s['items']} | "
+                   f"{s['untagged']} | {_f((s.get('deployed_on') or {}).get('f1'))} | "
                    f"{_f(s['platform_role']['f1'])} | {_f(s['application']['f1'])} | {_f(s['precision']['f1'])} | "
                    f"{_f(s['toolchain']['f1'])} | {_f(s['in_scope']['p'])} / {_f(s['in_scope']['r'])} | "
                    f"{_f(s['execution_level_accuracy'])} | {gate_line(s)} |")
-    out += ["", f"Gate: platform-role F1 >= {GATE['platform_role_f1']:.2f} and application F1 >= "
+    out += ["", f"Gate: deployed-on F1 >= {GATE['deployed_on_f1']:.2f} and application F1 >= "
                 f"{GATE['application_f1']:.2f}. Full text is scored only on items with an arXiv version.", ""]
     return out
 

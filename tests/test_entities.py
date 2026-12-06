@@ -67,3 +67,13 @@ def test_resolve_inside_is_none_when_ambiguous(reg):
 
 def test_evk_suffix_is_dropped(reg):
     assert reg.resolve("GAP9 EVK") == "gap9"
+
+
+def test_match_aliases_resolve_but_never_reach_the_filter(tmp_path):
+    from conftest import PLATFORMS, write_registry
+    from pipeline.filter import passes
+    odin = {"id": "odin-asic", "name": "ODIN ASIC", "type": "platform", "aliases": [], "match_aliases": ["ODIN"],
+            "parent": None, "vendor": None, "class": "neuromorphic"}
+    reg = Registry.load(write_registry(tmp_path / "e", platforms=PLATFORMS + [odin]))
+    assert reg.resolve("ODIN") == "odin-asic"
+    assert not passes("Odin, the Norse god", reg, []).passed

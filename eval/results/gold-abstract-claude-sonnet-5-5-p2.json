@@ -1496,7 +1496,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "SpiNNaker",
@@ -2204,7 +2204,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "compared it to NVIDIA's Jetson Xavier edge AI platform",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [],
@@ -3166,7 +3166,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "consumed 75 times less energy per inference as compared to DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -3457,7 +3457,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "we present ODIN, a 0.086-mm$^2$ 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS",
-      "entity_id": null
+      "entity_id": "odin-asic"
      }
     ],
     "applications": [
@@ -3589,7 +3589,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "we demonstrate MorphIC, a quad-core binary-weight digital neuromorphic processor",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      }
     ],
     "applications": [
@@ -4087,7 +4087,7 @@
       "name": "NVIDIA Jetson Xavier",
       "role": "compared-against",
       "evidence": "the original CNNs deployed on an NVIDIA Jetson Xavier",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [
@@ -4674,12 +4674,21 @@
   "items": 113,
   "untagged": 0,
   "platform_role": {
+   "tp": 48,
+   "fp": 18,
+   "fn": 41,
+   "p": 0.7272727272727273,
+   "r": 0.5393258426966292,
+   "f1": 0.6193548387096774,
+   "n": 113
+  },
+  "deployed_on": {
    "tp": 46,
-   "fp": 20,
-   "fn": 43,
-   "p": 0.696969696969697,
-   "r": 0.5168539325842697,
-   "f1": 0.5935483870967742,
+   "fp": 11,
+   "fn": 39,
+   "p": 0.8070175438596491,
+   "r": 0.5411764705882353,
+   "f1": 0.6478873239436619,
    "n": 113
   },
   "application": {
@@ -4729,15 +4738,9 @@
  "unresolved": {
   "platforms": {
    "Crazyflie": 1,
-   "Spikey": 1,
-   "Jetson Xavier": 1,
-   "Jetson TX2": 1,
-   "ODIN": 1,
-   "MorphIC": 1,
    "μBrain": 1,
    "Xilinx ARM-FPGA SoC": 1,
    "Arduino Due": 1,
-   "NVIDIA Jetson Xavier": 1,
    "GTX 1650": 1,
    "Intel Compute Stick": 1
   },
@@ -4772,5 +4775,5 @@
    "object tracking and path prediction": 1
   }
  },
- "updated": "2026-12-06T11:00:02Z"
+ "updated": "2026-12-06T11:35:33Z"
 }
