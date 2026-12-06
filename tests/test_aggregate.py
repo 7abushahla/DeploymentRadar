@@ -1,0 +1,79 @@
+from datetime import date
+
+import pytest
+
+from pipeline.aggregate import aggregate
+
+TODAY = date(2026, 12, 6)
+
+
+def paper(i, d, platforms=(), level="measured-on-device", in_scope=True, apps=(), precision=(), tools=()):
+    return {"id": i, "kind": "paper", "title": f"Paper {i}", "authors": [], "date": d, "url": None,
+            "ids": {"doi": None, "arxiv": None, "openalex": None}, "institutions": [], "abstract": "x",
+            "abstract_source": "arxiv", "low_confidence": False,
+            "tags": {"in_scope": in_scope, "execution_level": level,
+                     "platforms": [{"name": e, "entity_id": e, "role": r, "evidence": "x"} for e, r in platforms],
+                     "applications": [{"name": a, "entity_id": a, "evidence": "x"} for a in apps],
+                     "precision": list(precision), "toolchains": [{"name": t, "entity_id": t, "evidence": "x"} for t in tools],
+                     "method_families": [], "training_on_device": False,
+                     "measurements": {"power": False, "energy": False, "latency": False, "memory": False},
+                     "news_type": None, "companies": []},
+            "provenance": {"tagger_version": "0.1.0", "prompt_version": "1", "model": "m", "input_mode": "abstract",
+                           "tagged_at": "2026-12-06T00:00:00Z"}}
+
+
+ITEMS = {p["id"]: p for p in [
+    paper("a", "2026-11-01", [("gap9", "deployed-on")], apps=["kws"], precision=["int8"], tools=["ai8x"]),
+    paper("b", "2026-10-01", [("stm32n6", "deployed-on")], apps=["kws"], precision=["int8"]),
+    paper("c", "2026-09-01", [("loihi-2", "deployed-on")], precision=["spiking"]),
+    paper("d", "2026-08-01", [("loihi-2", "deployed-on")], level="vendor-simulator"),
+    paper("e", "2026-07-01", [("gap9", "deployed-on")], in_scope=False),
+    paper("f", "2026-06-01", [("max78000", "compared-against"), ("gap9", "deployed-on")]),
+    paper("g", "2025-06-01", [("max78000", "deployed-on")]),
+    paper("h", "2025-05-01", [("gap9", "deployed-on")]),
+]}
+
+
+def test_share_denominator_excludes_simulator_and_out_of_scope(reg):
+    agg = aggregate(ITEMS, {}, reg, TODAY)
+    assert agg["per_year_class"]["population"]["2026"] == 4  # a, b, c, f
+
+
+def test_part_rolls_up_into_family(reg):
+    rows = {r["entity_id"]: r for r in aggregate(ITEMS, {}, reg, TODAY)["leaderboard"]["rows"]}
+    assert rows["stm32n6"]["count"] == 1 and rows["stm32"]["count"] == 1 and rows["stm32"]["family"] is True
+
+
+def test_compared_against_not_counted(reg):
+    rows = {r["entity_id"]: r for r in aggregate(ITEMS, {}, reg, TODAY)["leaderboard"]["rows"]}
+    assert "max78000" not in rows  # only deployed-on in the last 12 months: g is older than 12 months
+
+
+def test_leaderboard_share_and_delta_in_points(reg):
+    rows = {r["entity_id"]: r for r in aggregate(ITEMS, {}, reg, TODAY)["leaderboard"]["rows"]}
+    assert rows["gap9"]["share"] == pytest.approx(2 / 4)      # a, f over a, b, c, f
+    assert rows["gap9"]["prev_share"] == pytest.approx(1 / 2)  # h over g, h
+    assert rows["gap9"]["delta_pts"] == pytest.approx(0.0)
+
+
+def test_override_changes_counts(reg):
+    ov = {"a": {"item_id": "a", "reviewer": "r", "checked": True, "out_of_scope": True}}
+    agg = aggregate(ITEMS, ov, reg, TODAY)
+    assert agg["per_year_class"]["population"]["2026"] == 3
+
+
+def test_empty_window_gives_null_share(reg):
+    agg = aggregate({"g": ITEMS["g"]}, {}, reg, TODAY)
+    assert agg["leaderboard"]["population"] == 0 and agg["leaderboard"]["rows"] == []
+    assert agg["toolchains"]["rows"] == [] and agg["toolchains"]["population"] == 0
+
+
+def test_heatmap_and_precision(reg):
+    agg = aggregate(ITEMS, {}, reg, TODAY)
+    assert agg["heatmap"]["counts"]["kws"]["mcu-npu"] == 2
+    assert agg["precision_by_year"]["shares"]["2026"]["int8"] == pytest.approx(2 / 4)
+
+
+def test_feed_index_lists_every_item_with_review(reg):
+    feed = aggregate(ITEMS, {}, reg, TODAY)["feed_index"]["items"]
+    assert len(feed) == 8 and feed[0]["id"] == "a" and feed[0]["review"] == "machine"
