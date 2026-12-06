@@ -106,3 +106,25 @@ def fulltext(client: httpx.Client, arxiv_id: str) -> str | None:
             return None
         raise
     return html_to_text(html) or None
+
+
+def by_id(client: httpx.Client, arxiv_id: str) -> dict | None:
+    xml = get_text(client, API, {"id_list": arxiv_id, "max_results": 1}, min_interval=MIN_INTERVAL)
+    entries = ET.fromstring(xml).findall("a:entry", NS)
+    if not entries or entries[0].find("a:published", NS) is None:
+        return None
+    return _entry_to_item(entries[0])
+
+
+def find_by_title(client: httpx.Client, title: str, min_ratio: float = 0.9) -> dict | None:
+    from difflib import SequenceMatcher
+
+    from pipeline.text import normalize
+
+    words = re.sub(r"[^\w\s-]", " ", title)
+    xml = get_text(client, API, {"search_query": f'ti:"{words}"', "max_results": 3}, min_interval=MIN_INTERVAL)
+    for entry in ET.fromstring(xml).findall("a:entry", NS):
+        item = _entry_to_item(entry)
+        if SequenceMatcher(None, normalize(title), normalize(item["title"])).ratio() >= min_ratio:
+            return item
+    return None
