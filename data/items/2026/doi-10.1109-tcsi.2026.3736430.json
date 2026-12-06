@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.1109-tcsi.2026.3736430",
+ "kind": "paper",
+ "title": "An Energy-and Area-Efficient AdEx Neuron Design Based on a Novel Area-Efficient Fast-Convergence CORDIC",
+ "authors": [
+  "Zi-Xuan Shen",
+  "Yu-Jie Li",
+  "Ji-Peng Wang",
+  "Guang-You Hong",
+  "K. Chong",
+  "Yong-Kui Yang",
+  "B. Gwee",
+  "Chao Wang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TCSI.2026.3736430",
+ "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+ "ids": {
+  "doi": "10.1109/TCSI.2026.3736430",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Bio-inspired neuron circuits are the key building blocks for many neuromorphic applications including biological neural network simulation and brain-machine interfaces, which have stringent requirements for chip size, heat dissipation, calculation latency and accuracy. It is challenging to design an energy-efficient and area-efficient neuron circuit with sufficiently high speed and accuracy to meet the application requirements of neuromorphic chips. This paper proposes a high-energy-efficiency and high-area-efficiency Adaptive Exponential (AdEx) neuron design based on a novel Area-Efficient Fast-convergence-COordinate Rotation DIgital Computer (AEF CORDIC). Firstly, the AEF CORDIC minimizes the required elementary-angle storage and reduces iterations for low-area and low-iteration exponential computation while maintaining accuracy. Secondly, a heterogeneous-operator pipeline scheduling scheme (HOPE) exploits dependency and criticality to tightly schedule adder, multiplier, and CORDIC units, significantly improving processing speed and reducing hardware overhead. Thirdly, a time-multiplexed reconfigurable architecture reuses one adder and one multiplier with an AEF-CORDIC unit, further reducing hardware overhead. FPGA implementation results show a low latency of 110 ns per Membrane Potential Update (MPU) at 100 MHz and a high energy efficiency of 6.5 nJ/MPU with 60.2% less registers and comparable LUTs, as compared to the state-of-the-art design.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,26 @@
+{
+ "id": "doi-10.11591-ijai.v15.i6.pp5788-5798",
+ "kind": "paper",
+ "title": "Magnetic resonance imaging recommendation using electromyography and medical text on edge devices",
+ "authors": [
+  "Prashant Ronad",
+  "Eshaan Mathur",
+  "Anirudh Suresh",
+  "Abhishek Manja Naik",
+  "Sudarshan Mahantesh Ullegaddi",
+  "Jayati Vachhani",
+  "Jyoti Shetty"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.11591/ijai.v15.i6.pp5788-5798",
+ "venue": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+ "ids": {
+  "doi": "10.11591/ijai.v15.i6.pp5788-5798",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Healthcare faces persistent challenges in managing unstructured clinical information, interpreting physiological signals, and ensuring timely diagnostic decisions, compounded by inconsistent medical terminology and limited diagnostic capabilities. This paper introduces a multimodal diagnostic system combining unstructured text and electromyography (EMG) signals to improve neurological condition detection, using two parallel inference models: a natural language processing (NLP) pipeline that extracts key symptoms via a bidirectional long short-term memory-conditional random field (BiLSTM-CRF) model, and a real-time biosignal analyzer. Experiments show the system’s robustness, achieving an area under the curve (AUC) of 0.99 for the EMG classifier, while the BiLSTM-CRF entity extractor combined with a graph-based SortPooling model achieved 76.35% classification accuracy and 76.10% F1-score. By leveraging textual and biosignal data within a unified, lightweight architecture, the system shows strong potential for scalable, edge-deployable, context-aware healthcare solutions, particularly where specialist access is limited. Unlike prior works focused mainly on disease classification, this study addresses the novel problem of automatically predicting the need for magnetic resonance imaging (MRI). Simultaneously identifying semantic symptom correlations and physiological patterns allows the framework to overcome the limitations of traditional unimodal systems while remaining deployable at edge.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

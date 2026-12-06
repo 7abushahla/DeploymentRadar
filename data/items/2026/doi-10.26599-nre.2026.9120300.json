@@ -1,0 +1,31 @@
+{
+ "id": "doi-10.26599-nre.2026.9120300",
+ "kind": "paper",
+ "title": "TENG Harnessed Inflatable Wearables for Biomechanical Energy Harvesting and Intelligent Sensing",
+ "authors": [
+  "Zi-Wei Huo",
+  "Lin Luo",
+  "Nuo Xu",
+  "Chao Liu",
+  "Rui Gu",
+  "Zheng-Hao Li",
+  "Hai Yan",
+  "Yu-Bo Liu",
+  "Jing Cheng",
+  "Qi-Jun Sun",
+  "Zhong-Lin Wang",
+  "Xiang-De Lin"
+ ],
+ "date": "2026-12-03",
+ "url": "https://doi.org/10.26599/nre.2026.9120300",
+ "venue": "Nano Research Energy",
+ "ids": {
+  "doi": "10.26599/nre.2026.9120300",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "With the rapid advancement of wearable electronics, human motion-driven energy harvesting and smart sensing systems have emerged as a frontier research hotspot. Conventional wearable triboelectric nanogenerators are mostly limited to planar architectures, suffering from insufficient volumetric‑space utilization and severe interfacial sliding abrasion, which restrict their practical wearable deployment. In this work, we have designed inflatable rolling‑mode triboelectric nanogenerator (IR‑TENG) with distinctive structural novelty, utilizing triboelectric spheres and plastic film as the core friction layers. Based on this novel structure, we constructed a flexible, adaptable, and integrated platform for concurrent energy harvesting and smart sensing. By integrating 106 IR-TENG units, the system delivers a peak output power of 0.208 W under a matched load resistance of 9000 Ω. The assembled wearable vest can directly drive multiple commercial devices, including 720 LEDs, a portable calculator, a temperature-humidity sensor, and an electronic watch. This system also enables efficient smartphone charging through a commercial power management module. Furthermore, a self-powered pedometer system is demonstrated to accurately capture gait and stride signals. Combining with a lightweight pruned convolutional neural network, the system realizes intelligent recognition of three typical motion patterns (arm swinging, walking, and handbag swinging) with a high recognition accuracy of 98.33%. This work demonstrates that the proposed IR-TENG exhibits exceptional performance and broad application prospects in self-powered wearable energy harvesting, motion sensing, and intelligent motion recognition.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

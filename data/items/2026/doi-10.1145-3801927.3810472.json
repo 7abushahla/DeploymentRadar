@@ -1,0 +1,67 @@
+{
+ "id": "doi-10.1145-3801927.3810472",
+ "kind": "paper",
+ "title": "Autopilots Need Parachutes: Lessons Learned from LLM-Automated Embedded ML Pipelines",
+ "authors": [
+  "Roberto Morabito",
+  "Guang-Han Wu"
+ ],
+ "date": "2026-12-13",
+ "url": "https://doi.org/10.1145/3801927.3810472",
+ "venue": "Proceedings of the 27th International Middleware Conference",
+ "ids": {
+  "doi": "10.1145/3801927.3810472",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "We set out to build an Autopilot that automatically executes key stages of the embedded machine learning lifecycle, using large language models (LLMs). Rather than demonstrating seamless automation, our study exposes the trade-offs between feasibility and dependability in LLM-driven embedded ML pipelines. We present an empirical, system-level evaluation based on a fully implemented middleware framework that orchestrates the complete lifecycle, integrates validation and recovery mechanisms, and interacts with multiple LLMs. Using this framework, we execute hundreds of end-to-end runs across a wide spectrum of deployment targets, from highly constrained microcontroller-class devices to less constrained edge boards. Our results show that the primary challenge is not code generation itself, but managing silent failures, repeated retries, and unstable convergence across heterogeneous targets. Small variations in prompt structure and system constraints lead to drastically different outcomes, ranging from immediate success to costly iterative failures. While success rates improve as device constraints are relaxed, reliable automation consistently requires explicit structure, validation, and fallback mechanisms. We contribute (i) a systematic feasibility and dependability analysis of LLM-automated embedded ML pipelines, (ii) empirical insights into convergence behavior, cost, and semantic alignment across devices and models, and (iii) a fully released framework with execution traces and artifacts to support reproducibility. Lesson learned: automation is possible, but only when the system assumes failure from the start. Autopilots need parachutes.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "ran-on-device-unmeasured",
+  "platforms": [
+   {
+    "name": "microcontroller-class devices",
+    "role": "deployed-on",
+    "evidence": "from highly constrained microcontroller-class devices to less constrained edge boards",
+    "entity_id": null
+   },
+   {
+    "name": "edge boards",
+    "role": "deployed-on",
+    "evidence": "from highly constrained microcontroller-class devices to less constrained edge boards",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "LLM-automated embedded ML pipeline",
+    "evidence": "automatically executes key stages of the embedded machine learning lifecycle, using large language models (LLMs)",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:48:59Z"
+ }
+}

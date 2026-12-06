@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.11591-ijape.v15.i4.pp1808-1816",
+ "kind": "paper",
+ "title": "Edge AI system for photovoltaic fault detection using knowledge distillation",
+ "authors": [
+  "Balaji Subramanian",
+  "R. Vinay",
+  "Bikash Chandra Saha",
+  "H. Praveena",
+  "A. Bhagyalakshmi",
+  "Amit Ravi Chakrawarti"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.11591/ijape.v15.i4.pp1808-1816",
+ "venue": "International Journal of Applied Power Engineering (IJAPE)",
+ "ids": {
+  "doi": "10.11591/ijape.v15.i4.pp1808-1816",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper presents a lightweight deep learning framework for real-time photovoltaic fault detection using knowledge distillation, enabling deployment on resource-constrained edge devices. However, existing deep learning models for PV fault detection are computationally heavy and reliant on cloud-based processing, which introduces significant latency, high bandwidth costs, and deployment challenges on the edge. To overcome these limitations, the proposed approach employs a teacher-student architecture where a large teacher model transfers knowledge to a compact student model through knowledge distillation. The student model achieves 98.57% test accuracy on a real-world Kaggle photovoltaic (PV) fault detection dataset, representing 100% accuracy retention while reducing model size by 92.4%. The framework demonstrates excellent per-class performance with precision and recall values ranging from 0.94 to 1.00 across four fault types. The significant compression makes the model suitable for edge deployment in PV monitoring systems, enabling real-time fault detection without cloud connectivity. Experimental results validate the practical feasibility of deploying intelligent fault detection systems on resource-constrained devices for distributed PV farm monitoring.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

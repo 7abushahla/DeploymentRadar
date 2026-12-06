@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.3390-technologies14120809",
+ "kind": "paper",
+ "title": "Multi-Criteria Selection of Time-Series Imputation Models for Edge Deployment: A 46-Model Benchmark on Tropical Coastal Weather Stations Using an NVIDIA Jetson Orin Nano",
+ "authors": [
+  "Diego Restrepo-Leal",
+  "Maryam Carrillo-Reales",
+  "Adalberto J. Ospino-Castro",
+  "Carlos A. Robles-Algarín",
+  "M. Iglesias Martínez",
+  "P. de Córdoba"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3390/technologies14120809",
+ "venue": "Technologies",
+ "ids": {
+  "doi": "10.3390/technologies14120809",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "On-device imputation of meteorological series must respect the power, memory and latency budget of edge hardware, yet model power draw is rarely reported next to accuracy. We benchmark 46 PyPOTS imputation models (four naïve, TRMF, 41 neural networks) on two tropical coastal stations under two missingness scenarios (an absolute 7-day block, single run, and a block proportional to the record, five realizations), running each on an NVIDIA Jetson Orin Nano (632 runs) and measuring MAE, RMSE, power, memory and time. A hybrid Entropy–CRITIC weighting with TOPSIS, MARCOS and SPOTIS ranked the alternatives. The best networks cut the mean-imputer MAE by 40%, but their gain over a time-of-day mean is only 18% (CUC) and 27% (UCC), and resource use was uncorrelated with accuracy. Because data-driven weights gave 62–76% of the importance to resources, naïve baselines and TRMF topped the composite ranking at UCC and on average, whereas neural networks led at CUC; the ranking was sensitive to weighting, normalization and mask realization. A 508-run campaign on a 13-model shortlist showed that identical repetitions left accuracy unchanged and moved power, RAM and time by a median of at most 3.8%, whereas initialization moved MAE by about 2.6%, gap placement by about 10%, and a time-ordered hold-out raised network error by 4–29%. The stations differ intrinsically in data capture (3.5% versus 73.5% of raw records missing), so station comparisons are descriptive. We recommend a shortlist instead of a single model; the contribution is a reproducible, power-aware MCDM framework, not a universal model.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

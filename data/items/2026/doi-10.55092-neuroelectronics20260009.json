@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.55092-neuroelectronics20260009",
+ "kind": "paper",
+ "title": "Guest editorial: special issue on neuroelectronic systems for NeuroAI",
+ "authors": [
+  "B. Gosselin"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.55092/neuroelectronics20260009",
+ "venue": "Neuroelectronics",
+ "ids": {
+  "doi": "10.55092/neuroelectronics20260009",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The convergence of neuroelectronics and artificial intelligence (AI) is opening new opportunities for understanding, interfacing with, and modulating the nervous system. Advances in neural sensing, integrated circuits, neuromorphic computing, and machine learning are enabling increasingly intelligent and energy-efficient neuroelectronic systems. This Special Issue on Neuroelectronic Systems for NeuroAI brings together eight contributions spanning neuromorphic hardware, neurochemical sensing, neural decoding, functional electrical stimulation, neuromodulation, computational motor-system modeling, and neural data compression. Collectively, these works highlight technological advances and emerging challenges in developing autonomous, adaptive, and clinically relevant neurotechnologies.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

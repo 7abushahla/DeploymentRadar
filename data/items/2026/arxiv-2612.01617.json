@@ -1,0 +1,27 @@
+{
+ "id": "arxiv-2612.01617",
+ "kind": "paper",
+ "title": "Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks",
+ "authors": [
+  "Xiubo Liang",
+  "Jinxing Han",
+  "Hongyi Duan",
+  "Zhenxing Li",
+  "Yuke Li",
+  "Haoqi Zhu",
+  "Yu Zhao",
+  "Hongzhi Wang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01617",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.01617",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Spiking Neural Networks (SNNs) promise energy-efficient inference, but adapting large pre-trained SNNs to new tasks is expensive because BPTT memory and runtime scale with the number of simulation steps T. We observe that weights in pre-trained SNNs are strongly concentrated near zero, and under thresholded dynamics many such synapses are potentially low-impact. Based on this, we propose Spike-SFT, a two-stage adaptation framework. Stage~1 Selective Parameter Enhancement, SPE fine-tunes only a small-magnitude subset via masked updates with low-rank regularization, progressive re-selection, and sparse-gradient storage, reducing memory while maintaining competitive accuracy. Stage~2 PickIt fuses multiple SPE-adapted models by alignment and interference-aware delta merging with spike-statistics calibration, yielding a single merged model without extra inference modules. Across several SNN backbones and benchmarks, Spike-SFT offers a favorable accuracy--cost trade-off, improving fine-tuning efficiency while retaining strong accuracy, and enabling single-checkpoint weight-space fusion via PickIt.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

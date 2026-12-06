@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-jbhi.2026.3759801",
+ "kind": "paper",
+ "title": "Covariate-Stratified Model for Cuffless Blood Pressure Estimation.",
+ "authors": [
+  "Liangyi Lyu",
+  "Han-Jie Chen",
+  "J. Kwok",
+  "Rosa H. M. Chan"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1109/JBHI.2026.3759801",
+ "venue": "IEEE journal of biomedical and health informatics",
+ "ids": {
+  "doi": "10.1109/JBHI.2026.3759801",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Cuffless blood pressure (BP) estimation, which infers BP from pulse-related signals without an inflatable cuff, could enable continuous long-term monitoring in daily life. However, a single global model trained across a population can produce systematic errors in clinically distinct subgroups. This study examines how hypertension history affects photoplethysmogram (PPG)-based BP estimation from wearable devices, with sex as a comparator. We evaluate a hard covariate-stratified learning strategy that routes each subject to a subgroup model trained only on its own stratum, allowing it to fit a stratum-specific PPG-BP mapping. Experimental results show that the stratified model achieves a notable improvement over the \"one-size-fits-all\" global models in both accuracy and per-sample inference efficiency. Subgroup-specific error and bias analysis confirms that our method substantially mitigates prediction disparity across groups. Furthermore, the stratified framework demonstrates consistent performance with PPG-only input. These results demonstrate that hard stratification by hypertension history delivers more accurate and balanced cuffless BP estimation than larger global models, using only a PPG signal and a routinely recorded clinical covariate, without calibration, offering a practical route to subgroup-tailored long-term monitoring on wearable devices.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

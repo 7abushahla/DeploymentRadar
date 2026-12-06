@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1109-jiot.2026.3732491",
+ "kind": "paper",
+ "title": "Spatially Aware Acoustic Gesture Recognition for Industrial Human–Machine Interaction",
+ "authors": [
+  "Ying-Hao Li",
+  "Wei Han",
+  "Jia-Bin Jia",
+  "Tao Zhang",
+  "Zhi-Xi Zhang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3732491",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3732491",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Contact-free gesture sensing is attractive for human–machine interaction (HMI) when cameras are affected by occlusion or lighting and when wearable devices are undesirable. This article presents a four-microphone acoustic prototype that combines Doppler features with angle-of-arrival (AoA) information. To improve AoA stability under coherent hand–body multipath, we introduce an adaptive forward–backward spatial smoothing (AFBSS) pipeline that combines coherent-source decorrelation, Doppler-guided subarray weighting, motion-adaptive temporal smoothing, and motion masking. A task-tailored dual-branch classifier then fuses the spectral and angular features. The system was evaluated on 16 000 presegmented clips from 20 right-handed participants in two controlled indoor environments using eightfold subject-independent cross-validation. The fused input achieved 94.9% mean accuracy (standard deviation 0.5 percentage points; fold-level 95% $t$ -confidence interval 94.5%–95.3%), compared with 85.4% for spectrum alone and 75.4% for angle alone. Accuracy was 95.0% for same-side gestures, 93.8% for cross-body gestures, and 92.2% in the cluttered office. The classifier contains 0.18 M parameters and has a measured batch-one neural inference time of 0.7 ms on the reported evaluation platform, excluding feature extraction and spatial processing. These results establish controlled-environment feasibility; continuous gesture spotting, unseen industrial-site generalization, left-handed users, and simultaneous multioperator operation remain outside the present validation.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,68 @@
+{
+ "id": "doi-10.35870-jtik.v11i1.7689",
+ "kind": "paper",
+ "title": "Autentikasi Pilot Berbasis Pengenalan Wajah Menggunakan Convolutional Neural Network Kustom dengan Deployment TFLite",
+ "authors": [
+  "Wirpan Atmaja Putra",
+  "Heri Setiawan",
+  "Yohanes Dwi Cahyono"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.35870/jtik.v11i1.7689",
+ "venue": "Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)",
+ "ids": {
+  "doi": "10.35870/jtik.v11i1.7689",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Most commercial UAV platforms still lack a mandatory pre-flight identity check, leaving ground control stations exposed to impersonation and unauthorized takeover. This paper proposes a facial recognition-based pilot authentication system using a custom four-block Convolutional Neural Network (CNN) to classify three identity classes: Pilot 1, Pilot 2, and Stranger. Trained on 2,125 facial images with data augmentation, Batch Normalization, MaxPooling, and Dropout regularization, the model achieves a test accuracy of 99.07% with a loss of 0.0613. The model is further converted into TensorFlow Lite (TFLite) format for efficient deployment on resource-constrained embedded devices, offering a computationally light alternative to conventional authentication methods as an embedded pre-flight security checkpoint for UAV ground control stations.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "none",
+  "platforms": [
+   {
+    "name": "resource-constrained embedded devices",
+    "role": "mentioned",
+    "evidence": "efficient deployment on resource-constrained embedded devices",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "facial recognition pilot authentication",
+    "evidence": "facial recognition-based pilot authentication system using a custom four-block Convolutional Neural Network (CNN)",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [
+   {
+    "name": "TensorFlow Lite (TFLite)",
+    "evidence": "converted into TensorFlow Lite (TFLite) format",
+    "entity_id": "tflite-micro"
+   }
+  ],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:47:50Z"
+ }
+}

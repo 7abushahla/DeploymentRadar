@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-jiot.2026.3734800",
+ "kind": "paper",
+ "title": "Toward Accurate Indoor Air Quality Evaluation: An IoT-Based Hybrid Fuzzy Inference Approach",
+ "authors": [
+  "Rajib Das",
+  "A. Acharyya",
+  "Shubhankar Majumdar",
+  "Gautam Srivastava"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3734800",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3734800",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Indoor air quality (IAQ) in educational environments is governed by complex multipollutant dynamics and human-occupancy-driven factors that conventional air quality index (AQI) formulations, which report only the maximum single-pollutant subindex $\\max (I_{P})$ , are fundamentally unable to represent adequately. This article presents AirGeniusEdu, a fully deployed, four-tier Internet of Things (IoT) system spanning a multisensor edge node (Tier 1: perception), wireless connectivity to a cloud database (Tier 2: network, 99.7% uplink reliability across 7179/7200 scheduled transmissions), on-device fuzzy inference (Tier 3: edge intelligence, <120 ms end-to-end latency per epoch), and MQTT-actuated cloud services (Tier 4: application/actuation) that together realize a complete sense–connect–infer–actuate IoT loop for real-time, occupancy-aware IAQ index (IAQI) estimation. The system contributes three innovations. First, a data-driven, reproducible antecedent-selection methodology grounded in Spearman rank correlation between five pollutants [PM10, CO, NO2, CO2, volatile organic compounds (VOCs)] and real-time occupancy ( $|r| \\gt 0.41$ ), rather than expert-defined heuristics. Second, a hybrid Mamdani–Takagi–Sugeno (T–S) fuzzy inference engine, driven by real-time, privacy-preserving occupancy counts from an on-device TensorFlow Lite camera model (47 ms/frame, no image data transmitted), and fused via a pessimistic minimum operator, $\\mathrm {IAQI}_{\\mathrm {Eff}} = \\min (\\mathrm {IAQI}_{\\mathrm {Mamdani}}, \\mathrm {IAQI}_{\\mathrm {Sugeno}})$ , grounded in Dubois–Prade possibility theory. Third, empirical validation over five continuous days under four controlled classroom conditions (varying AC state, ventilation, and occupant density), on 24 independent test samples, demonstrating that the minimum-fusion strategy achieves the highest classification accuracy (66.7%) and lowest false-positive rate (34.8%) among three fusion strategies tested while preserving a perfect recall of 1.000 (zero missed hazardous events)—reducing unnecessary HVAC actuation by an estimated 33% relative to maximum fusion without compromising occupant safety. Critically, during AC-on/closed/occupied conditions, the standard Central Pollution Control Board (CPCB) AQI reported “Satisfactory” (94) while CO2 simultaneously reached 4924 ppm; AirGeniusEdu correctly classified this condition as unhealthy/harmful, demonstrating a safety-relevant blind spot in regulatory single-pollutant indices that occupancy-aware, edge-deployed multipollutant fusion directly resolves. These results establish AirGeniusEdu as a robust, interpretable, and IoT-native occupancy-aware IAQ assessment solution suitable for educational institutions and similar built environments.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.33795-jip.v13i1.9904",
+ "kind": "paper",
+ "title": "Enhancing Japanese Language Learning: A Comparative Study of CNN Models for Handwritten Kanji Recognition",
+ "authors": [
+  "M. P. G. Wiranagara",
+  "A. Arifianto"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.33795/jip.v13i1.9904",
+ "venue": "Jurnal Informatika Polinema",
+ "ids": {
+  "doi": "10.33795/jip.v13i1.9904",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The increasing global demand for Japanese language proficiency, coupled with the inherent difficulty of mastering complex Kanji characters, necessitates innovative learning solutions. We address this by developing an Android based mobile game application utilizing the Unity engine, featuring a core functionality: real time evaluation of user drawn Kanji characters using a machine learning model. The central technical challenge of this study is identifying a Convolutional Neural Network (CNN) architecture that can deliver high prediction accuracy while maintaining resource efficiency for reliable on device deployment, particularly on low specification mobile hardware. We benchmarked two widely used CNN architectures, LeNet and AlexNet, each with two different training to test dataset ratios (80:20 and 70:30), using a dataset of 118 JLPT N5 Kanji classes. Performance evaluation involved both a Confusion Matrix for accuracy and a rigorous Performance Test monitoring CPU Execution Time, Memory Usage, and APK Size on two devices (low end and mid end specifications). The AlexNet 70:30 model achieved the highest predictive accuracy (99%) but demonstrated high resource consumption (448 MB model size, 261 MB APK size) and failed to run-on low-end devices. In contrast, the LeNet 70:30 model was identified as the most versatile choice, offering a critical balance: its low resource footprint (2.93 MB model size, 38.5 MB APK size) and minimal memory usage (506.2 MB) ensured successful operation across both mid end and low end devices, making it the most optimal architecture for broader mobile compatibility and resource constrained game deployment.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

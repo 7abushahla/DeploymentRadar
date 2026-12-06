@@ -1,0 +1,25 @@
+{
+ "id": "arxiv-2612.04102",
+ "kind": "paper",
+ "title": "Closer from Afar: Tackling Texture Smearing in Realistic Portrait Restoration",
+ "authors": [
+  "Jue Gong",
+  "Zihan Zhou",
+  "Kaidi Chen",
+  "Jingkai Wang",
+  "Zheng Chen",
+  "Yulun Zhang"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.04102",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.04102",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "To improve visual quality, degraded face images often undergo restoration before reaching users. These operations can reduce visible noise and blur but may leave missing details or introduce texture smearing and artifacts, particularly in smartphone photography with high-magnification digital zoom. Conventional degradation pipelines lack explicit modeling of these restoration-induced effects. To address this gap, we propose CloserFace, a one-step diffusion framework for real-world blind face restoration, trained with restoration-augmented degradations. To reduce information loss in visual prompts, we design dual-granularity visual guidance (DGVG). Global prompts provide facial structure and appearance cues, while local patch prompts preserve fine-grained information for texture reconstruction. An additive reference-conditioning design enables a shared backbone to support restoration with and without references through lightweight routing. We develop a controlled smartphone telephoto acquisition protocol to construct AfarFace, a paired test set under practical imaging and on-device processing conditions. Experiments demonstrate state-of-the-art (SOTA) quantitative performance and superior visual quality on existing benchmarks and AfarFace. CloserFace recovers realistic facial details in distant portraits and real-world degraded images. The code and model will be released at https://github.com/gobunu/CloserFace.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

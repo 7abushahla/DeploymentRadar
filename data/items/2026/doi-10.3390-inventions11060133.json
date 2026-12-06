@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.3390-inventions11060133",
+ "kind": "paper",
+ "title": "Validation Study of a Wearable Device for Self-Measurement on Muscular Strength of the Tibialis Anterior",
+ "authors": [
+  "Che-Fu Liu",
+  "Tze-Hong Wong",
+  "Danny Hsiao",
+  "Wensyang Hsu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3390/inventions11060133",
+ "venue": "Inventions",
+ "ids": {
+  "doi": "10.3390/inventions11060133",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Traditional post-operative muscle testing after Total Knee Arthroplasty (TKA) requires hospital visits, expensive equipment, and assistant personnel, increasing costs and time for patients. Unlike traditional clinical tools (e.g., MicroFET2) that measure external reaction force, or recent complex wearables that rely on indirect kinematic estimations (IMUs) and heavy machine learning algorithms, here a low-cost, self-operatable wearable rehabilitation device made of a flexible force sensor, microcontroller, and elastic bandage is developed to directly detect muscle volumetric changes (bulging) during tibialis anterior contraction without requiring complex signal processing or skin preparation. A validation study on 10 healthy subjects and 12 TKA patients compared the wearable device to the standard handheld muscle strength tester, MicroFET2, which required additional assistant personnel in measurements. Results showed a moderate correlation (r = 0.53–0.65) for maximum force values, but a strong correlation (r = 0.93) for tracking pre- and post-operative improvements between two muscle strength measurement methods. Preliminary results indicate that the measurement results from the wearable device are not highly correlated to the MicroFET2 directly, but the muscle strength improvement percentages of patients from the proposed wearable device are highly correlated to the results from MicroFET2, demonstrating the potential on home-based post-operative measurements in the future.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

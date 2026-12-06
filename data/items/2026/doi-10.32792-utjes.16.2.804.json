@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.32792-utjes.16.2.804",
+ "kind": "paper",
+ "title": "Wearable sensor signal analysis using machine learning for remote patient monitoring: a review",
+ "authors": [
+  "Ameen Ahmed Nsaif Al-Hakeem"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.32792/utjes.16.2.804",
+ "venue": "University of Thi-Qar journal for engineering sciences",
+ "ids": {
+  "doi": "10.32792/utjes.16.2.804",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Managing chronic diseases now requires moving from occasional hospital visits to ongoing remote patient monitoring (RPM). Modern wearable sensors can collect real-time biophysical, biochemical, and motion data, but this creates large amounts of noisy, unstructured data that traditional software cannot handle well. This review looks at bridging the gap between raw sensor data and automated medical decisions using machine learning, with an examination of the processing steps for various wearable sensors. The review also includes the process in which digital filtering and wavelet processing help separate real biological signals from noise. Furthermore, the shift from traditional feature-based models to deep learning methods is discussed and from selected studies, it is affirmed that models, such as Convolutional neural networks (CNNs), Long short-term memory networks (LSTMs), and Transformers, possess high accuracy in the tracking, detection, and forecasting of medical conditions such as arrhythmias, Parkinson’s symptoms, and blood sugar levels, respectively. The enablement of advanced models to run at low power using Edge AI and tiny machine learning (TinyML) is also mentioned. The synthesis highlighted the importance of reliable signal preprocessing and resource-efficient model implementation for supporting continuous monitoring outside conventional clinical settings. The review also considered challenges related to computational resources, energy consumption, and the transparency of automated decisions. Addressing these challenges, together with variability in patient data, remains important for developing wearable monitoring systems suitable for routine clinical use.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

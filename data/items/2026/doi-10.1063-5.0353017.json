@@ -1,0 +1,34 @@
+{
+ "id": "doi-10.1063-5.0353017",
+ "kind": "paper",
+ "title": "Enabling Restricted Boltzmann Machines with enhanced spin–orbit torque efficiency in Pt-based magnetic multilayers",
+ "authors": [
+  "X.-H. Li",
+  "J. Chen",
+  "Gui-Bin Lan",
+  "Cai-Hua Wan",
+  "R. Zhang",
+  "Ji-Hao Xia",
+  "Ying-Qian Xu",
+  "Shi-Long Xiong",
+  "De-Hao Kong",
+  "Yi-Fan Zhang",
+  "H. Wei",
+  "Jia-Feng Feng",
+  "Guo-Zhong Xing",
+  "X. F. Han",
+  "G.-Q. Yu"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1063/5.0353017",
+ "venue": "Applied Physics Letters",
+ "ids": {
+  "doi": "10.1063/5.0353017",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Nonvolatile memory devices hold significant promise for accelerating artificial intelligence hardware within energy-constrained systems. However, most existing solutions focus predominantly on recognition tasks, leaving their applicability to stochastic generative tasks. The Restricted Boltzmann Machine, a foundational unsupervised generative model, serves as the basis for our proposed hardware acceleration scheme using full spin–orbit torque (SOT)-driven devices. A tailored architecture of the spin source layer is first developed to substantially suppress the write current density requirement, leading to a 30% reduction in the critical switching current. Subsequently, SOT Hall-bar devices with multilevel resistance states are used to accelerate vector–matrix multiplication, whereas SOT-magnetic tunnel junctions are employed to generate probability-tunable true random numbers for efficient Gibbs sampling. Our results indicate that integrating these innovations can markedly reduce energy consumption and enhance the training throughput of generative models, thereby providing a promising pathway for advancing neuromorphic hardware tailored to generative machine learning through SOT-based acceleration.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

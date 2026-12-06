@@ -1,0 +1,29 @@
+{
+ "id": "doi-10.1109-tcsi.2026.3743965",
+ "kind": "paper",
+ "title": "A 3T1C-eDRAM Computing-in-Memory Macro for Ternary Neural Networks and Ternary Content-Addressable Memory",
+ "authors": [
+  "Cheng-Hu Dai",
+  "Li Liu",
+  "Chao-Yi Wang",
+  "Lei Meng",
+  "Zai-Hang Zhang",
+  "Yu-Chao Zhang",
+  "Chun-Yu Peng",
+  "Wen-Juan Lu",
+  "Zhi-Ting Lin",
+  "Xiu-Long Wu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TCSI.2026.3743965",
+ "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+ "ids": {
+  "doi": "10.1109/TCSI.2026.3743965",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Ternary neural networks (TNNs) have emerged as an attractive solution for edge-AI applications because they offer a favorable tradeoff between inference accuracy and hardware efficiency. To enable compact and energy-efficient ternary in-memory computing together with associative search capability, this work presents a 3T1C-eDRAM computing-in-memory (CIM) macro that supports ternary neural-network inference and ternary content-addressable memory (TCAM) operation within a unified architecture. Built on a compact ternary eDRAM bitcell, the proposed 4 kb macro supports eDRAM storage, TCAM search, and full-ternary multiply-and-accumulate (MAC) operations in the same hardware platform. To improve readout robustness and efficiency, a column-embedded analog-to-digital converter (ADC) is realized by reusing replica bitcells and the sense amplifier, while a differential voltage booster (DVB) is introduced to enlarge the sensing margin under small-signal operation. Designed in 28 nm CMOS, the proposed macro achieves a retention time of $31~\\mu $ s. For ternary MAC operation, the worst-case integral nonlinearity (INL) is 1.62 LSB, and the macro achieves an energy efficiency of 9.6–178 TOPS/W and an area efficiency of 12.78 TOPS/mm2. In addition, the TCAM mode maintains clear match/mismatch separation after retention degradation. Network-level evaluation of fully ternary ResNet-18 achieves 99.03% accuracy on MNIST, 85.35% on CIFAR-10, and 64.62% on ImageNet.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

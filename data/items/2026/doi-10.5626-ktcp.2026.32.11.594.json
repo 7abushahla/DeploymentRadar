@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.5626-ktcp.2026.32.11.594",
+ "kind": "paper",
+ "title": "On-device Generative Model Adapter-based Fine-tuning and Inference Performance Analysis",
+ "authors": [
+  "Ye-Ji Jung",
+  "Seulki Kim",
+  "Jungbo Kim",
+  "Kyeonghyeon Ryu",
+  "Sungju Kim",
+  "Hyunkyu Shin",
+  "Seonmu Oh",
+  "H. Chwa",
+  "Daehoon Kim"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.5626/ktcp.2026.32.11.594",
+ "venue": "KIISE Transactions on Computing Practices",
+ "ids": {
+  "doi": "10.5626/ktcp.2026.32.11.594",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.29019-enfoqueute.1357",
+ "kind": "paper",
+ "title": "Portable high-density myocontrol system for robotic prostheses: A Proof of Concept",
+ "authors": [
+  "Jorge Ramirez",
+  "L. Bernat",
+  "Cristina Romero",
+  "A. Casanova",
+  "C. Jara",
+  "A. Úbeda"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.29019/enfoqueute.1357",
+ "venue": "Enfoque UTE",
+ "ids": {
+  "doi": "10.29019/enfoqueute.1357",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Myoelectric control systems for prostheses have undergone remarkable improvements in performance and reliability over recent years. It is now possible to estimate complex hand movements from electromyographic signals with high spatial and temporal resolution by applying state-of-the-art artificial intelligence techniques. Nevertheless, these approaches often rely on costly and poorly portable signal-acquisition equipment, making them unsuitable for everyday settings in which users require a fast, simple and accessible system. This article proposes a wearable and portable system for controlling a robotic hand, combining a high-density electromyography (HD-EMG) band with deep learning (DL) algorithms to perform different movements with the robotic device. The results demonstrate high robustness in gesture classification and successful real-time usability, confirming the feasibility of the system for potential real-world use.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

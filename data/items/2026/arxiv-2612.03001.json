@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2612.03001",
+ "kind": "paper",
+ "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+ "authors": [
+  "Peng Xu",
+  "Chengcheng Wang",
+  "Linbo Wang",
+  "Xiaoheng Deng",
+  "Shaohua Wan"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03001",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03001",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments. Existing hierarchical approaches often rely on dense oracle guidance or auxiliary object detectors, limiting navigation autonomy and potentially creating semantic gaps between multimodal perception and action. To address these limitations, we propose AeroVLA, a minimalist end-to-end vision-language-action framework. First, we introduce a dual-view perception strategy that reduces visual redundancy while preserving cues for forward navigation and precise grounding. Second, to improve navigation autonomy, we replace step-by-step oracle guidance with fuzzy hints that convey the approximate relative direction of the target. Finally, we unify continuous 3-degree-of-freedom kinematic commands and an intrinsic landing signal in a single control space, allowing the policy to decide when to stop without an external object detector. On TravelUAV, AeroVLA performs well in seen environments and shows strong generalization to unseen maps. We further examine the empirical basis of directional hint design, compare hint granularities and representations in closed loop, and probe policy attention and responses to textual edits. A Q8-quantized policy deployed on a Jetson Orin NX achieves an inference rate of 1.17 Hz, with real-world trials providing preliminary evidence of sim-to-real transfer without real-world fine-tuning.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

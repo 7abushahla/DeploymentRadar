@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1117-12.3123827",
+ "kind": "paper",
+ "title": "Wavelength-encoded neuromorphic inference with microcavity MoS2 photodetector arrays",
+ "authors": [
+  "Kang-Jian Di",
+  "Xiang Chen",
+  "Ning-Mu Zou",
+  "Ze-Hua Hu"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1117/12.3123827",
+ "venue": "Semiconductor Lasers, Optoelectronic Devices, and Photonic Integration",
+ "ids": {
+  "doi": "10.1117/12.3123827",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Conventional optoelectronic inference separates photodetection from computation and therefore incurs repeated data conversion and movement. We present a bio-inspired inference architecture using MoS2 photodetector arrays integrated with Fabry–Perot microcavities, combining sensing, spectral weighting, and temporal accumulation in each pixel. Microcavity-engineered responsivity maps trained non-negative weights to wavelength channels, whereas the finite carrier lifetime of MoS2 integrates a time-multiplexed optical pulse sequence without external memory. A ten-pixel classifier achieves experimental test accuracies of 99.6%, 94.8%, and 94.0% on MNIST, CIFAR-10, and the Free Spoken Digit Dataset, respectively. Pixel-wise responsivity calibration recovers FSDD accuracy from 76.4% to 94.0%, and a control array without microcavities reaches only 16.4%, confirming the role of wavelength selectivity. Post-training optical Hessian pruning further reduces active wavelength channels and improves robustness to optical noise. The results establish a compact route to wavelength-aware in-sensor neuromorphic inference.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

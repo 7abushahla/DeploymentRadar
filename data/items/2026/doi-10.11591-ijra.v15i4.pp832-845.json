@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.11591-ijra.v15i4.pp832-845",
+ "kind": "paper",
+ "title": "Performance optimization of overclocked Teensy 4.1 for real-time reinforcement learning on OpenManipulator-X",
+ "authors": [
+  "Bakhtiar Alldino Ardi Sumbodo",
+  "J. E. Istiyanto",
+  "Andi Dharmawan"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.11591/ijra.v15i4.pp832-845",
+ "venue": "IAES International Journal of Robotics and Automation",
+ "ids": {
+  "doi": "10.11591/ijra.v15i4.pp832-845",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Real-time reinforcement learning (RL) inference for robotic manipulation requires low-latency policy execution, reliable actuator communication, and sufficient computational headroom close to the sensor–actuator layer. Although RL has advanced robotic manipulation, practical deployment commonly separates computationally intensive training from real-time control and often retains inference on host-class processors. This study investigates a different design point: microcontroller-level performance optimization for on-device RL inference in a physical robotic manipulator. An OpenManipulator-X is controlled by a Teensy 4.1 microcontroller operated at the stock 600 MHz frequency and an actively cooled overclocked frequency of 816 MHz, with bidirectional logic-level conversion and Micro-ROS integration with a host-side ROS 2 environment. A Soft Actor-Critic with Conservative Q-Learning and Synaptic Intelligence (SAC-CQL-SI) policy is trained offline on the host workstation, after which the frozen actor is deployed to the Teensy 4.1 for local forward-pass inference, safety-constrained joint-command generation, and direct Dynamixel communication. Under identical manipulation conditions, the 816 MHz configuration shortens task-level response time by approximately 40–43% across the evaluated joint configurations, reduces the number of corrective policy-action steps, and improves manipulation success, with the best measured result reaching 97±2%. The novelty lies not in overclocking alone, but in integrating controlled microcontroller-level optimization with embedded continuous-control RL inference inside the physical sensor–inference–actuator loop. The results provide proof-of-concept evidence that carefully managed MCU-level optimization can extend the practical capability of low-cost embedded controllers for robotic edge control, while thermal margin, communication reliability, and long-term hardware durability remain important deployment constraints.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

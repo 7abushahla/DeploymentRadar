@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1007-s11760-026-05770-z",
+ "kind": "paper",
+ "title": "Design and optimization of lightweight deep learning models for real-time object detection on IoT edge devices",
+ "authors": [
+  "V. D. Priya",
+  "R. Kumar",
+  "Tanishq Soni",
+  "Rahul Vadisetty"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1007/s11760-026-05770-z",
+ "venue": "Signal, Image and Video Processing",
+ "ids": {
+  "doi": "10.1007/s11760-026-05770-z",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

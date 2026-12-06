@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2612.00193",
+ "kind": "paper",
+ "title": "CXL Is All You Need for Real-Time Quantum Error Correction",
+ "authors": [
+  "Emmanouil Giortamis",
+  "Nicolò Carpentieri",
+  "Anubhav Panda",
+  "Harshavardhan Unnibhavi",
+  "Pramod Bhatotia"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2612.00193",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.00193",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Quantum error correction turns a quantum computer into a distributed real-time system: every 1.0-3.2 $μ$s round, hundreds of controllers send syndromes to a set of decoders, and at a feed-forward point the outcome must reach its patch's controllers within the round. A late outcome stalls dependent gates for whole rounds and costs up to $1.5\\times$ as many qubits. Today's transports offer speed or reach: a raw serial link fits the round between two cards, while PCIe, RDMA, NVQLink, and FPGA RoCE need 2.7-8$\\times$ lower latency. Compute Express Link (CXL) 3.1 offers both: its loads and stores complete in 170-400 ns, and its switches route them peer to peer among up to 4,096 devices with no host on the path. Every piece of the loop's state has one writer at a time and a scheduled read, so posted stores suffice if reads check versions. We present QCXL, the first QEC control plane on CXL, built from four mechanisms: versioned line records, a deadline latch for incast, a branch barrier for multicast, and an epoch switch for rebinding. In simulation, QCXL is the only transport that closes the loop within a 1.1 $μ$s round at scale: 0.91 $μ$s at p99.9, 2.1-9.0$\\times$ faster than PCIe, RDMA, and NVQLink, with no added runtime where they add up to 53%; it holds this reaction time from 13 to 410 controllers and rebinds decoders within a quarter round.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

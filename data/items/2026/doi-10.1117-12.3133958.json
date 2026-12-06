@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3133958",
+ "kind": "paper",
+ "title": "Health management of T/R modules based on a heterogeneous ARM and FPGA architecture",
+ "authors": [
+  "Wei-Ning Qian"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1117/12.3133958",
+ "venue": "International Conference on Optoelectronic Information, Communication, and Artificial Intelligence (OICAI 2026)",
+ "ids": {
+  "doi": "10.1117/12.3133958",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The T/R module is the core unit of the radio-frequency front end. Its amplitude and phase consistency, together with its operating state, directly affect beam pointing accuracy, sidelobe level, and system detection performance. Under high power, high temperature, and alternating load conditions, T/R modules may show gain degradation, phase drift, abnormal quiescent current, or device breakdown. A maintenance mode that only responds after failure cannot describe the degradation process early enough for preventive intervention. To address these problems, this paper designs and implements a T/R module health management system based on a heterogeneous ARM and FPGA architecture. The ARM processor runs a layered fault diagnosis task that combines threshold detection with multi feature intelligent detection. It locates sudden hard faults within milliseconds and uses a lightweight MobileNet convolutional neural network to predict early hidden degradation trends. The FPGA processor undertakes the high real-time tasks of online channel amplitudephase calibration and adaptive sensitivity time control (STC). When the channel amplitude-phase consistency exceeds the allowable range, the FPGA reads the corresponding calibration coefficients and corrects the channel online. It also loads a matched STC curve according to the measured clutter level to suppress ground and sea clutter. Experimental results show that the system reaches a combined recognition accuracy of 99.57% for sudden faults, with an average detection latency of about 1.3 ms. For early hidden degradation faults, the average recognition accuracy is 98.5%, and degradation warnings are given about 74 h in advance. After online self-calibration, the channel amplitude error converges to ±1.2 dB and the phase error to ±5.3°. Under strong clutter, near range clutter suppression improves by about 16.3 dB compared with a fixed gain scheme. The tests verify that the system can monitor T/R module status, detect and predict faults, perform amplitude-phase self-healing, and adapt clutter suppression to the operating environment.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

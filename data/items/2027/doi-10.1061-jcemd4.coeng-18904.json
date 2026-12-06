@@ -1,0 +1,68 @@
+{
+ "id": "doi-10.1061-jcemd4.coeng-18904",
+ "kind": "paper",
+ "title": "Real-Time AI-Based Smart Hearing Protection Prototype for Enhancing Safety Signal Audibility in Work Zones",
+ "authors": [
+  "Thinh Nguyen",
+  "Tin Duong",
+  "T. Le",
+  "Chau Le"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1061/jcemd4.coeng-18904",
+ "venue": "Journal of construction engineering and management",
+ "ids": {
+  "doi": "10.1061/jcemd4.coeng-18904",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Hearing protection devices are essential for protecting the health of construction workers in job sites with loud noise; however, they may hinder workers’ ability to detect safety-critical alarms. Although previous research has demonstrated the potential of generative artificial intelligence (AI) models to enhance safety-critical sounds in construction work zones, the feasibility of real-time implementation of such models on wearable AI devices remains unclear. This study addresses that gap by developing and testing a novel AI-augmented hearing protector (AI-AHP) that deploys a real-time safety sound enhancement model on a low-cost Raspberry Pi 5 platform. The model was trained using various machine learning approaches on a data set comprising 4 types of safety-critical warning signals and 38 types of background noise. Controlled functionality testing, field deployment at active construction sites, and a subjective listener survey were conducted to evaluate the effectiveness of the prototype. The study identified DeepFilterNet as the most efficient model for edge computing, achieving fast and substantial improvements in signal audibility, with a maximum Perceptual Evaluation of Speech Quality (PESQ) improvement of 179%. Real-time operation was confirmed with a real-time factor of less than 1 and an end-to-end latency of 0.69 s on the Raspberry Pi 5. Subjective evaluation results showed significant increases in listener ratings, indicating that the enhanced signals were consistently perceived as clearer and more intelligible. These findings demonstrate the feasibility of deploying AI-driven hearing protection devices that improve worker situational awareness, reduce accident risk, and maintain usability in noisy construction environments, with potential applicability to other industrial settings.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "measured-on-device",
+  "platforms": [
+   {
+    "name": "Raspberry Pi 5",
+    "role": "deployed-on",
+    "evidence": "deploys a real-time safety sound enhancement model on a low-cost Raspberry Pi 5 platform",
+    "entity_id": "raspberry-pi-5"
+   }
+  ],
+  "applications": [
+   {
+    "name": "safety sound enhancement for hearing protection",
+    "evidence": "real-time safety sound enhancement model",
+    "entity_id": null
+   },
+   {
+    "name": "speech and audio",
+    "evidence": "signal audibility, with a maximum Perceptual Evaluation of Speech Quality (PESQ) improvement of 179%",
+    "entity_id": "speech"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": true,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:48:08Z"
+ }
+}

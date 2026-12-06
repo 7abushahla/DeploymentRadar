@@ -1,0 +1,25 @@
+{
+ "id": "arxiv-2612.02939",
+ "kind": "paper",
+ "title": "Sattva: A Hardware-Algorithm Co-Designed SAT Solving Accelerator with Off-Chip Scalability",
+ "authors": [
+  "Huifeng Ke",
+  "Michael Lo",
+  "Justin Oh",
+  "Sihao Liu",
+  "Tony Nowatzki",
+  "Jason Cong"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.02939",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.02939",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Boolean Satisfiability (SAT) solvers underpin verification, scheduling, and security, and hard problems can take years of CPU time. Yet solvers improve by only 4.6% per year on average, and their core algorithm, Conflict-Driven Clause Learning (CDCL), has remained unchanged for three decades, which makes it an ideal target for hardware specialization. Still, CDCL runs only on single-threaded CPUs in practice: its fine-grained data dependencies preclude effective parallelization, and industrial problems demand off-chip memory that no prior complete CDCL accelerator supports. Our insight is that these dependencies are structural, so custom hardware can parallelize CDCL safely with lightweight synchronization, while direct control over memory layout and prefetching hides the off-chip latency of CDCL's pointer chasing. The resulting parallelism further unlocks algorithmic improvements that do not pay off on sequential processors. We present Sattva, the first hardware-algorithm co-designed CDCL accelerator with off-chip scalability, and the first to run most of Kissat's search heuristics in hardware. It propagates literals in parallel across cores and threads, learns from several conflicts per round, decides through a SAT-tailored priority queue, and selects MiniSat's or most of Kissat's search heuristics. Built on an FPGA and measured at 206 MHz, Sattva is 5-793x faster than each prior SAT accelerator on that accelerator's own benchmarks, and 3-454x faster than CPU solvers on them. Per cycle, it does 6-8x as much search work as a CPU core. Projected to 3 GHz, it solves 49 of 100 randomly sampled SAT Competition 2026 instances, where MiniSat solves 22 and Kissat 36, and is 41x and 4x faster than them. In Samsung 8 nm, Sattva delivers 13x Kissat's performance per mm^2 of CPU.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

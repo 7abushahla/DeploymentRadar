@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1109-tbcas.2026.3759362",
+ "kind": "paper",
+ "title": "Resource-Efficient Edge Deployment of a Quantized PRV-Feature Neural Network for PPG-Based AFib Screening.",
+ "authors": [
+  "Md. Samrina",
+  "Venkata Siddarth Indaram",
+  "V. R. Kumar"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TBCAS.2026.3759362",
+ "venue": "IEEE Transactions on Biomedical Circuits and Systems",
+ "ids": {
+  "doi": "10.1109/TBCAS.2026.3759362",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Continuous screening for atrial fibrillation (AFib) can be achieved using low-cost photoplethysmography (PPG). Deploying such screening on an edge device requires a small model that maps well on the hardware. This paper presents an application and evaluation study of an existing high-level synthesis workflow. A small dense network (11→16→8→1, 337 parameters) classifies 11 pulse rate variability (PRV) features taken from 20 s windows of one PPG channel. The network is quantized after training and without retraining (post-training quantization, PTQ) and is deployed on a PYNQ-Z2 board with hls4ml. In leave-one-subject-out (LOSO) validation on all 35 subjects of the MIMIC-III PERform AF dataset, it reaches 96.30% accuracy on the accepted windows (93.8% of the AFib and 89.2% of the non-AFib windows; 95% subject-level confidence interval 93.60-98.37%); simple baseline classifiers are not significantly different, except k-nearest neighbours. An 8-bit design with fixed-point formats chosen per tensor from measured value ranges, round-to-nearest rounding and wrap-around overflow differs from the float model by -0.05 percentage points. The accuracy collapse seen at low bit-widths with the toolflow defaults (truncation, wrap-around and one format for all tensors) came from those defaults and not from PTQ. After place and route at 100 MHz, the 8-bit design uses 7,762 look-up tables (LUTs), 8,457 flip-flops (FFs) and 30 digital signal processing (DSP) blocks (13.6%), and it reaches 97.63% accuracy on 1,394 test windows on the board. The latency per window is 0.087-0.517 ms, depending on the host driver, against 0.351 ms for the same network on the ARM core, so accelerating the classifier alone is not justified for one channel. Latency, resource and power figures cover only the classifier; feature extraction (5.86 ms per window) runs on the ARM core. A fault in the automatically generated Advanced eXtensible Interface (AXI) Stream wrapper was avoided with a custom AXI-Lite wrapper.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

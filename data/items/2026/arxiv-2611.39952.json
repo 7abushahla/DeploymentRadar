@@ -1,0 +1,26 @@
+{
+ "id": "arxiv-2611.39952",
+ "kind": "paper",
+ "title": "Active Vision Transformers",
+ "authors": [
+  "Nicholas Fry",
+  "Shinjeong Kim",
+  "Maciej Lewandowski",
+  "Marwan Taher",
+  "Piotr Dudek",
+  "Paul H. J. Kelly",
+  "Andrew J. Davison"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2611.39952",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.39952",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "To meet the tight latency and power constraints of edge devices, we propose Active Vision Transformers (aViTs), an architecture that can adapt pre-trained task-agnostic vision foundation models, such as DINO, to be more compute efficient via foveated tokenisation. We add a persistent lightweight spatial memory to accumulate dense scene features over time and show aViTs can accurately capture the features from a range of different teacher models. To our knowledge, we outperform all other active vision foundation models on 2D image tasks such as segmentation and depth prediction, with comparable/fewer FLOPs and only 22 hours of training on a single GPU. We show that an aViT can achieve results that are competitive with a full ViT-B/L encoder while being up to 10$\\times$ computationally cheaper. We demonstrate our method with VGGT-Omega's encoder running in real-time 37 fps (iPhone 13). Project Page: https://www.shinjeongkim.com/avit/",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

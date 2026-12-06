@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.1002-adfm.79964",
+ "kind": "paper",
+ "title": "Ambient‐Dried, Superelastic, Ultralight Cellulose Nanofiber‐Based Aerogels for High‐Efficiency Piezoresistive Sensing and Electromagnetic Interference Shielding",
+ "authors": [
+  "Jie Wei",
+  "Chao Ma",
+  "Yue Zhou",
+  "Jia-Yue Huo",
+  "Rui Zhao",
+  "Zheng-Hang Chen",
+  "Yong Guo",
+  "Li-Na Yang",
+  "Yu-Xia Chen"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1002/adfm.79964",
+ "venue": "Advanced Functional Materials",
+ "ids": {
+  "doi": "10.1002/adfm.79964",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Lightweight bio‐based aerogels have gained increasing attention in wearable sensors owing to their sustainability, high porosity, and tunable porous architectures; however, simultaneously achieving superelasticity, high sensitivity, multifunctionality, and production scalability remains a considerable challenge. Here, we developed a facile and scalable strategy to fabricate ultralight, superelastic, and multifunctional cellulose‐nanofiber‐based aerogels (TCMAl) assisted by Ti\n 3\n C\n 2\n Tx MXene via directional freezing, aluminum‐ion cross‐linking, and ambient drying. Strong multiple interfacial interactions, consecutive conductive networks, and a well‐aligned porous structure collectively endowed the TCMAl aerogel with an ultralow density (16.0 mg cm\n −3\n ), high porosity (>99%), excellent electrical conductivity, and remarkable fatigue resistance. The aerogel exhibited superior sensing performance, including high sensitivity (−13.8 kPa\n −1\n ), low detection limit (4.5 Pa), fast response/recovery, and exceptional cycling stability, enabling the precise monitoring of human motion and subtle physiological activities. Additionally, it delivered remarkable specific electromagnetic shielding effectiveness (9871.8 dB∙cm\n 2\n g\n −1\n ), comparable to the best carbon‐based aerogels, along with robust flame retardancy and favorable degradability. Combined with a deep‐learning algorithm, the TCMAl was integrated into wearable devices for real‐time gesture recognition and sitting‐posture monitoring. This study provides new insights into scalable fabrication of high‐performance multifunctional aerogels and promotes practical applications of cellulose‐based aerogel sensors.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

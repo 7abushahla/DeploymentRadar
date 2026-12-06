@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-tcsi.2026.3725278",
+ "kind": "paper",
+ "title": "An 1.34-TOPS/W, 16-GOPS/mm2 Digital In-Memory-Computing-Based AI Microcontroller Unit Supporting On-Chip Model Fine-Tuning for a TinyML Device",
+ "authors": [
+  "Chuan-Tung Lin",
+  "Seunghyun Moon",
+  "P. Huang",
+  "M. Seok"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TCSI.2026.3725278",
+ "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+ "ids": {
+  "doi": "10.1109/TCSI.2026.3725278",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Recent advances in machine learning (ML) have driven the demand for an artificial intelligent microcontroller unit (AI MCU) that can execute ML workloads under tight energy and memory constraints in a tiny device. In this so-called tinyML research community, on-chip inference has been a primary goal; however, on-chip post-deployment fine-tuning has recently attracted significant research attention. The fine-tuning technique updates the model’s parameters in the field, enabling it to adapt to a non-stationary environment. Recent works adopt fine-tuning techniques at moderate precision (e.g., 8-bit) and demonstrate significant improvements in accuracy, energy efficiency, and model size. In light of this, to truly enable the vision of tinyML, it is essential to create a new class of AI MCUs that support both inference and fine-tuning with high energy efficiency and low latency. To address this need, we present EPIC, a digital in-memory computing (IMC)-based AI MCU that, for the first time, supports post-deployment fine-tuning of deep neural network models with high energy efficiency and low latency. We create EPIC using a top-down approach, starting with workload profiling, then moving to simulator-based performance modeling and optimization, to architecture design, and finally to circuit design and implementation. Through these steps, we strive to improve energy efficiency and latency. The EPIC test chip is fabricated in 28-nm CMOS. EPIC supports both on-chip fine-tuning and inference at record efficiency, throughput, and compute density. EPIC outperforms prior best works by up to $22\\times $ in energy-delay product (EDP) across the standard benchmark software in MLPerf-tiny.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

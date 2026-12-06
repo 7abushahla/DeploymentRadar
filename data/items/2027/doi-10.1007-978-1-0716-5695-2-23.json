@@ -1,0 +1,51 @@
+{
+ "id": "doi-10.1007-978-1-0716-5695-2-23",
+ "kind": "paper",
+ "title": "Advanced Flexible Wearables for Next-Generation Digital Healthcare.",
+ "authors": [
+  "Ke Dong",
+  "Si-Yang Zheng",
+  "Qing-Yi Xian",
+  "Ting-Ting Xiao",
+  "Ying-Ying Zhou",
+  "Ji-Yu Li",
+  "Pu-Xiang Lai"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1007/978-1-0716-5695-2_23",
+ "venue": "Methods in molecular biology",
+ "ids": {
+  "doi": "10.1007/978-1-0716-5695-2_23",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "title",
+  "tagged_at": "2026-12-06T10:48:48Z"
+ }
+}

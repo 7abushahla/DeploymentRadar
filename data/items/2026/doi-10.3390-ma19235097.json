@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.3390-ma19235097",
+ "kind": "paper",
+ "title": "Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives",
+ "authors": [
+  "Jing Wang",
+  "Jia-Qiang Mao",
+  "Yu-Peng Mao"
+ ],
+ "date": "2026-11-29",
+ "url": "https://doi.org/10.3390/ma19235097",
+ "venue": "Materials",
+ "ids": {
+  "doi": "10.3390/ma19235097",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Triboelectric nanogenerators (TENGs) are a rapidly developing technology that converts mechanical energy into electricity. The ability to generate sensing signals directly from movement, together with high sensitivity and mechanical flexibility, makes TENGs promising wearable sensors for sports and health management. This review introduces the operating principles and five working modes of TENGs, then examines the use of TENG-based sensors for action recognition, injury monitoring and protection, as well as rehabilitation assessment. Representative examples cover running, tai chi and badminton, as well as the monitoring of joint sprains, anterior cruciate ligament injuries and gait abnormalities. Particular attention is given to the materials, device designs and sensing performance reported for these applications, linking technological developments to specific monitoring needs. The review also discusses current limitations in environmental tolerance, biocompatibility and integration with machine learning that constrain practical use. Future directions focus on improving environmental adaptability, integrating multimodal sensing technologies and supporting personalized health management. By bringing these applications and challenges together, this review provides a reference for developing TENG-based wearable sensors for action recognition, injury prevention and rehabilitation assessment.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

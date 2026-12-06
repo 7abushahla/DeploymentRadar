@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1007-s44397-026-00106-5",
+ "kind": "paper",
+ "title": "Recent advances in electrochemical biosensors for analytical and bioanalytical applications",
+ "authors": [
+  "Ojas Bhad",
+  "Hemant Kumar Tatapudi",
+  "R. Bairam",
+  "Pavan Kumar Jaini",
+  "Kirankumar Chagarlamudi"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s44397-026-00106-5",
+ "venue": "Discover Sensors",
+ "ids": {
+  "doi": "10.1007/s44397-026-00106-5",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Electrochemical biosensors are sensitive, low-cost and readily miniaturised analytical tools, but their performance in real samples is limited by signal overlap, matrix effects, drift, biofouling and device-to-device variability. Artificial intelligence (AI), here understood as a continuum from chemometric multivariate methods to machine learning (ML) and deep learning (DL), is increasingly used to address these limitations. This review critically examines how AI changes electrochemical biosensing, not only as a downstream signal-processing tool but across the development pipeline: waveform and acquisition design, bioreceptor and interface optimisation, information extraction from multidimensional signals, multivariate calibration and decision-making. We first define AI-integrated biosensing and introduce a methodological framework that distinguishes chemometrics, unsupervised and supervised learning, regression and classification, dimensionality reduction and deep-learning architectures. Amperometric, potentiometric, voltammetric and impedimetric transduction, enzymes, antibodies, aptamers and molecularly imprinted polymers, and nanomaterial, microfluidic and wearable architectures are then discussed in terms of the data they generate. Environmental, food, agricultural and industrial applications, together with clinical diagnostics, therapeutic drug monitoring and wearable/implantable monitoring, are reviewed with emphasis on representative primary studies. A comparative table summarises transducer, bioreceptor, matrix, dataset, model, validation strategy and performance relative to conventional analysis, and a second table maps common analytical problems to computational strategies and their limitations. Particular attention is given to model validation (dataset size, grouped data splitting, data leakage, external and cross-batch validation, domain shift and uncertainty), to the distinction between truly calibration-free operation and model-based multivariate calibration, and to the current regulatory framework, including ICH Q2(R2) and ICH Q14. We conclude that AI provides demonstrable benefits mainly when the measurement is information-rich and validation is rigorous, and we outline priorities for sensor–model co-design, shared datasets and transparent reporting.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

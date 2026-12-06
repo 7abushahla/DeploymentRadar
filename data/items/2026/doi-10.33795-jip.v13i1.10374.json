@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.33795-jip.v13i1.10374",
+ "kind": "paper",
+ "title": "Implementasi Model AlexNet untuk Identifikasi Penyakit Daun Jagung Berbasis Mobile",
+ "authors": [
+  "Ahmad Balya Diwanullatif",
+  "S. Nudin"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.33795/jip.v13i1.10374",
+ "venue": "Jurnal Informatika Polinema",
+ "ids": {
+  "doi": "10.33795/jip.v13i1.10374",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Tanaman jagung memegang peranan krusial sebagai komoditas pangan pokok, namun upaya peningkatan produktivitasnya sering kali terkendala oleh serangan penyakit daun seperti Blight, Gray Leaf Spot, dan Common Rust, sementara identifikasi penyakit secara manual di lapangan memiliki kelemahan fundamental karena sangat bergantung pada keahlian khusus penyuluh dan rentan terhadap kesalahan diagnosis subjektif. Penelitian ini bertujuan untuk mengembangkan aplikasi mobile luring berbasis kecerdasan buatan guna mengidentifikasi penyakit daun jagung secara presisi menggunakan arsitektur Convolutional Neural Network (CNN) AlexNet, memanfaatkan dataset gabungan dari Kaggle dan Mendeley sebanyak 8.040 citra yang diproses melalui tahapan resize, normalisasi matriks, dan augmentasi data dinamis, serta membandingkan efektivitas optimizer SGD (sebagai baseline), Adam, Rectified Adam (RAdam), dan AdamW melalui pendekatan transfer learning. Hasil pengujian menunjukkan bahwa kombinasi metode Direct Fine-Tuning dan optimizer RAdam (Skenario 4) berhasil mencapai tingkat akurasi tertinggi sebesar 98,11%, mengungguli seluruh optimizer pembanding termasuk baseline SGD, dan terhenti secara optimal pada epoch ke-30, dengan bobot terbaik dari epoch ke-20, berkat mekanisme Early Stopping. Model klasifikasi terbaik ini selanjutnya dikonversi ke format TensorFlow Lite (.tflite) agar dapat dieksekusi secara on-device, didukung oleh integrasi basis data SQLite untuk pencatatan riwayat lokal, dan evaluasi akhir di lapangan mengonfirmasi bahwa aplikasi mampu berjalan sangat stabil dengan rata-rata waktu inferensi 1,34 detik per citra serta tingkat kesesuaian prediksi yang sangat baik terhadap kondisi aktual di lapangan. Kesimpulannya, sistem ini terbukti menjadi piranti cerdas yang responsif, mandiri, dan akurat untuk membantu petani dalam pengambilan keputusan penanganan penyakit secara instan di lahan perkebunan.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

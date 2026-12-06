@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.2174-0122103279489304261120093108",
+ "kind": "paper",
+ "title": "Soybean Crop Health Monitoring using Deep Learning: A Review of Aerial and Ground-level Imaging Approaches, Recent Methods and Challenges",
+ "authors": [
+  "K. Shruthi",
+  "Asia Hazareena",
+  "S. Kavitha"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.2174/0122103279489304261120093108",
+ "venue": "International Journal of Sensors Wireless Communications and Control",
+ "ids": {
+  "doi": "10.2174/0122103279489304261120093108",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "People often call soybeans \"Golden Beans\" because they are very healthy, especially as\nthey are high in protein and oil. India ranks 5th in soybean production. Pathogenic infections, pest\ninfestations, and sudden changes in the weather are the major factors that affect the yield of soybean\ncrops. During the early growth phase, it is very important to be able to automatically identify\ndiseases that affect soybean plants. India is currently moving toward using smart farming methods\nthat use technologies such as the Internet of Things (IoT), drones, and Artificial Intelligence (AI) to\nmake farming more productive. Research studies about the usage of Unmanned Aerial Vehicle\n(UAV) input images for diagnosing soybean crop health demonstrate limited results even though\nUAVs are increasingly used to monitor agricultural fields. This narrative review brings together 88\nrecent research studies published between 2020 and 2026, selected from leading peer-reviewed\njournals that use Machine Learning (ML) and Deep Learning (DL) frameworks for stress phenotyping,\ndisease diagnosis, and yield prediction in soybean crops using aerial and ground-level images\ncaptured through UAVs, cameras, and IoT sensor data. The findings reveal that models utilising\nConvolutional Neural Networks (CNNs) can detect intricate visual symptoms with an accuracy\nranging from 92% to 96% but show a 7.85 percentage-point degradation in field conditions. Transformer\narchitectures such as SoyaTrans achieve 94% accuracy with 20.09 MB memory and 14 ms\ninference time, making them suitable for edge devices. In contrast, MaxViT reaches 98.89% accuracy\nbut requires 11.2 GB of GPU memory and 35.2 ms of inference time, necessitating optimization\nfor field use. Combining drone and IoT sensor data allows real-time monitoring of the crops\n(stress and yield), achieving an interpretability score of 91%. Classification models (AgriMAPO:\n90.3% accuracy, AgriFusionNet: 98.94%) and detection systems (AgriMM: 95.2% mAP) show\nmultimodal fusion improves performance by 11.6–50% over unimodal baselines. However, the review\nalso identifies a significant gap in translating these high-performing models into real-time,\nfield-deployable systems. The review evaluates recent advances in AI-based soybean crop health\nmonitoring and highlights future directions supporting Sustainable Development Goals (SDGs) 2.3\nand 2.4.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

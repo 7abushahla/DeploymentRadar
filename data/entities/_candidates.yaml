@@ -1,1 +1,25 @@
-[]
+- name: resource-constrained embedded devices
+  normalized: resource constrained embedded devices
+  items:
+  - doi-10.35870-jtik.v11i1.7689
+- name: FPGA
+  normalized: fpga
+  items:
+  - doi-10.1016-j.neunet.2026.109690
+  - doi-10.1016-j.chaos.2026.119456
+- name: NVIDIA Jetsons
+  normalized: nvidia jetsons
+  items:
+  - doi-10.1145-3801927.3858646
+- name: Jetson-class edge accelerators
+  normalized: jetson class edge accelerators
+  items:
+  - doi-10.1145-3801927.3858646
+- name: microcontroller-class devices
+  normalized: microcontroller class devices
+  items:
+  - doi-10.1145-3801927.3810472
+- name: edge boards
+  normalized: edge boards
+  items:
+  - doi-10.1145-3801927.3810472

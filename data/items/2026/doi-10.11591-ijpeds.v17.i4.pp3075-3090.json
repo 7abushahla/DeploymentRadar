@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.11591-ijpeds.v17.i4.pp3075-3090",
+ "kind": "paper",
+ "title": "Voltage forecasting in IoT systems: classical and AI models",
+ "authors": [
+  "Sandro Carneiro Ribeiro",
+  "Leonardo de Carvalho Vidal"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.11591/ijpeds.v17.i4.pp3075-3090",
+ "venue": "International Journal of Power Electronics and Drive Systems (IJPEDS)",
+ "ids": {
+  "doi": "10.11591/ijpeds.v17.i4.pp3075-3090",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper presents a low-cost internet of things (IoT)-based electrical monitoring system with short-term voltage forecasting using an ESP32 microcontroller. The proposed system integrates electrical measurement, wireless communication, cloud storage, statistical analysis, and forecasting in a real residential installation. Voltage, current, active power, frequency, and power factor were continuously acquired, and the measurement system was experimentally validated against a calibrated reference instrument. The voltage time series was statistically characterized using the Augmented Dickey-Fuller test, autocorrelation function, and partial autocorrelation function, followed by the evaluation of six forecasting approaches: ARIMA, moving average, lagged regression, XGBoost, random forest, and long short-term memory (LSTM). A common chronological testing procedure was adopted to ensure a consistent out-of-sample comparison. Among the evaluated models, XGBoost achieved the best forecasting performance, with a root mean square error (RMSE) of 0.735 V, while random forest and lagged regression produced closely comparable results. The findings indicate that, for the monitored residential voltage series, relatively simple lag-based and machine-learning models can provide competitive short-term forecasting performance without the need for more computationally demanding architectures. These results highlight the relevance of temporal persistence and model complexity when designing IoT-based voltage forecasting systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

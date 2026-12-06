@@ -1,0 +1,22 @@
+{
+ "id": "arxiv-2611.41866",
+ "kind": "paper",
+ "title": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
+ "authors": [
+  "Jebacyril Arockiaraj",
+  "Dhruv Parikh",
+  "Viktor Prasanna"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2611.41866",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.41866",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple element-wise operations, making it well-suited for resource-constrained edge platforms. Recent work enhances HDC accuracy for graph classification via Nyström kernel approximations. Existing FPGA implementations of Nyström-based HDC, however, primarily target small graph benchmarks and execute processing stages sequentially. This limits support for large graphs and increases end-to-end inference latency. To address these challenges, we propose StreamHD, a streaming FPGA architecture for Nyström based HDC graph classification at the edge that supports graphs exceeding on-chip storage capacity while reducing end-to-end inference latency. Implemented on an AMD Zynq UltraScale+ (ZCU104) FPGA, StreamHD achieves an average 3.1x speedup over the non-streaming implementation. Compared with optimized CPU and GPU baselines, StreamHD achieves 14.3x (8.4x) speedup and 199.7x (273.8x) better energy efficiency, respectively.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

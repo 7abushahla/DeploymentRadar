@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1016-j.engappai.2026.116206",
+ "kind": "paper",
+ "title": "Energy-efficient deep learning-based vibration monitoring on parallel ultra-low-power microcontrollers",
+ "authors": [
+  "Amirhossein Kiamarzi",
+  "F. Zonzini",
+  "Amirhossein Moallemi",
+  "Davide Rossi",
+  "Giuseppe Tagliavini"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.engappai.2026.116206",
+ "venue": "Engineering applications of artificial intelligence",
+ "ids": {
+  "doi": "10.1016/j.engappai.2026.116206",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

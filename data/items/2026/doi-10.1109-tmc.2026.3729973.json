@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1109-tmc.2026.3729973",
+ "kind": "paper",
+ "title": "SWS-Net: A Hybrid Spiking Neural Network for Energy-Efficient and Robust WiFi Sensing",
+ "authors": [
+  "Li-Wen Jing",
+  "Yi-Sha Lu",
+  "Ting-Ting Yang",
+  "Jiang-Mao Zheng",
+  "Bo-Wen Zhang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TMC.2026.3729973",
+ "venue": "IEEE Transactions on Mobile Computing",
+ "ids": {
+  "doi": "10.1109/TMC.2026.3729973",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper proposes spiking-aided wifi sensing network (SWS-Net), a novel hybrid neural architecture that seamlessly integrates Spiking Neural Networks (SNNs) with conventional Artificial Neural Networks (ANNs) to achieve robust WiFi-based indoor sensing. WiFi signals provide a cost-effective and device-free approach for detecting human activities, gestures, identities, and other related phenomena. Nevertheless, their performance is often hampered by multipath fading and environmental noise, presenting substantial challenges. Drawing inspiration from the human brain’s remarkable ability to process noisy sensory inputs, SWS-Net combines the inherent noise resilience of spiking neuron dynamics with the powerful feature extraction capabilities of ANNs. We provide a theoretical analysis that contrasts the noise-handling mechanisms of SNNs and ANNs, demonstrating how their synergistic integration enhances both robustness to noise and efficiency during training. Extensive experiments on three representative WiFi sensing tasks show that SWS-Net outperforms baseline models by delivering superior accuracy and faster convergence, thereby confirming its efficacy in complex and dynamic indoor environments.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

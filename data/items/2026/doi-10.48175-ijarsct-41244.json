@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.48175-ijarsct-41244",
+ "kind": "paper",
+ "title": "Artificial Intelligence for Automated Detection and Classification of Sapota (Manilkara zapota) Diseases: A Review of Deep Learning, Metaheuristic Optimization and Edge Deployment",
+ "authors": [
+  "Ujvala Gopalrao Meshram and Dr. Namrata Ansari"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.48175/ijarsct-41244",
+ "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+ "ids": {
+  "doi": "10.48175/ijarsct-41244",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Sapota (Manilkara zapota) is a commercially valuable fruit from the tropics grown in India; however, its yield is consistently hampered by diseases like Phytophthora rot, leaf spots, anthracnose, bacterial rot, and borer infections. Current field diagnoses are based on visual observations, which are time-consuming and inconsistent when applied across large orchards. The review highlights the application of artificial intelligence (AI) to automate the detection and classification of diseases in sapota, primarily focusing on works from 2024 to 2026 and drawing on prior literature in agronomy, pathology, and machine learning for sapota. First, the review summarizes the list of diseases affecting the crop and the available public sapota image datasets; in most cases, these datasets have been developed for grading and freshness determination and not for diagnosing pathology. Previous sapota-specific research involving AI for on-tree grading, defect sorting, and disease classification using EfficientNetV2 is also considered. Then, the use of deep learning methods for detecting/classifying diseases in fruits and leaves of comparable plants, based on CNNs, attention mechanisms, vision transformers, hybrid models, YOLO detectors, and segmentation/severity estimation using foundation models, is examined. The following section analyses hyperparameter optimization using Harris Hawks Optimization, the Sparrow Search Algorithm, and other swarm algorithms, as well as lightweight networks, integer quantization, and explainable AI techniques such as Grad-CAM. Based on the results, many instances are found where models achieve accuracy above 95%. Still, it is rare to find datasets specifically related to sapota fruits that are acquired in the field, labeled for severity, and tested across various seasons, locations, or devices. Based on these results, six research gaps are identified, and a reference AIoT architecture is proposed comprising a metaheuristic-optimized classifier with an attention mechanism, lesion-based severity assessment, risk assessment using climate data, and on-device inference.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,31 @@
+{
+ "id": "arxiv-2612.00997",
+ "kind": "paper",
+ "title": "SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching",
+ "authors": [
+  "Guo-Ying Sun",
+  "Wei-Yu Guo",
+  "Tong Shao",
+  "Yi-Ren Zhao",
+  "Yong-Kui Yang",
+  "Jun-Yu Long",
+  "Chenyang Jiang",
+  "Jian-Yu Chen",
+  "Zi-Yang Rao",
+  "Yan-Dong Guo",
+  "Jie Liu",
+  "Jing-Yong Su"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.00997",
+ "venue": null,
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.00997",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Vision-language-action (VLA) models advance general robotic manipulation by integrating multimodal understanding with action generation. Flow matching action heads improve action prediction performance, while their repeated dense computations impose substantial computational and energy overhead on edge devices. Spiking-based methods alleviate this issue through event-driven discrete computation. However, they often rely on multi-valued representations to balance energy efficiency and information preservation, limiting their potential for further energy savings. In this paper, we explore the potential of the binary spiking network for velocity prediction in flow matching, propose SpikeFlowVLA, which combines a lightweight architecture with logical residual connections to further reduce computational cost and power consumption compared with multi-valued SNNs. To address information retention under binary representations, we design a gated suppressive residual (GSR) module, which preserves shortcut pathways while learning to selectively suppress responses, replacing residual amplitude accumulation with sparse binary transmission. Through this selective fusion, GSR reduces arithmetic energy by 95.15% compared with a dense counterpart and by 69.57% compared with additive fusion in multi-valued SNNs. Beyond energy efficiency, SpikeFlowVLA further achieves superior performance, with success rates of 97.2% on LIBERO, 75.2% on a five-task RoboCasa365 subset, and 85.0% across four real-world humanoid manipulation tasks, outperforming both continuous-valued and spiking baselines.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

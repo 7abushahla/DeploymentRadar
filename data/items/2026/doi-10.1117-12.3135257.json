@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1117-12.3135257",
+ "kind": "paper",
+ "title": "Design of integrated service system based on optical micro-expression recognition and environmental perception for solitary elderly",
+ "authors": [
+  "Jing Xu",
+  "Ting-Jie Zhang"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1117/12.3135257",
+ "venue": "Third International Conference on Communication, Information, and Digital Technologies (CIDT 2026)",
+ "ids": {
+  "doi": "10.1117/12.3135257",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "With the rapid aging of the global population, indoor safety monitoring for solitary elderly has become an urgent practical demand. Traditional single-mode monitoring systems separate optical facial analysis and environmental sensing processing pipelines, leading to high false alarm rates and insufficient perception ability of subtle emotional changes. To solve this problem, this paper constructs an integrated intelligent service system for solitary elderly home monitoring. First, a lightweight multi-scale dilated residual network (MS-DResNet) is designed to extract multi-granularity facial optical texture features under complex uneven illumination. Second, an adaptive optical flow enhancement (AOFE) module is built to amplify tiny facial micro-motion optical flow signals via motion confidence weighting strategy. Third, a channelspatial hybrid spatiotemporal attention network (CSH-STNet) is proposed to realize weighted fusion of visual dual-stream features and environmental time-series data. Experiments are carried out on the public CASME II dataset and the self-built Multi-modal Indoor Perception (S-MIP) dataset. Results show that the proposed system achieves 95.7% overall recognition accuracy and maintains 31 frames per second (FPS) inference speed on low-power edge devices, outperforming the classic dual-stream baseline model by 5.2 percentage points. This lightweight multimodal perception framework provides a reliable technical solution for low-cost smart elderly care monitoring terminals.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

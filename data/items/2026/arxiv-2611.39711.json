@@ -1,0 +1,27 @@
+{
+ "id": "arxiv-2611.39711",
+ "kind": "paper",
+ "title": "Efficient Scheduling Exploration for Secure DNN Accelerators",
+ "authors": [
+  "Wei Xuan",
+  "Rongliang Fu",
+  "Zihao Xuan",
+  "Libo Shen",
+  "Lang Feng",
+  "Yuzhong Jiao",
+  "Tsung-Yi Ho",
+  "Zhongrui Wang"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2611.39711",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.39711",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Modern Deep Neural Networks (DNNs) are now deployed in domains such as autonomous driving, biomedical imaging, image recognition, and object detection, spurring the development of specialized hardware accelerators to meet stringent performance demands. In these settings, security is a first-order concern because model training is costly and both training and inference data may be sensitive. Although prior work has introduced protection mechanisms for DNN accelerators, two major inefficiencies remain. First, existing schemes often ignore tile-induced overlaps during computation, leading to redundant security operations and repeated data accesses. Second, they overlook the off-chip traffic caused by authentication metadata, which aggravates memory-bandwidth bottlenecks and degrades end-to-end performance. To address these challenges, we propose Seculor, a scheduling framework for secure and efficient DNN accelerators that exploits the deterministic structure of inference workloads. Seculor introduces a fusion-aware chunking scheme to remove redundant security computations and data accesses caused by tile overlaps. Additionally, it adopts a two-level hierarchical authentication strategy that uses tile-based verification for partial sums and chunk-based verification for feature maps to reduce off-chip metadata accesses. Seculor integrates with existing DNN accelerator architectures without substantial hardware changes. Across representative workloads and hardware configurations, Seculor improves performance by 50.2% on average and reduces the memory traffic of security metadata by 91.2% compared with state-of-the-art secure DNN execution approaches.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

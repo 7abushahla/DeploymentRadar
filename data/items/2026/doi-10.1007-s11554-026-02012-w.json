@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1007-s11554-026-02012-w",
+ "kind": "paper",
+ "title": "SFA-YOLO: a lightweight small object detector with asymmetric computational reallocation for UAV vision",
+ "authors": [
+  "Xin-Ping Wang",
+  "Yu-Feng Song",
+  "Yun-Ming Wang",
+  "Meng-Hua Chen"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s11554-026-02012-w",
+ "venue": "Journal of Real-Time Image Processing",
+ "ids": {
+  "doi": "10.1007/s11554-026-02012-w",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper presents Scale-Focused Asymmetric YOLO (SFA-YOLO), a lightweight detector for unmanned aerial vehicle (UAV) small-object detection. Starting from YOLOv5s, the design combines a Truncated High-Resolution Feature Pyramid (T-HRFP), Ghost-based feature generation, an asymmetric re-parameterized neck (Asym Rep-Neck), and lightweight spatial pyramid pooling (SPPF-L). T-HRFP replaces the stride-32 detection output with a stride-4 output, while the neck uses a 1:2:2 channel ratio to limit deeper feature widths. SPPF-L uses grouped pointwise convolutions for channel projection and serial max pooling for spatial aggregation. Under a common inference-complexity protocol, SFA-YOLO contains 1.97 million parameters and requires an estimated 7.75 billion floating-point operations (GFLOPs) at a nominal input size of 640 pixels, reductions of 71.9% and 51.0% relative to YOLOv5s. Across three independent training runs on VisDrone validation, it achieves 36.01%±0.32%\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$36.01\\%\\pm 0.32\\%$$\\end{document} average precision at an intersection-over-union threshold of 0.50 (AP50) and 19.67%±0.25%\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$19.67\\%\\pm 0.25\\%$$\\end{document} averaged over thresholds of 0.50:0.95 (AP50:95) (mean ± standard deviation). After supervised fine-tuning on HIT-UAV, it achieves 80.17% AP50 on the complete test partition. On MaixCAM Pro, SFA-YOLO reduces detection latency by 17.61% relative to YOLOv5s. On Jetson Nano, optimized deployment achieves 11.740 frames per second (FPS) with a 56.56% smaller engine file. These results show that SFA-YOLO retains high-resolution detection capability with reduced model size and has been deployed and evaluated on both neural processing units and graphics processing units.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

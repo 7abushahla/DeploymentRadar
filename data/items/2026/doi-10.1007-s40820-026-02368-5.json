@@ -1,0 +1,30 @@
+{
+ "id": "doi-10.1007-s40820-026-02368-5",
+ "kind": "paper",
+ "title": "Growth-Controlled and Sequence-Induced p-n Homostructure-Based Flexible Motion Sensor with Enhanced Piezoelectric Response",
+ "authors": [
+  "Zhong-Hao Liu",
+  "Shu-Ren Guo",
+  "Pei-Yun Li",
+  "Shang Li",
+  "Hu-Lin Liu",
+  "Bin Hu",
+  "Ke Deng",
+  "Yan-Xiang Chen",
+  "Xuan-Pu Dong",
+  "Paul K. Chu",
+  "Hua-Tang Cao"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s40820-026-02368-5",
+ "venue": "Nano-Micro Letters",
+ "ids": {
+  "doi": "10.1007/s40820-026-02368-5",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Sequence-induced p-n homojunction couples c-axis orientation with interfacial carrier regulation for enhanced piezoelectricity. Built-in electric fields suppress charge screening and promote polarization-charge separation, yielding a sensitivity of 5.03 V N−1 and response/recovery times of 0.5/1.1 ms. The flexible sensor enables accurate detection of subtle and large-scale human motions, achieving 95.3% accuracy in gesture recognition Sequence-induced p-n homojunction couples c-axis orientation with interfacial carrier regulation for enhanced piezoelectricity. Built-in electric fields suppress charge screening and promote polarization-charge separation, yielding a sensitivity of 5.03 V N−1 and response/recovery times of 0.5/1.1 ms. The flexible sensor enables accurate detection of subtle and large-scale human motions, achieving 95.3% accuracy in gesture recognition Flexible ZnO-based piezoelectric sensors are promising candidates for advanced wearable sensors employed in human-motion monitoring, gesture recognition, and human–computer interactions owing to their high intrinsic sensitivity, rapid response, and self-powered operation. In this study, a novel thin-film architecture is engineered through radio-frequency magnetron sputtering that integrates a bilayer n-type sequential induction layer (N-OIL-2) with donor (Al)–acceptor (N) co-doped p-type ZnO (P-ZnO), forming an orientation-inducing p-n homojunction (N-OIL-2/P-ZnO). This design enables simultaneous control over crystallographic orientation and charge-carrier modulation, leading to substantially enhanced piezoelectric output. The resulting sensor achieves ultrafast response and recovery times (0.5/1.1 ms), a markedly improved sensitivity of 5.03 V N−1 (~ 7.5 ×), and a maximized open-circuit voltage of 6.47 V (~ 9.5 ×), while preserving excellent mechanical robustness under cyclic impact and bending. A deep learning regression framework is further implemented to decode and classify the characteristic signals generated during multiple operations of the device, allowing accurate detection of minute pressure variations with a recognition accuracy of 95.3%. This study establishes an effective route for coupling orientation engineering with p-n homojunction modulation and demonstrates its considerable potential for high-performance wearable piezoelectric sensing systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

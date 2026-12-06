@@ -1,0 +1,26 @@
+{
+ "id": "doi-10.1109-tc.2026.3732263",
+ "kind": "paper",
+ "title": "RT-DPU: Scheduling Real-Time Tasks With Heterogeneous Multi-DPU Engines",
+ "authors": [
+  "Hai Ren",
+  "Yun-Long Yu",
+  "Wei Zhang",
+  "Ze-Lin Du",
+  "Zi-Li Shao",
+  "Nan Guan",
+  "Lei Ju"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TC.2026.3732263",
+ "venue": "IEEE transactions on computers",
+ "ids": {
+  "doi": "10.1109/TC.2026.3732263",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The rapid growth of AI applications in real-time systems has heightened the demand for efficient acceleration techniques for convolutional neural network (CNN) inference. Field-programmable gate arrays (FPGAs) have emerged as a promising solution due to their energy efficiency and predictable timing behavior. Among various FPGA-based designs, the Deep Learning Processor Unit (DPU) released by Xilinx has become a popular choice for accelerating CNN inference. However, the standard toolchain for the Xilinx DPU supports only the deployment of homogeneous DPU architectures, which limits flexibility and resource utilization for multi-task workloads. This paper introduces RT-DPU, a systematic approach for the automated deployment of heterogeneous multi-DPU engines on FPGAs. Our method aims to meet real-time deadlines for a set of CNN inference tasks while minimizing FPGA fabric resource consumption. First, we develop a performance model that captures the combined impact of DPU compute capacity, resource usage, and CNN model characteristics. Based on this model, we propose a heuristic-based scheduling algorithm that partitions CNN tasks into segments and maps them to appropriate DPUs, reducing response times and balancing utilization. We further introduce an automated architecture selection algorithm to identify the optimal mix of heterogeneous DPU types for a given workload. We evaluate RT-DPU on a Xilinx ZCU102 platform. Experimental results demonstrate that RT-DPU consistently meets all task deadlines while reducing BRAM consumption by up to 34.6% compared to conventional homogeneous DPU baselines. Moreover, RT-DPU successfully schedules task sets that homogeneous deployments fail to complete within their timing constraints.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

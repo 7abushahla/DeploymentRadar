@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.1109-led.2026.3748181",
+ "kind": "paper",
+ "title": "A Reconfigurable Device Integrating Ferroelectric Capacitance and Memristor Functions for Mismatch-Free Neuromorphic Computing",
+ "authors": [
+  "Xin-Hang Liu",
+  "Bin Cai",
+  "Jin-Hui Li",
+  "Chao Wu",
+  "Kun-hsein Chen",
+  "Ya-Fen Yang",
+  "D. W. Zhang",
+  "Chen Wang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/LED.2026.3748181",
+ "venue": "IEEE Electron Device Letters",
+ "ids": {
+  "doi": "10.1109/LED.2026.3748181",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Nonvolatile memory (NVM) devices are foundational for neuromorphic computing, yet conventional resistive synapses output only positive weights. Signed weights commonly require two-transistor–two-resistor (2T2R) differential cells or peripheral circuits, introducing hardware, programming, and conductance-matching overheads. In this work, we demonstrate an annealing-free, dual-functional ITO/HZO/Ti/Pt device that natively integrates ferroelectric and memristive switching within a single back-end-of-line (BEOL)-compatible stack. In the proposed two-transistor–one-resistor–one-capacitor (2T1R-1C) synapse, ferroelectric polarization encodes the weight sign, while multilevel resistive conductance independently encodes its magnitude. Using this topology and the measured device characteristics, we performed hardware-aware ResNet-18 inference simulations for PathMNIST classification. The proposed scheme avoids pairwise resistive random-access memory (RRAM) conductance matching and achieves a test area under the curve (AUC) of 0.915 under 4-bit quantization, demonstrating its potential for edge neuromorphic computing.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

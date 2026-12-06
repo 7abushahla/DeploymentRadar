@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1038-s41598-026-76238-w",
+ "kind": "paper",
+ "title": "Deep learning-based fine-grained intrusion detection for IIoT",
+ "authors": [
+  "Wahab Ahmad",
+  "Laiq Khan",
+  "Dilshad Sabir",
+  "Affaq Qamar"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1038/s41598-026-76238-w",
+ "venue": "Scientific Reports",
+ "ids": {
+  "doi": "10.1038/s41598-026-76238-w",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The Industrial Internet of Things (IIoT) has played a crucial role in industrial process automation. However, the connectivity of these IoT devices to the internet exposes them to potential cyber threats. Detecting threats is a challenging task due to the complex and heterogeneous nature of these networks, which necessitates a self-learning, autonomous Network Intrusion Detection System (NIDS). Current research focuses on the coarse-grained detection of cyber attacks in the IIoT. However, fine-grained detection can improve incident response, enhanced threat intelligence, and more effective security analytics. In this paper, a fine-grained detection framework using various recurrent networks is proposed, specifically designed for identifying threats. It is evaluated on the Kitsune Network Attack dataset and has proven highly effective within a given threat landscape. To defend IIoT systems/networks, the proposed dataset-specific fine-grained approach provides a proactive, efficient, and self-learning autonomous multi-vector threat detection mechanism. The Kitsune Network Attack dataset contains 21 million instances and nine types of malware is utilized for experimental evaluation. Different deep learning models are trained and tested to detect all nine types of malware. Among the proposed models, the DNN-LSTM hybrid model achieved the highest detection accuracy and F1 score, both at 99%. The DNN-LSTM hybrid model shows 83% accuracy in attack classification with class weighted loss and time-aware data splitting. These results underscore the potential of the proposed approach in improving incident response, threat intelligence, and overall security analytics for IIoT networks.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,29 @@
+{
+ "id": "doi-10.1109-tcsi.2026.3726936",
+ "kind": "paper",
+ "title": "DIB-CIM: An Energy-Accuracy Balanced Analog Compute-in-Memory MRAM Using Dynamic-Input-Block Size Arithmetic With Dynamic-Resolution ADC",
+ "authors": [
+  "Wei-Chong Chen",
+  "Ning-Yuan Yin",
+  "Gui-Quan Zhang",
+  "Rui-Da Hong",
+  "Xiang-Yu Li",
+  "Xi-Yi Chen",
+  "Nan Li",
+  "Cai-Hua Wan",
+  "Xiu-Feng Han",
+  "Zhi-Yi Yu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TCSI.2026.3726936",
+ "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+ "ids": {
+  "doi": "10.1109/TCSI.2026.3726936",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Analog non-volatile compute-in-memory (nvCIM) is promising for energy-efficient DNN acceleration on AI edge devices, but its performance is limited by the high power consumption of analog-to-digital converters (ADCs). Increasing the number of activated word lines (WLs) can reduce ADC accesses and improve energy efficiency, but it narrows the readout margin and degrades computational accuracy. This work presents DIB-CIM, an SOT-MRAM-based analog nvCIM architecture implemented with a 28-nm CMOS process, featuring adaptive computational resource allocation and input data distribution awareness. The proposed dynamic input block (DIB) scheme adjusts WLs activation according to effective input-bit significance and 0/1 input distribution. By integrating leading effective bit detection (LEBD), input data distribution detection (I3D), zero-skipping, and a dynamic-resolution ADC (DR-ADC), DIB-CIM reduces ADC accesses and improves the energy–accuracy trade-off without requiring model-weight retraining. Implemented using a 28-nm $128\\times 128$ SOT-MRAM crossbar, DIB-CIM achieves 90.07%, 90.49%, 71.62%, and 70.38% accuracy across four CIFAR10/100 workloads, respectively, while reducing latency by 12%, 14%, 16%, and 15% over the fixed-B=8 baseline, excluding zero-skipping mechanism. It also achieves an energy efficiency of 20.10(Average) TOPS/W, demonstrating its effectiveness for energy-efficient edge-AI CIM implementations.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

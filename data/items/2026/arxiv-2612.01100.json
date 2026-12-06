@@ -1,0 +1,27 @@
+{
+ "id": "arxiv-2612.01100",
+ "kind": "paper",
+ "title": "A 65 nm Sleep Monitoring IC with Integrated Multi-Modal Neural Interface and Mixed-Precision Deep Learning Accelerator",
+ "authors": [
+  "Yuhan Hou",
+  "Yaqian Xu",
+  "Xinyu Chen",
+  "Savanna Blade",
+  "He Jia",
+  "Andrew Abdel Malak",
+  "Andrew G. Richardson",
+  "Xilin Liu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01100",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.01100",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Sleep modulation has shown promise for treating sleep disorders and enhancing memory consolidation, motivating low-power wearable devices for overnight sleep monitoring and real-time sleep staging. This paper presents a multi-modal sleep monitoring IC integrating low-noise EEG and PPG front ends with a mixed-precision DL accelerator. A lightweight mixed-precision DL model, MS-EEGNet, is developed for sleep staging, particularly deep-sleep detection required for sleep modulation. Fabricated in 65 nm CMOS technology, the IC integrates an EEG amplifier that achieves an input-referred noise of $0.9\\,μ\\mathrm{V}_{\\mathrm{rms}}$ over 0.5 to 70 Hz, a PPG front end that provides a dynamic range of 95.9 dB, and a DL accelerator that achieves a peak efficiency of 6.42 TOPS/W. The IC has been integrated into a miniature wearable device and validated in overnight sleep experiments. Measured results clearly show essential sleep-related patterns in both EEG and PPG signals. The quantized MS-EEGNet model successfully detects deep sleep with an average sensitivity of 95.59% and a specificity of 90.76% across four nights of custom recordings, yielding results comparable to those obtained on a public dataset. Overall, this work demonstrates unique capabilities and robust performance, showing promise for enabling high-impact sleep monitoring and modulation applications.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

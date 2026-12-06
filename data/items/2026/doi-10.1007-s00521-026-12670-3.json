@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1007-s00521-026-12670-3",
+ "kind": "paper",
+ "title": "Adaptive potential field modulation via spiking autoencoder for energy-efficient neuromorphic inference in robot navigation",
+ "authors": [
+  "L. Patané",
+  "Antonino Maio",
+  "M. Xibilia"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s00521-026-12670-3",
+ "venue": "Neural computing & applications (Print)",
+ "ids": {
+  "doi": "10.1007/s00521-026-12670-3",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

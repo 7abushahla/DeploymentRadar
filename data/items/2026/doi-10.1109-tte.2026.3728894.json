@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1109-tte.2026.3728894",
+ "kind": "paper",
+ "title": "A Hierarchical Differential Transfer Learning Network for BLDCM Fault Diagnosis Across Complex Conditions",
+ "authors": [
+  "Zhen-Yu Wu",
+  "Cheng-Zhen Meng",
+  "Hui Wang",
+  "Yong-Bin Liu",
+  "Si-Liang Lu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TTE.2026.3728894",
+ "venue": "IEEE Transactions on Transportation Electrification",
+ "ids": {
+  "doi": "10.1109/TTE.2026.3728894",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The brushless direct current motor (BLDCM) is widely adopted for electric vehicles due to its high efficiency and reliability. However, speed fluctuations and load changes under cross-operating conditions lead to significant feature distribution drift. This phenomenon severely limits the generalization performance of traditional models. Moreover, existing data-driven solutions face a critical tradeoff between diagnostic accuracy and computational efficiency. This often results in models that are either too fragile for dynamic environments or too resource-intensive for edge deployment. To address these challenges, this article proposes a lightweight temporal differential fusion attention neural network (TDFANN). This network is combined with a physics-informed hierarchical transfer learning strategy to enable efficient interturn short-circuit diagnosis under cross-operating conditions. First, the TDFANN integrates a feature decoupling module, a backbone for long-range temporal feature extraction, and a lightweight attention mechanism. Second, a grouped transfer strategy based on parameter sensitivity analysis is introduced. This strategy enables low-data and low-latency adaptation from a single source domain to complex target domains. Finally, experiments on the platform validate the generalization and effectiveness of the model. Experimental results demonstrate that the proposed model achieves a fault diagnosis accuracy of 98.84% under complex operating conditions. With a model size of 2.18 MB and an inference time of 16.8 ms, it satisfies the real-time constraints of industrial edge devices while ensuring robust diagnosis.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

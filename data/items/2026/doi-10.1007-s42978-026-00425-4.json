@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1007-s42978-026-00425-4",
+ "kind": "paper",
+ "title": "Spiking Neural Networks Predict Trial-Level Fission Illusion From EEG Time-Frequency Dynamics",
+ "authors": [
+  "Hao-Ping Yang",
+  "Jia-Xin Wang",
+  "Bo-Xuan Zhang",
+  "Ye Mao",
+  "Li-Zhong Chi",
+  "Kuan Tao"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s42978-026-00425-4",
+ "venue": "Journal of Science in Sport and Exercise",
+ "ids": {
+  "doi": "10.1007/s42978-026-00425-4",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

@@ -1,0 +1,26 @@
+{
+ "id": "doi-10.1109-jsen.2026.3745399",
+ "kind": "paper",
+ "title": "A Bionic Cracked Flexible Pressure Sensor With High Sensitivity for Human Motion and Physiological Signal Monitoring",
+ "authors": [
+  "Yan Li",
+  "Si-Cheng Zong",
+  "Hua-Xu Zhou",
+  "Yi-Peng Wang",
+  "Wen-Hao Yang",
+  "Zhi-Kang Sun",
+  "Fu-Ling Yang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JSEN.2026.3745399",
+ "venue": "IEEE Sensors Journal",
+ "ids": {
+  "doi": "10.1109/JSEN.2026.3745399",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Flexible pressure sensors offer instant feedback on human movement characteristics and posture due to their favorable conformal contact with the skin. This capability not only enables accurate assessment of motor function but is also essential for the prevention and management of neurological disorders. However, the magnitude of skin changes during human movement is extremely weak, and subtle differences between different movements are difficult to distinguish accurately, posing a great challenge to sensors with high sensitivity and low detection limits. To address this issue, we have designed a bionic cracked flexible pressure sensor with high sensitivity, wide detection range, and low detection limit by drawing on the highly sensitive slit receptors in the legs of arthropods. We further investigated the tiny signal amplification mechanism of the slit receptors and the sensing mechanism of bionic metal cracks. The fabricated sensor exhibits extremely high sensitivity (94 843 kPa−1) and a low detection limit of 0.07 g (4 Pa) over a wide pressure range (4 Pa–100 kPa). Our sensors can accurately monitor a wide range of human movement parameters such as wrist pulse before and after exercise, respiratory status after exercise, and leg muscle changes. By employing machine learning, our sensor achieves precise and intelligent recognition of various hand movements, with an accuracy up to 97.6%. Our flexible pressure sensors demonstrate outstanding efficiency and practicality in motion parameter monitoring for disease prevention and are expected to be widely used in the future in areas such as electronic skin, wearable devices, and human–computer interaction.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

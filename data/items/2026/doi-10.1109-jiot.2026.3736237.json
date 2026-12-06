@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1109-jiot.2026.3736237",
+ "kind": "paper",
+ "title": "Sliding Mode Control Based on RBF Neural Network Approximation for Doubly Salient Electromagnetic Generator",
+ "authors": [
+  "Wei-Li Dai",
+  "Yu Miao",
+  "Hongrui Shan"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3736237",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3736237",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "To avoid the voltage regulation performance degradation of the doubly salient electromagnetic generator (DSEG) system under wide speed fluctuations and large load changes, the radial basis function (RBF) neural network is constructed to approximate the DSEG system to improve the voltage regulation accuracy, and the sliding mode control (SMC) is used to enhance the robustness against speed and load variations of the system. The RBF neural network and the sliding mode controller are constructed, and the stability conditions of the system and the selection principle of the control parameters are derived based on Lyapunov stability theory. The field-circuit coupling simulation model of the DSEG system is established, and the steady-state performance of the system is simulated and analyzed. The field programmable gate array (FPGA) is used as the operation unit of the control strategy in this article to achieve the balance of accuracy and speed. This balance is especially reflected in the implementation of activation functions in the hidden layer of neural network controllers. The proposed algorithm control law and pulse width modulation (PWM) control signals are generated using the hardware description language, and the feasibility of the control law and PWM control signals based on FPGA operation is ensured by building a control signal test platform for experimental verification. The experimental results show that the DSEG system under the SMC based on the RBF neural network approximation has good voltage regulation accuracy and steady-state performance.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

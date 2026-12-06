@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.3389-fpls.2026.1963619",
+ "kind": "paper",
+ "title": "MLA-YOLO11n: a tomato disease detection model with adaptive weighted loss and multi-scale feature fusion for diverse environments",
+ "authors": [
+  "Ji-Hong Sun",
+  "Xin-Rui Wang",
+  "Zhao-Cheng Sun",
+  "Zheng Zhou",
+  "Yan Yang",
+  "Jiang-Quan Chen",
+  "Ye Qian",
+  "Can-Yu Wang"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.3389/fpls.2026.1963619",
+ "venue": "Frontiers in Plant Science",
+ "ids": {
+  "doi": "10.3389/fpls.2026.1963619",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Rapid, accurate tomato disease detection is important for precision plant protection and cultivation management. In real-world planting environments, however, lesion scale variations, weak early-stage symptoms, variable illumination, foliage occlusion, complex backgrounds, and high inter-class similarity cause insufficient feature extraction, false positives, and missed detections, while mobile deployment imposes strict constraints on model complexity.\n \n \n \n This study developed MLA-YOLO11n, a lightweight tomato disease detection model based on YOLO11n that integrates multi-scale feature enhancement with an adaptive weighted loss. Multi-Scale Grouped Dilated Convolution (MSGDC) was combined with C3k2 to extract spatial features across varying lesion scales via convolutional branches with different dilation rates. A Lightweight Grouped Attention (LWGA) module was introduced into the multi-scale detection branches to jointly model positional, local, medium-range, and global context, enhancing features of key diseased regions while suppressing background interference. Adaptive Threshold Focal Loss (ATFL) dynamically adjusted loss weights by classification difficulty to alleviate training bias from class imbalance and abundant background samples. For edge evaluation, the trained model was converted to TFLite with INT8 quantization and deployed locally on an OPPO Reno4 SE smartphone.\n \n \n \n On the simple-background dataset, MLA-YOLO11n achieved a Precision of 0.968, Recall of 0.890, mAP@0.5 of 0.907, and mAP@0.5:0.95 of 0.818; its mAP@0.5 exceeded that of YOLO11n by 0.9 percentage points, with 3.83 M parameters and 7.50 GFLOPs. On two independent test sets excluded from training and validation, mAP@0.5 reached 0.9696 and 0.9764. On the complex-background dataset, Precision, Recall, mAP@0.5, and mAP@0.5:0.95 were 0.949, 0.921, 0.963, and 0.723, respectively. Grad-CAM visualizations showed stronger feature focus on actual diseased regions and reduced activation on irrelevant backgrounds. After INT8 quantization and local TFLite deployment, model size decreased to 5.55 MB with a 1.31× to 1.34× inference speedup.\n \n \n \n Consistent accuracy across the independent test sets and complex-background dataset indicates that MLA-YOLO11n generalizes well under foliage occlusion, complex textures, and different infected plant parts. Its small size and accelerated on-device inference make the model well suited for mobile tomato disease monitoring in natural cultivation environments.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

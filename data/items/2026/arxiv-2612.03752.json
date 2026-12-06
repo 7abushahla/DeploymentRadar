@@ -1,0 +1,29 @@
+{
+ "id": "arxiv-2612.03752",
+ "kind": "paper",
+ "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+ "authors": [
+  "Mohammed Nabeel",
+  "Akashdeep Saha",
+  "Armin Darjani",
+  "Buddhi Perera",
+  "Akash Kumar",
+  "Michail Maniatakos",
+  "Ramesh Karri",
+  "Ozgur Sinanoglu",
+  "Paul Gratz",
+  "Johann Knechtel"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03752",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03752",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall. If that check is misconfigured or bypassed, the request reaches a fully functional IP and is served like any other. We propose \\emph{functional leasing}: the IP itself stays locked, and it performs its intended function only for a request that carries a valid, time-limited lease for that caller. We build on logic locking, turning it from a one-time activation step at manufacturing into a check made on every request. A root of trust issues each lease as a public credential encoded in a single error-correcting-code word, which carries both the key that unlocks the IP and the proof of who may use it. A small wrapper at the IP verifies the credential against a caller ID attached by trusted hardware and keeps no per-lease state; revoking a lease simply means not renewing it. Our prototype protects an AES accelerator in a Linux RISC-V SoC. A Linux application waits 31.9--32.6~$μ$s for one encryption request on the unprotected accelerator; the lease check adds an expected 1.01~$μ$s ($\\approx 3.1\\%$) to that turnaround time. In a 7~nm process, the credential decoder occupies 0.0085~mm$^2$ and the complete wrapper occupies 0.0133~mm$^2$.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.54097-cpl.77",
+ "kind": "paper",
+ "title": "Knowledge-Guided Neural Architecture Search for Efficient Edge Intelligence",
+ "authors": [
+  "Amelia Richardson",
+  "Benjamin Carter",
+  "Olivia Laurent",
+  "Ethan Wallace"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.54097/cpl.77",
+ "venue": "Computer Life",
+ "ids": {
+  "doi": "10.54097/cpl.77",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Deploying deep neural networks on edge devices requires architectures that are both accurate and fast on the target hardware. Hardware-aware neural architecture search (HW-NAS) automates this design, but its cost is dominated by the number of candidate networks that must be trained, and most search strategies treat every new device as a black box. This paper presents KG-NAS, a knowledge-guided HW-NAS framework that injects four complementary forms of knowledge into an age-regularized evolutionary search: hardware knowledge, an operation-level latency model fitted from 100 on-device measurements and refined online; structural knowledge, which removes degenerate and functionally duplicated cells; training-free knowledge from the NASWOT score; and search knowledge, an online edge-wise operation-utility model that steers mutation and offspring ranking. A predict-then-verify loop ensures that only latency-feasible candidates consume the training budget. Experiments on the NAS-Bench-201 space with the latency of five edge platforms from HW-NAS-Bench (embedded GPU, Raspberry Pi 4, Pixel 3, Eyeriss ASIC, and FPGA) and three datasets show that, with 100 trained candidates, KG-NAS achieves the highest accuracy in 14 of 15 device–dataset settings, reduces the average regret to the best feasible architecture by 46.8% relative to regularized evolution, and reaches the final quality of regularized evolution with 34–49 trained candidates. The hardware-knowledge model attains a Kendall’s τ of 0.95 on the FPGA and 0.95 on the ASIC, whereas FLOPs drops to 0.35 on the embedded GPU.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

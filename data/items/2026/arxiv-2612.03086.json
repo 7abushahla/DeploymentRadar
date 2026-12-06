@@ -1,0 +1,21 @@
+{
+ "id": "arxiv-2612.03086",
+ "kind": "paper",
+ "title": "Batched Robot Collision Checking on a CGLA",
+ "authors": [
+  "Yoshifumi Munakata",
+  "Yasuhiko Nakashima"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03086",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03086",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This study presents the first implementation and evaluation of batched robot collision checking on a CPU-Grounded Linear Array (CGLA). We implement this processing on an FPGA prototype of IMAX3, a CGLA-based accelerator. The prototype achieves lower latency than FCL, a CPU-based collision-checking library, and a $1.08\\times$ speedup over a custom CPU SIMD implementation using NEON on the Cortex-A72. We also compare a 28 nm ASIC projection of IMAX3 with a custom GPU SIMT implementation using CUDA on the Jetson AGX Orin; the CUDA implementation achieves lower latency and estimated energy consumption. Controlled comparisons of optimizations on the FPGA prototype quantitatively demonstrate the contributions of local-memory data reuse, overlap of transfers and computation, and arithmetic parallelism to accelerating collision checking on a CGLA.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-tits.2026.3740188",
+ "kind": "paper",
+ "title": "Long-Distance Pavement Crack Segmentation via Biologically Inspired Visual Mechanism and Spatiotemporal Feature Fusion",
+ "authors": [
+  "Zhen-Guang Zhang",
+  "Bo Peng",
+  "Ting-Yu Zhao",
+  "Ali Rahman"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TITS.2026.3740188",
+ "venue": "IEEE transactions on intelligent transportation systems (Print)",
+ "ids": {
+  "doi": "10.1109/TITS.2026.3740188",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Uncrewed aerial vehicles (UAVs), inspection vehicles, and other platforms have been widely used for road crack acquisition, detection, and segmentation due to their convenience, efficiency, and adaptability. However, under long-distance imaging conditions, the acquired crack images often suffer from small target sizes, weak feature representation, and substantial background interference, resulting from imaging distance, limited resolution, and complex environments. To address these challenges, this paper proposes a multi-source long-distance crack image segmentation network that integrates biologically inspired visual mechanisms with spatio-temporal features, aiming to enhance the perception and segmentation of tiny crack targets in complex environments. Specifically, the Biologically Inspired Multi-Source Crack Segmentation Network (BioCrack-MSNet) consists of three main components: an adaptive biologically inspired image sequence generator, a spatio-temporal feature extraction module, and a high-frequency attention feature fusion module. The adaptive image sequence generator is inspired by the focusing adjustment and magnification mechanisms of biological vision and generates a sequence of gradually zoomed-in crack images based on the input long-distance crack image. The spatio-temporal feature extraction module integrates convolutional neural networks with spiking neural networks to capture fine crack structures as well as correlations across sequential images, thereby mitigating potential information loss. The high-frequency attention feature fusion module enables comprehensive extraction of effective crack features by integrating outputs from different hierarchical levels. Extensive experiments on publicly available UAV-based and vehicle-mounted road crack datasets demonstrate that BioCrack-MSNet achieves state-of-the-art segmentation performance. In addition, the road condition assessment results for intelligent transportation systems demonstrate that the proposed method performs well in supporting intelligent transportation infrastructure monitoring and maintenance. The code can be found at https://github.com/zwuser1227/BioCrack-MSNet",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

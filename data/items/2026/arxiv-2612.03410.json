@@ -1,0 +1,22 @@
+{
+ "id": "arxiv-2612.03410",
+ "kind": "paper",
+ "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
+ "authors": [
+  "Nanbing Li",
+  "Yansong Xu",
+  "Yun Liang"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03410",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03410",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Functional coverage closure in register-transfer-level (RTL) verification is often bottlenecked by a long tail of hard-to-hit cross-coverage targets. Reaching these targets requires coupled configuration states, sequential prerequisites, and cycle-accurate events to line up at one sampling event. Simulation and fuzzing rarely align such tightly constrained combinations, whereas bounded model checking (BMC) suffers from state-space explosion at deep sequential bounds. We present Gradus, a semi-formal large language model (LLM) agent framework that closes hard-to-hit functional coverage targets via contract-guided waypoints. From statically sliced RTL context, Gradus formulates lightweight agentic contracts to detect and resolve waypoint orderings that conflict with RTL guards, realizing segments via simulation while solving tight transitions with localized BMC. By extracting verified transitions into a persistent Kernel Memory with counterexample-guided refinement, Gradus reuses valid stimulus fragments across coupled targets and amortizes verification effort. Gradus closes an average of 94.4% of RISC-V processor targets and 92.1% of IP targets while reducing token usage and runtime by up to 48.5% and 40.9% relative to state-of-the-art agentic baselines.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,26 @@
+{
+ "id": "arxiv-2612.02491",
+ "kind": "paper",
+ "title": "FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning and Inference",
+ "authors": [
+  "Dongwhi Kim",
+  "Hyunki Rhim",
+  "Huiseong Choi",
+  "Sumin Kim",
+  "Joohwan Park",
+  "Choong Seon Hong",
+  "Sang Hoon Hong"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2612.02491",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.02491",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "In this paper, we introduce a memory centric learning algorithm suitable for edge devices. In particular, an advanced spike location dependent plasticity(SLDP) algorithm suitable for hardware implementation, FLASCHE, is developed to utilize Content-Addressable Memory(CAM) in a scalable fashion. The algorithm avoids the use of multiplication. Instead, it relies on hardware-friendly pattern matching, counting, summation, and sorting. The algorithm is developed on MNIST dataset, where inputs are 8 bit values. We employ a hybrid input processing data structure where 8 bits of input are used to form convolution filters, while the learning mechanism is based on a subarray of 1 bit spike representations for a pixel location. This hybrid structure enables a compact CAM structure and allows scaling to larger images. On an MNIST dataset, we achieved 97.97% accuracy for software simulation, which could also be achieved in hardware without loss of accuracy. As a proof of concept, we programmed a scaled down learning/inferencing model for a Digits dataset based on our architecture on an FPGA to demonstrate 99.33% accuracy with core learning and inference computation times of 6.9 ms for a 1500 training image dataset and 7.5 $μ$s/image respectively, at a 50 MHz clock rate. Our architecture demonstrates that the algorithm can be applied to fields where low-power, rapid on-device learning is required.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

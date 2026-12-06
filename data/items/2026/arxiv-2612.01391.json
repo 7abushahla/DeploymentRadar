@@ -1,0 +1,28 @@
+{
+ "id": "arxiv-2612.01391",
+ "kind": "paper",
+ "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
+ "authors": [
+  "Huihong Liang",
+  "Longtao Huang",
+  "Zhiyi Zeng",
+  "Youquan Wang",
+  "Dongxuan Jia",
+  "Shida Zhong",
+  "Luping Xiang",
+  "Kun Yang",
+  "Tao Yuan"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01391",
+ "venue": "arXiv",
+ "ids": {
+  "doi": "10.1016/j.vlsi.2026.102836",
+  "arxiv": "2612.01391",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "With the rising demand for voice-activated devices in the internet of things (IoT), optimizing keyword spotting (KWS) for minimal latency, power, and hardware cost remains a critical challenge. This paper introduces EchoChat, an intelligent system-on-chip (SoC) featuring an ultra-low latency, low-power KWS accelerator tailored for real-time voice interaction. We apply multi-dimensional optimizations to a lightweight KWS model, achieving a 98.3% reduction in memory usage and a 98.2% improvement in computation speed. Customized computations in the accelerator, including pipelining, sparsity, approximation, and aggressive diagonal computation, further boost efficiency. Postlayout simulations in a 40 nm CMOS process show that the KWS accelerator achieves 2.98 ms latency, 28.33 $μ\\mathrm{W}$ power consumption, and 0.28 $\\mathrm{mm}^2$ area. Compared with cutting-edge works, the accelerator provides a compact area and low latency. The EchoChat, with a compact 1.34 $\\mathrm{mm}^2$ footprint, delivers competitive performance among other IoT-oriented audio SoCs. Demonstrated on an FPGA prototype, EchoChat represents a significant advancement in energy-efficient, real-time voice processing, paving the way for smarter and more responsive embedded systems.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

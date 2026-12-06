@@ -1,0 +1,25 @@
+{
+ "id": "arxiv-2612.03244",
+ "kind": "paper",
+ "title": "Personalized and Efficient Speech Intelligence via Near-Sensor Hyperdimensional Computing",
+ "authors": [
+  "Chenyu Ge",
+  "Jinlin Wu",
+  "Carlos Lazcano",
+  "Brandon Sanchez",
+  "Minxuan Zhou",
+  "Xiaofan Yu"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03244",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03244",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Next-generation on-device speech intelligence requires efficient personalization on resource-constrained devices. However, neural network-based models are computationally expensive to run on edge devices, while specialized ASICs offer limited flexibility for on-device personalization. In this paper, we propose an efficient, personalized speech intelligence framework based on near-sensor hyperdimensional computing (HDC). HDC is a brain-inspired computing paradigm that uses high-dimensional, low-precision vectors for learning and inference. Our framework encodes Mel features using a fixed, training-free encoder and supports personalization through gradient-free class hypervector updates. We further develop two near-sensor architectures based on ASIC and processing-in-memory (PIM). Across three speech benchmarks on a Raspberry Pi 4B, our method improves accuracy over a lightweight HDC baseline by up to 11.4% and runs up to 2.5x faster than a CNN-based HDC baseline. With only eight labeled samples, personalization improves speaker-specific accuracy from 89.7% to 95.7%, with an overhead of only 8 ms beyond inference. The near-sensor ASIC and PIM designs achieve 5.3-59.0x speedups in end-to-end processing compared with the Raspberry Pi. Our analysis further reveals that HDC encoding dominates latency on the ASIC, whereas Mel feature preprocessing becomes the main bottleneck on PIM, highlighting the need for future algorithm-architecture co-design.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

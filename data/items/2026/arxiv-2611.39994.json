@@ -1,0 +1,26 @@
+{
+ "id": "arxiv-2611.39994",
+ "kind": "paper",
+ "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+ "authors": [
+  "Chao Fang",
+  "Xiaodong Liu",
+  "Robin Geens",
+  "Xiaoling Yi",
+  "Arne Symons",
+  "Yuqi Jiang",
+  "Marian Verhelst"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2611.39994",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.39994",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads. Tree-based speculative decoding (SD) only shifts this bottleneck to verification, where the full prefix KV cache must be reloaded at every step. We observe that most prefix tokens contribute negligibly to verification yet cost the same to load, while the draft model's attention scores offer a free importance proxy for selective KV loading. Building on this insight, we present Glimpse, an algorithm-hardware co-design that turns draft attention into verification bandwidth savings for mobile edge speculative decoding. At the algorithm level, Glimpse introduces a two-pass verification scheme. A lossy pass loads only the top-ranked prefix chunks guided by accumulated draft scores, while a periodic lossless pass merges the lossy-accepted chain with a reduced draft tree into one full-attention re-verification, restoring the target model's greedy output and amortizing its bandwidth cost over many accepted tokens. At the hardware level, Glimpse extends a conventional edge NPU with a lightweight Importance Selection Unit that performs on-chip score accumulation and top-K chunk selection at negligible overhead. Evaluated on six target LLMs and three benchmarks against the state-of-the-art (SotA) EAGLE-3, Glimpse delivers 1.33-1.74x speedup and 1.40-1.76x energy efficiency across 2K-64K contexts, with only 2.7% area overhead over the baseline edge NPU.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

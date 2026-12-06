@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1109-jsen.2026.3741395",
+ "kind": "paper",
+ "title": "Toward Real-Time On-Device Human Sensing Using mmWave ISAC and TinyML",
+ "authors": [
+  "Nabeel Nisar Bhat",
+  "Bjorn Rexhepi",
+  "Siddhartha Kumar",
+  "M. H. Moghaddam",
+  "Rafael Berkvens",
+  "J. Famaey"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JSEN.2026.3741395",
+ "venue": "IEEE Sensors Journal",
+ "ids": {
+  "doi": "10.1109/JSEN.2026.3741395",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Integrated sensing and communication (ISAC) has recently gained significant attention due to its potential applications for human sensing, such as pose estimation, gesture recognition, and localization. Particularly at millimeter-wave (mmWave) frequencies, ISAC benefits from high bandwidth and large antenna arrays, which enable high data rates and improved sensing resolution. This capability is particularly beneficial for applications such as extended reality (XR) and other scenarios where low-latency communication and accurate sensing are critical. However, deploying ISAC solutions on edge and end devices poses significant challenges, especially at mmWave frequencies, where increased computational demands impose greater constraints on memory utilization, processing efficiency, and energy consumption. Current data-driven ISAC solutions based on deep neural networks (DNNs) are often resource-intensive, demanding substantial amounts of memory, computing power, and energy. This can, in turn, result in increased latency and rapid battery drain, making them unsuitable for real-time applications on end devices such as smartphones and XR headsets. In this work, we tackle these challenges by developing a TinyML-based convolutional neural network (CNN) tailored for real-time gesture recognition and pose estimation. We identify and address quantization fragility in multiuser mmWave ISAC systems, where interuser distributional shift leads to severe degradation of accuracy under conventional quantization techniques. The resulting TinyML-optimized CNN achieves a 28-fold reduction in model size with less than 3% accuracy loss in gesture recognition. In addition, the optimized CNN exhibits significantly reduced inference latency and energy consumption in comparison to the baseline.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

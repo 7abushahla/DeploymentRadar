@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1016-j.sysarc.2026.104000",
+ "kind": "paper",
+ "title": "Lossless graph transformations for memory-efficient on-device machine learning",
+ "authors": [
+  "Jongsung Woo",
+  "Seonyeong Heo"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.sysarc.2026.104000",
+ "venue": "Journal of systems architecture",
+ "ids": {
+  "doi": "10.1016/j.sysarc.2026.104000",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

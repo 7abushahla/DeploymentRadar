@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3136538",
+ "kind": "paper",
+ "title": "EdgeNano: real-time task planning for lightweight language models driven by counterfactual distillation",
+ "authors": [
+  "Jiang-Huai Wang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1117/12.3136538",
+ "venue": "International Conference on Computational Intelligence and Multimodal Signal Processing (CIMSP 2026)",
+ "ids": {
+  "doi": "10.1117/12.3136538",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "To address the logical offset problem caused by the loss of causal features in multi-step task planning of lightweight large language models in edge computing environments, this paper proposes an EdgeNano task scheduling architecture driven by counterfactual distillation. The study designs a minimum feasible intervention module based on a structural causal model to generate counterfactual adversarial examples, and combines it with a hidden-layer causal differential alignment loss function to transfer the causal logical features of the teacher model to the micro-network. The accompanying edge-side inference parsing engine utilizes operator fusion and formatted decoding to reduce memory access bandwidth. In deployment tests on NVIDIA Jetson Orin Nano, the EdgeNano with 1.1B parameters achieved a first-token latency of 42.8ms, a task planning success rate of 85.64%, and a logical validity rate of 90.41%, with a total memory usage of 980MB and an average power consumption of 11.4W. This method maintains the stability of long-running programs on devices with limited computing power and reduces hardware energy consumption.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

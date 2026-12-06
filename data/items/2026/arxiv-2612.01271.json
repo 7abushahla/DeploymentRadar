@@ -1,0 +1,22 @@
+{
+ "id": "arxiv-2612.01271",
+ "kind": "paper",
+ "title": "Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion",
+ "authors": [
+  "Yejun Jung",
+  "Dongyun Kim",
+  "Jinsun Park"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01271",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.01271",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Existing Mamba-based diffusion backbones primarily rely on sequential propagation, providing limited mechanisms for explicitly modeling spatial and multi-scale representations. We address this limitation by proposing Mixture-of-Hierarchical Experts (MoH), a Mamba-based diffusion backbone that introduces hierarchical Mamba scanning across multiple spatial resolutions. This hierarchy allows Mamba to capture complementary representations ranging from coarse global structure to fine-grained spatial details. However, the representations and computations required for denoising vary substantially across timesteps, making a fixed hierarchical computation suboptimal. Rather than using a fixed hierarchy, MoH organizes choices in representation scale, feature transformation, and Mamba propagation depth into a structured expert space. These choices are dynamically coordinated according to the denoising state, allowing both spatial representation and sequential processing to evolve throughout denoising. At comparable model scales, MoH substantially improves generation quality in both unconditional and text-conditional settings, reducing FID from 14.27 to 7.99 on CelebA-HQ $256\\times256$ and from 41.80 to 20.00 on MS-COCO, while also reducing GFLOPs and inference latency. Code will be available at https://github.com/yejun2/Mixture-of-Hierarchical-Experts.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

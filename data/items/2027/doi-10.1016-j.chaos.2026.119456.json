@@ -1,0 +1,58 @@
+{
+ "id": "doi-10.1016-j.chaos.2026.119456",
+ "kind": "paper",
+ "title": "Self-organized spiral-wave dynamics in a bi-layer discrete Hopfield neural network array with FPGA realization",
+ "authors": [
+  "Han Bao",
+  "Jian Le",
+  "Jun Ma",
+  "Cheng-Jie Chen",
+  "B. Bao"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1016/j.chaos.2026.119456",
+ "venue": "Chaos, Solitons &amp; Fractals",
+ "ids": {
+  "doi": "10.1016/j.chaos.2026.119456",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "ran-on-device-unmeasured",
+  "platforms": [
+   {
+    "name": "FPGA",
+    "role": "deployed-on",
+    "evidence": "with FPGA realization",
+    "entity_id": null
+   }
+  ],
+  "applications": [],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "title",
+  "tagged_at": "2026-12-06T10:48:30Z"
+ }
+}

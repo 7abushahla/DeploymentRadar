@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1016-j.neucom.2026.135845",
+ "kind": "paper",
+ "title": "SpikingFusion: 4D radar, LiDAR, and camera fusion via spiking neural network",
+ "authors": [
+  "Dong-Hee Paek",
+  "Seung-Hyun Song",
+  "Seung-Hyun Kong"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.neucom.2026.135845",
+ "venue": "Neurocomputing",
+ "ids": {
+  "doi": "10.1016/j.neucom.2026.135845",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

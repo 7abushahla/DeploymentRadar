@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1007-s10791-026-10882-8",
+ "kind": "paper",
+ "title": "A comprehensive survey of facial emotion recognition trends for driver monitoring systems based on convolutional neural networks",
+ "authors": [
+  "Siwar Slimi",
+  "I. Fourati Kallel",
+  "Mohamed Kallel",
+  "M. Fakhfakh"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s10791-026-10882-8",
+ "venue": "Discover Computing",
+ "ids": {
+  "doi": "10.1007/s10791-026-10882-8",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Road accidents caused by unstable driver states remain a major challenge in Intelligent Transportation Systems (ITS), motivating the development of reliable driver monitoring solutions. In this context, Facial Emotion Recognition (FER) has emerged as a promising technique for recognizing driver affective states, such as stress, fear, anger, and distraction. Recent advances in deep learning, particularly Convolutional Neural Networks (CNNs), have contributed to improving the capability of FER systems to learn discriminative facial representations under unconstrained in-vehicle conditions. This paper provides a comprehensive and structured survey of CNN-based FER approaches for Driver Monitoring Systems (DMS), covering the period 2020–2026. A systematic review methodology and bibliometric analysis are adopted to capture recent research trends and ensure analytical consistency. A proposed unified taxonomy categorizes existing methods into deep, lightweight, and hybrid architectures, enabling a comparison of recognition performance, computational efficiency, and real-world deployment feasibility. In addition, this survey provides a critical analysis of benchmark datasets, evaluation protocols, and training strategies, highlighting the limitations of current methods in handling real-world variability. Major deployment challenges are examined. Finally, the paper presents emerging research areas focusing on transformer-based architectures, attention mechanisms, multimodal learning, and TinyML. By synthesizing recent advancements and open challenges, this work provides a comprehensive overview of current progress and future research directions toward the development of robust, scalable, and trustworthy FER systems for next-generation driver monitoring applications.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

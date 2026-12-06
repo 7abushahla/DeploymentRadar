@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1109-jsen.2026.3742817",
+ "kind": "paper",
+ "title": "BRGNet: Blade-Region-Guided Feature Learning for Wind Turbine Blade Defect Recognition From UAV Visual Sensing Images",
+ "authors": [
+  "Jiawei Nian",
+  "Lei Chen",
+  "Yi Zhang",
+  "Dong-Ye Li",
+  "F. Fang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JSEN.2026.3742817",
+ "venue": "IEEE Sensors Journal",
+ "ids": {
+  "doi": "10.1109/JSEN.2026.3742817",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Accurate identification of surface defects from uncrewed aerial vehicle (UAV) visual sensing images is essential for wind turbine blade (WTB) condition monitoring and preventive maintenance. However, complex imaging conditions and subtle interclass differences make blade defects difficult to distinguish in practical wind farm inspections. To address this issue, this article proposes BRGNet, a blade-region-guided feature learning network. A lightweight global perception localization module first extracts blade-centered candidate regions to suppress irrelevant background interference and provide spatial guidance. A fine-grained recognition module then combines multiscale feature extraction with hybrid attention refinement to strengthen defect-sensitive representations. In addition, enhanced focal loss and center-neighbor loss are introduced to improve hard-sample learning and enhance feature-space separability among visually similar defect categories. Experiments are conducted on a real-world UAV inspection dataset collected from wind farms and comprising four typical defect categories: coating shedding, edge cracking, intermediate crack, and pitted surface. BRGNet achieves an accuracy of 96.3% on real-world UAV inspection images. On a Jetson TX2 NX, it achieves 16.5 frames/s with an accuracy of 96.0%, demonstrating the feasibility of performing the complete inference pipeline locally on a resource-constrained edge device. Localization results and ablation studies further validate the effectiveness of the proposed design.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,29 @@
+{
+ "id": "doi-10.3390-s26237536",
+ "kind": "paper",
+ "title": "ANTShapes Benchmarking Datasets for Event-Based Object Classification",
+ "authors": [
+  "Mike Middleton",
+  "Basabdatta Sen-Bhattacharya",
+  "Teymoor Ali",
+  "E. Baikas",
+  "Hakan Kayan",
+  "Oliver Rhodes",
+  "E. Gheorghiu",
+  "Mark L. Vousden",
+  "C. Perera",
+  "M. Trefzer"
+ ],
+ "date": "2026-11-29",
+ "url": "https://doi.org/10.3390/s26237536",
+ "venue": "Italian National Conference on Sensors",
+ "ids": {
+  "doi": "10.3390/s26237536",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Object classification is a fundamental task in security and applied computer vision, typically performed with synchronous frame-based cameras and computing pipelines. These approaches have several practical flaws. The size, weight, and power consumption of the device could prohibit deployment at the extreme edge or in covert sensing environments. In addition, cloud-based or other “off-device” computation approaches raise security concerns because of the transmission of potentially sensitive data. This transmission of data also introduces latency and requires consistent connectivity to the cloud infrastructure to function. The use of Spiking Neural Networks (SNNs) hosted on neuromorphic devices attempts to solve several issues present in this conventional approach. Research into event-based object classification methods is hindered by the lack of high-quality vision datasets to use. To this end, the ANTShapes simulation tool has been previously proposed to create and label event-based vision datasets. In this paper, four novel datasets of varying “difficulties” are created using the tool and are benchmarked against existing event-based datasets commonly used for event-based vision research (N-MNIST, CIFAR10-DVS, DVSGesture, and POKER-DVS). Classification is performed using a convolutional SNN. This work simultaneously provides four datasets with rich details for future experiments to use and demonstrates that the output of the ANTShapes simulation tool is suitable for event-based classification tasks. Separability metrics computed on a hand-crafted event descriptor, without the SNN, produce a difficulty ranking that closely matches that of the SNN, indicating that the ranking largely reflects the data rather than the classifier.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

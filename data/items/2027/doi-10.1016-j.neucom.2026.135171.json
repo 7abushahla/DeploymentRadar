@@ -1,0 +1,58 @@
+{
+ "id": "doi-10.1016-j.neucom.2026.135171",
+ "kind": "paper",
+ "title": "Event-based image occlusion removal with spiking neural networks and diffusion models",
+ "authors": [
+  "Yu-Han Zhang",
+  "Yuan-Pei Chen",
+  "Jie Zhou",
+  "Wei-Hang Peng",
+  "Xiao-De Liu",
+  "Yu-Fei Guo"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1016/j.neucom.2026.135171",
+ "venue": "Neurocomputing",
+ "ids": {
+  "doi": "10.1016/j.neucom.2026.135171",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "image occlusion removal",
+    "evidence": "Event-based image occlusion removal with spiking neural networks and diffusion models",
+    "entity_id": null
+   }
+  ],
+  "precision": [
+   "spiking"
+  ],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "title",
+  "tagged_at": "2026-12-06T10:48:17Z"
+ }
+}

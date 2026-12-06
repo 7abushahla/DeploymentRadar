@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1007-s44291-026-00322-8",
+ "kind": "paper",
+ "title": "A systematic review of embedded machine learning and sensor fusion approaches toward energy-efficient product detection in smart vending machines",
+ "authors": [
+  "Ümit Güler",
+  "Mohammad Ruhul Amin Bhuiyan",
+  "Hayati Mamur"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s44291-026-00322-8",
+ "venue": "Discover Electronics",
+ "ids": {
+  "doi": "10.1007/s44291-026-00322-8",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Smart vending machines rely on cloud-connected and Graphics Processing Unit (GPU) intensive architectures for product detection, while work on Tiny Machine Learning (TinyML) and Edge Artificial Intelligence (Edge AI) has shown that microcontroller-class hardware can detect objects at competitive accuracy below one watt. This paper reports a systematic literature review conducted under the PRISMA 2020 statement. Two parallel search strategies were applied across seven bibliographic and publisher sources, returning 4,832 candidate records, with eligibility criteria specified separately for each stream. After screening and full text assessment, 91 journal articles were retained, of which 30 concern vending and automated retail systems and 61 report inference executed on constrained hardware. Of the 30 vending studies, 26 contribute a detection method. Each was appraised against a six-item reporting checklist, and every power or energy figure quoted carries an explicit measurement evidence level. Three gaps emerge. No eligible study identified in the searches conducted executes detection on microcontroller-class hardware in a vending machine or reports an embedded deployment toolchain. None takes camera data and weight or load cell measurement as joint inputs to a single detection model, although acoustic sensing has been examined here and two reverse vending systems carry load cells outside the model. None of the 30 vending studies reports a quantitative power or energy figure, whereas 45 of the 61 embedded studies report an absolute value and 41 measured it on the device. The review sets out a research agenda for cloud-independent, energy-efficient detection, within which camera and load cell fusion is one candidate among several rather than a preferred design.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

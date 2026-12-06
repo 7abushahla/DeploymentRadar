@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-tmc.2026.3736281",
+ "kind": "paper",
+ "title": "UAV-Assisted Integrated Sensing, Communication and Computation Edge Inference: Task-Driven Joint Design With DAE-VAE",
+ "authors": [
+  "Guo-Fang Wu",
+  "Ye-Jun He",
+  "Xiao-Wen Cao",
+  "M. Guizani"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TMC.2026.3736281",
+ "venue": "IEEE Transactions on Mobile Computing",
+ "ids": {
+  "doi": "10.1109/TMC.2026.3736281",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Integrated Sensing, Communication and Computing (ISCC) has been recognized as a key enabler for realizing the intelligent connectivity vision of 6G. Conventional pipelines struggle to extract high-quality, task-relevant sensing features, degrading the overall performance of the ISCC system. To address this, we propose a UAV-assisted ISCC edge-inference architecture with intelligent feature extraction. A denoising autoencoder (DAE) is employed to achieve intelligent noise suppression during the sensing stage, while a controlled latent-space variational autoencoder (CL-VAE) with a scenario-specific loss function is utilized to perform nonlinear feature extraction and dimensionality reduction of high-dimensional sensing data, thereby learning compact semantic representations. Based on this intelligent sensing architecture, a tightly coupled joint modeling framework among sensing, communication, and computing is further established, and a system resource optimization problem is formulated to maximize the overall discriminant gain. To tackle the non-convexity of the formulated problem, a hierarchical optimization framework is developed, where the outer layer handles the fractional programming via quadratic transformation and enumeration, and the inner layer solves subproblems through second-order cone programming (SOCP) and a Karush-Kuhn-Tucker (KKT)-based water-filling algorithm for fine-grained resource allocation. Simulation results show that the proposed scheme improves inference accuracy by 0.5% to 7.75% over the strongest baseline across the tested bandwidth, energy, and multi-device configurations, achieving up to 97.5% accuracy and demonstrating its feasibility and effectiveness as a promising design paradigm for future 6G systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

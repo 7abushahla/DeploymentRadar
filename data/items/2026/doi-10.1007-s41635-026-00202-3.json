@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1007-s41635-026-00202-3",
+ "kind": "paper",
+ "title": "A Distributed Internet of Learning (DIoL) Framework for TinyML-Based Embedded Anomaly Detection in Power Monitoring Systems",
+ "authors": [
+  "Abdulrahman Albaiz",
+  "Fathi H. Amsaad"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s41635-026-00202-3",
+ "venue": "Journal of Hardware and Systems Security",
+ "ids": {
+  "doi": "10.1007/s41635-026-00202-3",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Resource-constrained microcontrollers can perform autonomous anomaly detection, but independently training models on every device introduces redundant computation. This paper presents an extended Distributed Internet of Learning (DIoL) framework based on the Train Once, Share Everywhere (TOSE) principle, enabling trained TinyML models to be distributed and reused through a cloud-based repository without transferring the original training data. The framework uses an STM32 microcontroller for local K-means training and inference, an ESP32 communication module, and ThingSpeak for model distribution. A trained model is serialized, uploaded, retrieved, and reconstructed for inference without repeating local training. Experimental evaluation used an approximately 15-day mini-fridge power-monitoring dataset containing 43,285 observations and controlled anomaly scenarios. Sequential producer-consumer validation demonstrated equivalent inference results when reusing the retrieved model under the evaluated conditions. The serialized model occupied 323 bytes, while DIoL introduced approximately 1.58 KB of additional Flash memory with no measurable increase in reported SRAM usage. A threshold sensitivity analysis further demonstrated the influence of model parameters on anomaly detection behavior. These findings establish the feasibility of lightweight, repository-based model reuse for compatible resource-constrained embedded devices, while identifying model integrity and broader deployment validation as important considerations.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

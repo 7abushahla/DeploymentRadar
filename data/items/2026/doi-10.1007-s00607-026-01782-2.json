@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1007-s00607-026-01782-2",
+ "kind": "paper",
+ "title": "HERA: history-enhanced risk-aware scheduling for dynamic multi-DNN edge inference",
+ "authors": [
+  "Liang Chen",
+  "Bo Liu",
+  "Wei-Wei Lin",
+  "Yong Zhen"
+ ],
+ "date": "2026-12-04",
+ "url": "https://doi.org/10.1007/s00607-026-01782-2",
+ "venue": "Computing",
+ "ids": {
+  "doi": "10.1007/s00607-026-01782-2",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

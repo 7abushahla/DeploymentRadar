@@ -1,0 +1,9 @@
+{
+ "started": "2026-12-06T10:41:45.948082+00:00",
+ "pulled_arxiv": 2357,
+ "pulled_s2": 429,
+ "passed_filter": 331,
+ "new": 303,
+ "merged": 28,
+ "errors": []
+}

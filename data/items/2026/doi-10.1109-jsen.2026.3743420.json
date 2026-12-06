@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1109-jsen.2026.3743420",
+ "kind": "paper",
+ "title": "An FPGA-Based UAV Imagery Processing System for Five-Day Biochemical Oxygen Demand-Associated River Pollution-Level Classification",
+ "authors": [
+  "Chun-Hsian Huang",
+  "Yu-Hua Hsu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JSEN.2026.3743420",
+ "venue": "IEEE Sensors Journal",
+ "ids": {
+  "doi": "10.1109/JSEN.2026.3743420",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This work presents an FPGA-based uncrewed aerial vehicle (UAV) imagery processing system for classifying river pollution levels associated with five-day biochemical oxygen demand (BOD5) from UAV imagery. RGB-to-spectral reconstruction generates an 11-band RGB-derived spectral representation, which is jointly processed with hue, saturation, and value (HSV) features. A dual-branch cross-channel aggregation (DCCA) network combines these representations at multiple scales. The heterogeneous hardware–software (SW) architecture integrates water-region segmentation, a dedicated RGB-to-spectral reconstruction accelerator, and two neural inference engines for pipelined processing. Classification performance is evaluated using 6844 UAV images with temporally separated training, validation, and test partitions. On the resulting 929-image test partition, DCCA achieves 74.60% accuracy and a macro-F1 score of 0.7484. The AMD Kria KV260 implementation achieves a DCCA classification-inference throughput of 136.90 frames/s and an energy efficiency of 63.38 giga-operations per second per watt (GOPS/W). The measured 1000-image-processing stream averages 35.7 ms per image. These measurements characterize computational performance rather than end-to-end live-flight operation. The results demonstrate the feasibility of the proposed representation fusion and FPGA processing design for the investigated classification task, while sustained live-flight performance and generalization to previously unseen rivers remain to be validated.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

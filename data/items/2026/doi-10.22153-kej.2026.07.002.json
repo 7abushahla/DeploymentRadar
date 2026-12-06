@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.22153-kej.2026.07.002",
+ "kind": "paper",
+ "title": "Automated Hybrid Architecture Optimization for Digital Signal Processing and Artificial Intelligence: A Neural Architecture Search- Driven Approach for Efficient Edge Deployment",
+ "authors": [
+  "Nabil Baban"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.22153/kej.2026.07.002",
+ "venue": "˜Al-œKhawarizmi engineering journal",
+ "ids": {
+  "doi": "10.22153/kej.2026.07.002",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Efficient deployment of integrated digital signal processing (DSP) and artificial intelligence (AI) models on edge devices requires balancing accuracy, latency, energy consumption, and memory constraints. This study proposed an automated hardware-aware hybrid optimization framework on the basis of neural architecture search (NAS) that jointly co-designs DSP and AI architectures for efficient edge deployment. The framework combines reinforcement learning, differentiable NAS, evolutionary refinement, dynamic wavelet basis learning, quantization-aware training, structured pruning, and NSGA-II multiobjective optimization. The framework was evaluated on the ESC-50 benchmark by using hardware measurements on Raspberry Pi 4, Google Coral Edge TPU, and ARM Cortex-M4 platforms. Hardware-measured results on Raspberry Pi 4 showed a 37.5% reduction in inference latency, 40% model compression, 30.3% reduction in energy consumption, and accuracy improvement from 92.3% to 94.7%. Cross-platform hardware validation revealed inference latencies of 40.02 ms on Google Coral Edge TPU and 77.58 ms on ARM Cortex-M4. During the architecture search phase, the framework achieved 42.5% improvement in hypervolume and 48.6% reduction in the inverted generational distance compared with baseline search methods. The latency surrogate attained 3.2 ms MAE with R² = 0.91, 8 Pareto-optimal architectures compared with 3 in the baseline approach, 75% reduction in tradeoff violations, 2.5× compression ratio for the pruned 4-bit model, and hardware-specific inference latencies of 40.02 ms on Google Coral Edge TPU and 77.58 ms on the ARM Cortex-M4 platform. Results confirm that hardware-aware NAS can systematically optimize multiobjective trade-offs between DSP and AI for real-time intelligent edge systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

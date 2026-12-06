@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.26437-bh1ept13",
+ "kind": "paper",
+ "title": "Transformer-Based Image Enhancement and Restoration under Low-Light and Noisy Conditions",
+ "authors": [
+  "M. Keote",
+  "A. Mahalle",
+  "J. M. Bhattad",
+  "R. Keote",
+  "B. Masram",
+  "S. Chiwande",
+  "V. Lande",
+  "D. Bhoyar"
+ ],
+ "date": "2026-11-29",
+ "url": "https://doi.org/10.26437/bh1ept13",
+ "venue": "African Journal Of Applied Research",
+ "ids": {
+  "doi": "10.26437/bh1ept13",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Purpose: This study aims to develop a unified, three-stage transformer-based framework that integrates pre-processing with patch embeddings, feature-aware multi-head self-attention, and global reconstruction for joint illumination correction and noise suppression.\nDesign/Methodology/Approach: This is based on two paired datasets (Low-Light (LOL) and Seeing in the Dark (SID)) which include both added synthetic noise (Gaussian/Poisson) and authentic low-light conditions. Data preparation involves patch size normalisation (to 256x256), brightness randomisation, and degradation-informed linear patch mapping. The second Transformer encoder-decoder explicitly implements a sliding window local self-attention mechanism, multi-granular features and skip links along with cross-attention to avoid global attention contamination by noise and to maintain sharp detail.  Evaluation includes testing with additional noise and brightness, along with investigation into both running time and the number of model parameters. Comparisons are made with conventional restoration models (Restormer, Uformer, LLFormer and SID). \nResearch Limitation: The current model relies on fixed patch sizes and structured benchmark splits, which may introduce computational overhead for high-resolution images. Prospective testing on dynamic real-world nighttime video streams and highly variable outdoor edge-device environments is needed to verify real-time deployment feasibility.\nFindings: Evaluated on benchmark datasets (LOL and SID), the proposed framework achieved a Peak Signal-to-Noise Ratio (PSNR) of 29.8 dB and a Structural Similarity Index (SSIM) of 0.92. This represents an improvement of up to 12.6% in reconstruction quality compared to conventional CNN and GAN-based baselines. Qualitative evaluations confirmed superior brightness consistency, minimal artifact generation, and effective texture preservation across diverse lighting and noise distributions.\nPractical Implication: The system provides a robust solution for enhancing visual clarity in low-light and noisy conditions, directly benefiting automated applications such as nighttime autonomous driving, underground utility inspection, high-security visual surveillance, and low-exposure medical imaging.\nSocial Implication: Improving visual image restoration under adverse lighting conditions enhances safety in public surveillance and autonomous transport, lowering risk factors associated with low-visibility navigation and night operations.\nOriginality/Value: A novel holistic 3-stage repair system is proposed comprising degradation-aware embedding, a windowed hierarchical attention mechanism, and structural skip-links. In contrast to conventional approaches which independently handle image luminance enhancement and image noise removal, our unified approach can concurrently train adaptive light adjustment, discriminative noise-aware representation learning and scene-wide contextualisation without noise artefact cross-contamination and structural information loss.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

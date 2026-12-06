@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.3390-s26237570",
+ "kind": "paper",
+ "title": "Unsupervised Clustering for Objective Light-Source Identification Using Wearable Spectrometer Measurements",
+ "authors": [
+  "P. Somaskandhan",
+  "A. Allan",
+  "Simon S. Smith",
+  "C. Pattinson"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.3390/s26237570",
+ "venue": "Italian National Conference on Sensors",
+ "ids": {
+  "doi": "10.3390/s26237570",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Light exposure is central to circadian timing and sleep–wake regulation. Reduced daytime light and elevated artificial evening light may adversely affect circadian and sleep health. Light-exposure studies based on wearable sensors commonly rely on summary metrics and self-reports, providing limited information about the light-source conditions delivering the exposure. We developed a machine-learning-based objective light-source identification method. NanoLambda XL-500 spectrometers were used to collect 5326 observations across controlled real-world indoor environmental lighting and screen-use conditions. An unsupervised graph-based spectral clustering method was developed using spectral features alone. Assignment confidence was estimated from cluster assignment strength. Spectral clustering identified four interpretable clusters subsequently mapped to dark, artificial, natural, and screen-based device light. Profiles showed low-power irregular spectra for dark, predominant visible-band structure for artificial light, stronger infrared contribution for natural light, and RGB-dominant structure for screen-based device light. Comparison against post hoc manual reference annotations showed high concordance (91.95%, Cohen’s kappa = 0.89). Class-wise recall was 99.8%, 98.3%, 97.6%, and 75.1%, respectively. Screen-based device discordance largely reflected hybrid contexts, with recordings assigned to matching surrounding clusters (artificial or natural light). Lower confidence among discordant observations suggested ambiguous/mixed-source spectra. These findings suggest that wearable spectral sensing with unsupervised clustering could support objective, source-aware light-exposure characterisation.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

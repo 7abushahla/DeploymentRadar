@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.22214-ijraset.2026.85298",
+ "kind": "paper",
+ "title": "HeartGuard: An IoT-Enabled Cardiovascular Health Monitoring and Risk Prediction System",
+ "authors": [
+  "Kapil Gupta",
+  "Anchal Gupta",
+  "Shivam Kurhadkar",
+  "Palak Dugad",
+  "Junaid Hameed"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.22214/ijraset.2026.85298",
+ "venue": "International Journal for Research in Applied Science and Engineering Technology",
+ "ids": {
+  "doi": "10.22214/ijraset.2026.85298",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "HeartGuard is a prototype system that uses Internet of Things (IoT) technology to monitor cardiovascular health and\npredict risks. It combines physiological sensing, ECG data capture, wireless communication, database storage, and patient\nmedical profiles within one integrated platform. The hardware centers on an ESP32 microcontroller and includes sensors for\nheart rate, oxygen saturation (SpO₂), temperature, and ECG. The system displays data locally on an OLED screen and also\nsends it to a web application, allowing remote data viewing. The software integrates real-time sensor readings with patient details\nsuch as age, sex, blood pressure, cholesterol, chest-pain type, exercise-induced angina, ST depression, and resting ECG results.\nFor risk prediction, HeartGuard uses a Random Forest machine learning model, while ECG arrhythmia classification relies on\na convolutional neural network (CNN). Currently, these models are developed using publicly available data from Kaggle. In the\nfuture, HeartGuard aims to train models directly on data collected by the deployed sensors. The prototype presents\ncardiovascular risk as a percentage calculated at the application level, but future versions plan to use calibrated probabilities\ndirectly from the Random Forest output. The system includes interactive interfaces for risk visualization, ECG analysis, patient\nrecords management, and generates clinical-style PDF reports.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.3390-computers15120891",
+ "kind": "paper",
+ "title": "IoT Container Application Scheduling in CaaS-Enabled Cloud–Edge-Continuum Systems: Taxonomy, Techniques, and Open Challenges",
+ "authors": [
+  "Md Akram Khan",
+  "S. Mishra",
+  "Bibhudatta Sahoo"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3390/computers15120891",
+ "venue": "Computers",
+ "ids": {
+  "doi": "10.3390/computers15120891",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The Internet of Things (IoT) and Industrial IoT (IIoT) domains are undergoing rapid evolution as computational resources move from centralized clouds toward the edge and fog layers of the network. This shift is driven by the need for low latency, context awareness, energy efficiency, privacy, and resilience for time-critical applications in smart cities, Industry 4.0, healthcare, transportation, and logistics, etc. Containers have emerged as the most promising lightweight virtualization technology for delivering cloud services due to their flexibility, portability, and scalability—particularly in microservices, smart cars, IoT, fog/edge computing, etc. Scheduling these applications has become more complex because application workloads are dynamic, heterogeneous, and increasingly deployed across the IoT-cloud–edge continuum. Scheduling applications on the IoT-cloud–edge continuum has been an active area of research and has become more complex as application workloads are dynamic, heterogeneous, and increasingly deployed across cloud, fog, and edge environments. Application scheduling is the placement of applications across virtual machines, edge nodes, or edge devices capable of executing them. The container placement problem (CPP) is NP-hard, making exact optimization methods computationally impractical for large-scale cloud environments. Challenges emerge from multiple facets, including the diversity of computing resources, ensuring fairness among numerous tenants, resource sharing tailored to individual requirements, unforeseen fluctuations in resource demands, and the heterogeneity of job profiles, among others. Therefore, approximate and metaheuristic algorithms are employed to obtain near-optimal solutions within a reasonable computational time while optimizing key performance metrics. In this study, a diverse overview of the placement of container applications with various optimization techniques along with their advantages and limitations is summarized. This study is structured around categorizing the application-schedulingtechniques into six categories: the Integer Linear Programming (ILP) method, heuristic, metaheuristic, machine learning, the hybrid approach, and secure container framework scheduling. We highlight significant research gaps in the existing literature, following a summary of the key findings and conclusions.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

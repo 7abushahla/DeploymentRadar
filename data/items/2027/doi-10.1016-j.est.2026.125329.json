@@ -1,0 +1,59 @@
+{
+ "id": "doi-10.1016-j.est.2026.125329",
+ "kind": "paper",
+ "title": "A physics-embedded recurrent spiking neural network integrating polarization dynamics for battery state-of-health estimation",
+ "authors": [
+  "Yi Wan",
+  "Shao-Ping Wang",
+  "Zhong-Ze He",
+  "Yi-Xuan Zhao",
+  "Di Liu"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1016/j.est.2026.125329",
+ "venue": "Journal of Energy Storage",
+ "ids": {
+  "doi": "10.1016/j.est.2026.125329",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "battery state-of-health estimation",
+    "evidence": "battery state-of-health estimation",
+    "entity_id": null
+   }
+  ],
+  "precision": [
+   "spiking"
+  ],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "title",
+  "tagged_at": "2026-12-06T10:48:24Z"
+ }
+}

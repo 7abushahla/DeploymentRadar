@@ -1,0 +1,23 @@
+{
+ "id": "arxiv-2612.04439",
+ "kind": "paper",
+ "title": "EMLUT: A Programmable Nonlinear Function Accelerator for Edge AI",
+ "authors": [
+  "Inho Nam",
+  "Jaeseok Lee",
+  "Hyunseok Kwak",
+  "Woojoo Lee"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.04439",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.04439",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "As linear computation in AI workloads becomes increasingly efficient, nonlinear operations such as activation, normalization, and Softmax are becoming a key bottleneck in resource-constrained edge systems. Yet existing approaches face an efficiency-programmability trade-off. We present EMLUT, a programmable accelerator that executes diverse nonlinear functions on shared hardware resources. EMLUT lowers simplified Exponential-Minus-Log (EML) graphs into micro-operations using base-2 logarithmic number system (LNS) arithmetic. LOG and EXP share a coefficient lookup table (LUT) and interpolator using search-free reverse addressing and residual correction, while hardware-aware static scheduling determines operation timing and data mapping at compile time. In an FPGA prototype of an EMLUT-integrated processor, EMLUT achieves 27.1-94.6x speedup over software execution on the RISC-V core across six nonlinear kernels. With the INT8 GEMM configuration unchanged, nonlinear offloading to EMLUT yields 6.80-8.54x end-to-end speedup for DeiT-Tiny inference. Under a common 14 nm, 100 MHz flow, EMLUT reduces energy per output by 90.5-93.3% relative to the lower-energy programmable peer for each evaluated kernel. On Qwen2.5-3B and GPT-2, EMLUT increases WikiText-2 perplexity by at most 0.678% over FP32.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

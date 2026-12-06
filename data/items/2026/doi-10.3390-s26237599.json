@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.3390-s26237599",
+ "kind": "paper",
+ "title": "Context-Aware GNSS/SINS for Cattle Localization via TinyML-Based Adaptive ZUPT",
+ "authors": [
+  "Miguel Guarda-Vera",
+  "Cristian González-Aguirre",
+  "Daniel Iglesias-Quilodrán",
+  "C. Muñoz-Poblete"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3390/s26237599",
+ "venue": "Italian National Conference on Sensors",
+ "ids": {
+  "doi": "10.3390/s26237599",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "In precision livestock farming, Global Navigation Satellite System (GNSS) collars save energy by obtaining fixes intermittently, so cattle positions between fixes must be estimated. Inertial dead reckoning can bridge these gaps, yet neck-mounted Inertial Measurement Units (IMUs) suffer severe drift from non-locomotor movements such as grazing. We propose a context-aware GNSS/Strapdown Inertial Navigation System in which a software-verified Tiny Machine Learning (TinyML) linear Support Vector Machine (SVM) classifies Inactivity, Walking and Grazing and adapts zero-velocity updates, gain and velocity bounds to the behavioral state, with parameters optimized by a genetic algorithm. The classifier reaches a mean Macro F1-score of 0.86 on unseen animals with a 1.7 KB footprint and 261 multiply-accumulate operations per window. On five-day trajectories of three cows, each held out from the optimization, the system reduces the 90th-percentile error of a distance-based baseline from 117 to 74 m (−37%) at a 250 m threshold with 15% fewer GNSS activations (estimated autonomy gain below 0.2%). For errors of 19–74 m, it reaches the same accuracy with 55–63% fewer activations, extending the estimated autonomy of the evaluated collar by 1.1–7.7%, increasingly so at higher accuracy. Comparisons with non-optimized and classifier-free variants and a mechanism ablation attribute most of the improvement to behavioral context. These offline results on three animals show that behavioral context mainly improves localization accuracy.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

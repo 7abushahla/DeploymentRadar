@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.1021-acsaelm.6c02273",
+ "kind": "paper",
+ "title": "Additive-Engineered Tin Halide Perovskite Synaptic Devices with Multiwavelength Plasticity for Neuromorphic Vision",
+ "authors": [
+  "Xue-Mei Qiu",
+  "An-Yu Yao",
+  "Yue-Lun Mao",
+  "Zi-Cong Yang",
+  "Yi Yin",
+  "Xin-Mao Yin",
+  "Teng-Yu Jin",
+  "Xiao-Wu Wang",
+  "Zhi-Gang Zeng"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1021/acsaelm.6c02273",
+ "venue": "ACS Applied Electronic Materials",
+ "ids": {
+  "doi": "10.1021/acsaelm.6c02273",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The rapid advancement of embodied intelligence and edge computing has imposed higher demands on vision perception systems. Inspired by the synergistic mechanism between photoreceptors and neural synapses in the retina, this work designs an artificial optoelectronic synaptic device based on SnF2-added MASnI3 perovskite. The addition of SnF2 effectively improves the crystalline quality of MASnI3 and suppresses the oxidation of Sn2+ to Sn4+, thereby enhancing the device's photoelectric performance. The device exhibits wavelength-dependent synaptic photoresponses under optical pulse stimulation, showing differentiated responses to red, green, and blue light. A simulated 3 × 3 array is constructed to demonstrate the letter “H” recognition and storage. In butterfly image feature extraction, as the number of optical pulses increases, these features progressively refine from wing contours to fine structures such as antennae, wing veins, and spots, demonstrating the device's capability for image detail enhancement. On this basis, an artificial neural network with device-based preprocessing is constructed, achieving a significant improvement in image recognition accuracy from 60.8 to 91.3% on the MNIST dataset. This work provides a new approach for wavelength-sensitive neuromorphic vision systems and may contribute to the advancement of intelligent perception and edge computing.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

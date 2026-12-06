@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.1109-led.2026.3738419",
+ "kind": "paper",
+ "title": "Reconfigurable Hf0.5Zr0.5O2-Based Memristor for CSNN Applications",
+ "authors": [
+  "Shao-Tian Zhang",
+  "Wen-Hui Wang",
+  "Chen Lu",
+  "Tian-Yu Wang",
+  "Hao Zhu",
+  "Qing-Qing Sun",
+  "David Wei Zhang",
+  "Jia-Lin Meng",
+  "Lin Chen"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/LED.2026.3738419",
+ "venue": "IEEE Electron Device Letters",
+ "ids": {
+  "doi": "10.1109/LED.2026.3738419",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "To accommodate diverse tasks under varying operating conditions, memristor devices are required to emulate multiple biological functions. However, integrating such multifunctionality into a single device remains challenging. In this work, we demonstrate a multifunctional reconfigurable memristor with a TiN/Hf<inline-formula> <tex-math notation=\"LaTeX\">${}_{{0}.{5}}$ </tex-math></inline-formula>Zr<inline-formula> <tex-math notation=\"LaTeX\">${}_{{0}.{5}}$ </tex-math></inline-formula>O<sub>2</sub>/Pt structure for convolutional spiking neural networks (CSNNs). The simple device intrinsically emulates both leaky integrate-and-fire (LIF) neuronal dynamics and synaptic plasticity, maintaining consistent functionality across pre- and after-forming stages. Notably, the LIF neuron operation exhibits an ultralow energy consumption of only 0.18 fJ/spike. In addition, the device exhibits reliable retention (<inline-formula> <tex-math notation=\"LaTeX\">$\\gt 10^{{4}}$ </tex-math></inline-formula> s), a high on/off ratio (<inline-formula> <tex-math notation=\"LaTeX\">$\\gt 10^{{3}}\\text {)}$ </tex-math></inline-formula>, and stable endurance over <inline-formula> <tex-math notation=\"LaTeX\">$10^{{6}}$ </tex-math></inline-formula> switching cycles. When implemented in CSNNs through simulation, the proposed device enables superior recognition performance over conventional CNN- and SNN-based implementations for complex sensory data processing, highlighting its potential for energy-efficient neuromorphic computing.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

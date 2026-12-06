@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1093-epl-afdag034",
+ "kind": "paper",
+ "title": "A QUBO-Based Framework for\n ℓ\n 0-Regularized Sparse Recovery with Hybrid Binary Encoding and SNN-CIM Dynamics",
+ "authors": [
+  "Hong-Yu Wei",
+  "Chen-Yang Li",
+  "Ting-Tian Pang",
+  "Yu-Sen Wu",
+  "Chuan Wang"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1093/epl/afdag034",
+ "venue": "Europhysics letters",
+ "ids": {
+  "doi": "10.1093/epl/afdag034",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Sparse recovery with ℓ0 regularization directly penalizes the number of nonzero coefficients, but the resulting optimization problem is nonconvex, discontinuous, and combinatorial. In this work, we investigate a QUBO-based approach to quantized ℓ0-regularized sparse recovery. The continuous coefficient vector is represented through a hybrid binary encoding, and the resulting quadratic unconstrained binary optimization problem is solved using a spiking-neural-network-enhanced coherent Ising machine (SNN-CIM). Its nonlinear amplitude evolution and dissipative feedback provide a practical heuristic for exploring the discrete optimization landscape. Experiments on synthetic Gaussian sensing problems, using both simulated signals and Haar-sparse targets derived from reconstructed fastMRI knee and brain images, show that SNN-CIM generally improves sparse-target recovery quality over LASSO and BasicCIM and remains competitive with simulated annealing in the tested small-scale settings in substantially lower time-to-target.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

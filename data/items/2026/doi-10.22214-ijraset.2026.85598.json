@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.22214-ijraset.2026.85598",
+ "kind": "paper",
+ "title": "Early Detection of Depression Using Wearable Sensor Data: A Comparative Study of Machine Learning Models and Explainable AI Techniques",
+ "authors": [
+  "P. P."
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.22214/ijraset.2026.85598",
+ "venue": "International Journal for Research in Applied Science and Engineering Technology",
+ "ids": {
+  "doi": "10.22214/ijraset.2026.85598",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Depression screening relies largely on periodic self-report instruments, which can miss gradual behavioural change\nbetween assessments.\nWearable devices continuously record sleep, physical activity and heart rate, yet published studies differ widely in data type,\nlabelling and validation rigour, and evidence on participant-independent generalisation remains limited. This paper presents a\ncomplete, pre-specified study design for early depression-risk screening support from wearable-derived data, with a leakagecontrolled comparative framework for classical machine learning, deep learning and statistical time-series baselines, and a\nmulti-method explainable-AI analysis (SHAP, LIME, permutation importance, partial dependence). We audit four public or\naccess-controlled datasets (Depresjon, GLOBEM, RADAR-MDD, StudentLife), document which required modalities each\ncontains, and assign them to separate, non-pooled experiments. We define sleep, activity, physiological and circadian features\nmathematically, specify nine experiments (A–I) covering modality ablation, model comparison, cross-subject and temporal\ngeneralisation, and robustness to missing or noisy data, and describe calibration, cluster-bootstrap confidence intervals and\nmultiplicity-corrected significance testing. No experiments have been executed for this manuscript: all result tables are marked\ntemplates, and every quantitative statement about prior work is attributed to its source. The framework targets research\nscreening support, not clinical diagnosis.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

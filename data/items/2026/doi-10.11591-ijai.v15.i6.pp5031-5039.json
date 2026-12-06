@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.11591-ijai.v15.i6.pp5031-5039",
+ "kind": "paper",
+ "title": "Deep learning approaches for lip movement and gesture recognition in dialog generation: a comprehensive review",
+ "authors": [
+  "Mohanaradhya Mohanaradhya",
+  "Prashanth Keshavamurthy",
+  "Preethika Preethika"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.11591/ijai.v15.i6.pp5031-5039",
+ "venue": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+ "ids": {
+  "doi": "10.11591/ijai.v15.i6.pp5031-5039",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This literature review explores recent advancements in lip movement and gesture recognition systems aimed at enhancing human-computer interaction (HCI) and dialog generation. Unlike existing surveys that focus on isolated modalities, this review systematically analyzes multimodal frameworks, including visual speech recognition, gesture-based interaction, emotion-aware systems, and hybrid convolutional neural network-recurrent neural network (CNN-RNN) architectures. Recent advances involving transformers, diffusion models, and neural radiance fields (NeRFs) are critically examined with respect to accuracy, real-time performance, and deployment feasibility. The review highlights methodological trends, comparative performance insights, and practical deployment challenges, particularly in signer independence, multilingual generalization, and edge-device constraints. By consolidating fragmented research directions into a unified analysis, this work identifies key research gaps and future pathways for building robust, inclusive, and real-world deployable dialog generation systems. This review reveals steady progression of gesture recognition and lip-reading systems with accuracy of (91% – 95%) to (98.76% – 99%) from traditional feature-based approaches to advanced deep learning frameworks.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

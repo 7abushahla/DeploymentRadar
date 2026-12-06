@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.3389-frwa.2026.2042619",
+ "kind": "paper",
+ "title": "An internet of things-connected portable photometer with data-driven calibration for on-demand iron determination in water",
+ "authors": [
+  "G. Abhishek",
+  "H. M. Gayitri",
+  "D. Eesha",
+  "B. Vinay",
+  "T. R. Suranjan"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3389/frwa.2026.2042619",
+ "venue": "Frontiers in Water",
+ "ids": {
+  "doi": "10.3389/frwa.2026.2042619",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Portable instruments that report validated iron concentrations at the point of sampling and upload each result immediately could extend water-quality surveillance beyond centralized laboratories. We developed an Internet of Things (IoT)-connected portable photometer for iron determination in water, combining a 14-channel visible spectral sensor, a green LED, an ESP32 microcontroller, and cloud connectivity, with iron measured as the tris(1,10-phenanthroline)iron(II) complex. Twenty-nine regression algorithms spanning linear, kernel, tree-ensemble, probabilistic, and neural-network families were benchmarked by leave-one-out cross-validation on 16 calibration standards (0.20–5.00 mg L\n − 1\n ) for the device and a laboratory UV–Vis spectrometer in deionized and tap water. A second-order polynomial performed best (mean cross-validated R\n 2\n 0.9985; RMSE 0.042–0.064 mg L\n −1\n ), whereas several tree-based and kernel models failed untuned on the small calibration set. Following ICH Q2(R1), the device achieved limits of detection of 0.29–0.33 mg L\n −1\n and limits of quantification of 0.88–0.99 mg L\n −1\n , with cross-validated recoveries of 97.1–105.0% across low, mid, and high concentration bands. Bland–Altman analysis against the spectrometer showed negligible bias (≤0.002 mg L\n −1\n ) and 95% limits of agreement of ±0.18 mg L\n −1\n in deionized water and ±0.10 mg L\n −1\n in tap water. Spiked groundwater from an iron and steel industrial region (Bhadravathi, India) gave recoveries of 98.7–100.4% (RSD 0.7–3.1%). Major ions at or above Indian drinking-water limits, Cu\n 2+\n , Zn\n 2+\n , and humic acid did not interfere (recoveries 96.8–104.2%), whereas Mn\n 2+\n , Ni\n 2+\n , and Co\n 2+\n  at levels far above drinking-water limits and unfiltered turbidity (50 NTU) did; filtration removed the turbidity effect. Hazard-quotient screening showed no non-carcinogenic risk from drinking-water iron (HQ ≤ 0.20 for adults, ≤0.48 for children). Because calibrations did not transfer between instruments or matrices, instrument-specific, matrix-matched calibration functions were stored in the cloud database. The platform quantifies iron reliably above approximately 1 mg L\n −1\n ; since its detection limit is close to the 0.3 mg L\n −1\n acceptability limit, it cannot verify compliance at that limit and is intended for on-demand screening of iron-rich groundwater and distribution systems at about 1–5 mg L\n −1\n .",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

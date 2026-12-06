@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.1080-00071668.2026.2759286",
+ "kind": "paper",
+ "title": "An embedded vision-based inspection system for dead chicken detection and cage-level localisation in caged layer houses.",
+ "authors": [
+  "J. Liu",
+  "S. Zhang",
+  "K. Ye",
+  "M. Galal",
+  "Z. An",
+  "G. Lan",
+  "K. Xu",
+  "Y. Yun"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1080/00071668.2026.2759286",
+ "venue": "British Poultry Science",
+ "ids": {
+  "doi": "10.1080/00071668.2026.2759286",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "1. This study developed an embedded vision-based inspection system for dead chicken detection and cage-level localisation in large-scale caged layer houses. The proposed system integrated a lightweight detection model, named Ghost-Multi-Scale Convolutional Attention-DySample Dead Chicken Identification System (GMD-DCIS), with a cage-position association method to enhance detection reliability and enable traceable cage-level localisation.2. The GMD-DCIS was constructed using the You Only Look Once 11 (YOLO11) framework by incorporating Ghost modules, Multi-Scale Convolutional Attention (MSCA) and DySample dynamic up-sampling. A key-region annotation strategy and a Quick Response (QR) code-based timestamp matching method were introduced to improve detection performance and achieve cage-level localisation. The proposed system was deployed on an RK3588 edge-computing platform and integrated image acquisition, model inference, QR code recognition, cage-position matching and result output to enable on-device inspection.3. Experimental results showed that GMD-DCIS achieved a precision of 91.5%, recall of 91.2%, mean average precision at an Intersection over Union (IoU) threshold of 0.5 (mAP@0.5) of 96.2% and an F1-score of 91.3%, with a computational cost of 5.9 Giga Floating-point Operations (GFLOPs).4. System-level association validation demonstrated the feasibility of integrating detection results with cage-position information, supporting cage-level traceability in practical caged-layer-house inspection scenarios.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.31026-j.eng.2026.12.09",
+ "kind": "paper",
+ "title": "Deep Spike Reinforcement Learning Mechanism for QoS-Aware Routing in Knowledge Defined Networking",
+ "authors": [
+  "Dhafa Ali Razooqi",
+  "Nadia Adnan Shiltagh Al-Jamali"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.31026/j.eng.2026.12.09",
+ "venue": "Jurnal Engineering",
+ "ids": {
+  "doi": "10.31026/j.eng.2026.12.09",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Quality of Service (QoS) optimization is a critical challenge in routing management within Knowledge-Defined Networking (KDN) environments. In this research, a novel intelligent routing optimization model is proposed by integrating Artificial Neural Networks (ANNs) and Spiking Neural Networks (SNNs) within a Deep Reinforcement Learning (DRL) framework. The proposed model employs the Actor-Critic architecture and utilizes the Proximal Policy Optimization (PPO) algorithm to achieve efficient routing decisions. To evaluate its effectiveness, the proposed SNN-based model was compared with a traditional ANN-based approach. Experimental results demonstrated significant improvements in QoS metrics, including reduced end-to-end delay, enhanced load balancing, and lower hop count. Furthermore, the proposed SNN model exhibited greater stability and adaptability during network operation. These advantages can be attributed to the event-driven and temporal processing capabilities of SNNs, which enable more efficient representation of dynamic network states and more effective learning of routing policies. Experimental results show that the proposed model improves end-to-end delay by approximately 11% compared with the conventional ANN-based actor-critic baseline, while maintaining competitive performance in packet loss, load balancing, and hop-count related QoS metrics. The results obtained confirm the potential of combining SNNs with DRL techniques to develop intelligent and robust routing optimization solutions for future KDN environments.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

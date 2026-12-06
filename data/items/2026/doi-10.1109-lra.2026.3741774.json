@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-lra.2026.3741774",
+ "kind": "paper",
+ "title": "Seeing Like Humans: Task-Driven Token Reduction for Efficient ViT in Robotic Navigation",
+ "authors": [
+  "Hao Liang",
+  "Mei-Na Kan",
+  "Shiguang Shan",
+  "Xi-Lin Chen"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/LRA.2026.3741774",
+ "venue": "IEEE Robotics and Automation Letters",
+ "ids": {
+  "doi": "10.1109/LRA.2026.3741774",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "In robotics, vision is critical for enabling agents to perceive and interact with the environment. Recent advancements in vision models, particularly Vision Transformers, have shown remarkable performance in pure vision tasks like object recognition and scene understanding, demonstrating great potential for robotic applications such as object navigation. However, their computational cost grows quadratically with respect to the number of tokens, posing significant challenges for real-time deployment on resource-constrained robotic platforms. To enhance ViT efficiency in robotic tasks, we propose a biologically inspired token reduction framework that dynamically allocates computation to task-relevant regions in images while neglecting those irrelevant regions. Our method introduces two key components: (1) a task-driven spatial attention mechanism that selectively prunes redundant tokens based on the current task, and (2) a temporal feature reusing module that reuses stable visual features across frames to minimize redundant computation. Together, these components enable the visual perception model to focus only on relevant regions, significantly improving inference speed. Experiments show that our method notably reduces inference time in object navigation and manipulation tasks without significant performance degradation. The proposed framework achieves efficient ViT inference on edge devices such as the NVIDIA Jetson Orin (Edge GPU) and Raspberry Pi (Embedded CPU), reaching 56.4 FPS and 1.95 FPS, respectively. This 1.5× to 3× speedup significantly advances the feasibility of real-time robotic vision on embedded platforms.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

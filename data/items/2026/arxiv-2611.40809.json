@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2611.40809",
+ "kind": "paper",
+ "title": "Rogue: A Streaming CGRA With Versatile ISA for Integer Approximation of Activation Functions",
+ "authors": [
+  "Alessio Naclerio",
+  "David Mallasén",
+  "Davide Schiavone",
+  "Mariagrazia Graziano",
+  "David Atienza"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2611.40809",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.40809",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The growing deployment of Transformer models on edge platforms has exposed non-linear activation functions as a critical performance and energy bottleneck. Although integer approximation strategies have emerged to reduce reliance on floating-point computation, existing accelerators target fixed activations or single approximation families, sacrificing the flexibility these evolving strategies demand. We propose Rogue, a streaming DMA-coupled CGRA implementing a dedicated ISA that captures recurring computational patterns across integer approximation families. Tight integration with the system DMA enables efficient streaming computation without additional pressure on the system bus, and the generality of the ISA extends naturally to linear kernels, letting Rogue serve both workload classes on a unified fabric. Several implementations spanning different area-performance trade-offs are evaluated on kernels covering polynomial, base-substitution and piecewise strategies. Integrated in an open-source microcontroller, Rogue delivers up to 137x speedup and 52x energy savings over a throughput-optimized RISC-V CPU baseline, and, at iso-technology, is over 2x smaller and up to 5x more area efficient than the closest state-of-the-art CGRA while covering a broader range of approximation families.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

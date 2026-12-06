@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1007-s44354-026-00060-z",
+ "kind": "paper",
+ "title": "Lightweight deep neural networks based breast cancer diagnosis for sustainable healthcare",
+ "authors": [
+  "Somnath Banerjee",
+  "Shree Bhattacharyya"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s44354-026-00060-z",
+ "venue": "Discover Networks",
+ "ids": {
+  "doi": "10.1007/s44354-026-00060-z",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Deep learning models are rarely deployed on resource-constrained edge devices for medical diagnosis. We study a lightweight dense network for breast cancer diagnosis on the Wisconsin Diagnostic Breast Cancer (WDBC) dataset (569 samples). A heavy baseline with layers 30-128-64-32-1 (14,337 parameters) is compared with a lightweight 8-16-8-1 network (289 parameters) that uses eight features selected from the 30 available, and with a post-training INT8 quantized version of the lightweight network. In repeated stratified 5-fold cross-validation (10 repeats), the heavy model reached accuracy 0.970, the lightweight FP32 model 0.962 , and the lightweight INT8 model 0.961 ; logistic regression reached 0.978 and a support vector machine 0.974; the differences between the networks and these baselines are small and are not shown to be statistically distinguishable. INT8 quantization changed cross-validated accuracy by less than 0.1 percentage points relative to the FP32 model of the same size. Feature selection was unstable across training seeds. In control runs, a 16–8 network on all 30 features matched the heavy network and the heavy network on the eight selected features resembled the lightweight model, which points to the eight-feature input rather than width as the main source of the gap; paired tests did not distinguish the models. The INT8 model stores its weights in 0.28 KB(ideal packed size), 198.4 times less than the FP32 baseline. Latency was measured on a single-core server CPU with a NumPy implementation and is not an edge-device measurement; energy, memory, and wireless behaviour were not measured on embedded hardware. The results come from one public benchmark and do not establish generalizability, clinical utility, or deployment readiness.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

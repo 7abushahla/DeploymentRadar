@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1117-12.3137555",
+ "kind": "paper",
+ "title": "Embedded deployment and testing of the lightweight semantic segmentation model IDDENet using TensorRT",
+ "authors": [
+  "Yi-Ming Shao",
+  "Zhi-Jia Zhang"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1117/12.3137555",
+ "venue": "International Workshop on Automation, Control, and Communication Engineering (IWACCE 2026)",
+ "ids": {
+  "doi": "10.1117/12.3137555",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Road scene semantic segmentation models need to be efficiently deployed on embedded platforms for intelligent transportation and autonomous driving applications. This is indispensable for low-latency scene understanding and subsequent decision making. However, direct deployment may not achieve sufficient inference efficiency due to the limited computational resources, storage capacity, and hardware performance of these devices. Therefore, model conversion, inference engine construction, and platform adaptation are necessary for efficient deployment. To enable the embedded deployment of IDDENet, the trained PyTorch model is exported to ONNX and subsequently converted into TensorRT FP32 and FP16 inference engines for execution on the NVIDIA Jetson Orin NX. Experiments using image datasets at different input resolutions compare the segmentation accuracy and inference latency of the PyTorch and TensorRT implementations. The deployment performance of IDDENet is further evaluated through comparisons with representative lightweight semantic segmentation models. In addition, road scene videos are used to evaluate the segmentation results and video-frame inference performance of the deployed FP16 engine. Experimental results show that the TensorRT-optimized engines achieve lower inference time than the original PyTorch model on the Jetson Orin NX platform. This improvement is observed under different input resolutions, indicating improved runtime efficiency on the embedded platform. Furthermore, visual segmentation results show that the deployed model can segment different object categories in road scenes.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

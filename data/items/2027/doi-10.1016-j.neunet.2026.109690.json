@@ -1,0 +1,64 @@
+{
+ "id": "doi-10.1016-j.neunet.2026.109690",
+ "kind": "paper",
+ "title": "Pre-driven and post-gated memristive Hopfield network: Dynamics, FPGA realization and image encryption.",
+ "authors": [
+  "Zi-Ning Xiong",
+  "Jing-Ru Sun",
+  "Ji-Qiu He",
+  "Fei Yu",
+  "Yi-Chuang Sun"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1016/j.neunet.2026.109690",
+ "venue": "Neural Networks",
+ "ids": {
+  "doi": "10.1016/j.neunet.2026.109690",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Many existing memristive synaptic models merge presynaptic and postsynaptic activities into a single aggregated stimulus, making their distinct functional roles difficult to interpret. To address this issue, this paper proposes a memristive synapse with a pre-driven and post-gated state-update mechanism, in which presynaptic activity drives synaptic-state evolution while postsynaptic activity nonlinearly modulates the direction and strength of the update. The proposed synapse is embedded into a compact two-neuron memristive Hopfield neural network to investigate how this functional decomposition influences network dynamics. Equilibrium and stability analysis, bifurcation diagrams, Lyapunov exponents, and multistability analysis reveal variable-wing chaotic attractors, parameter-dependent transitions, and coexisting dynamical states. FPGA implementation verifies the hardware realizability of the proposed system, while a color-image encryption scheme demonstrates the application potential of the generated chaotic sequences. These results show that the proposed framework provides a functionally interpretable modeling route for incorporating differentiated pre/post synaptic regulation into memristive Hopfield dynamics.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "ran-on-device-unmeasured",
+  "platforms": [
+   {
+    "name": "FPGA",
+    "role": "deployed-on",
+    "evidence": "FPGA implementation verifies the hardware realizability of the proposed system",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "image encryption",
+    "evidence": "a color-image encryption scheme demonstrates the application potential of the generated chaotic sequences",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:48:12Z"
+ }
+}

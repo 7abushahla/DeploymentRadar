@@ -1,0 +1,23 @@
+{
+ "id": "arxiv-2612.01766",
+ "kind": "paper",
+ "title": "Measured Once: How Far Do Visual-Token Reduction Speedups Travel Across Hardware?",
+ "authors": [
+  "Syed Ahad",
+  "Safi Haider Rizvi",
+  "Muhammad Rizwan Tahir",
+  "Muhammad Mansoor Baig"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01766",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.01766",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Visual-token reduction methods for vision-language models claim to prune or merge most image tokens without hurting accuracy, promising substantial inference speedups. We re-measured seven published methods from their official code releases on up to six hardware platforms, from a rented datacenter A100 GPU to desktop GPUs, an 8 GB Jetson Orin Nano and a phone-class NPU, in one software environment and benchmarking harness. We find that a published efficiency number is a measurement of one implementation, on one machine, at one moment: the same unpruned model measured in different containers on a rented A100 varied 2.7x in end-to-end latency. Published numbers also leave out three properties that deployment needs. First, published accuracy drops reproduce within 2.0 F1 points in 14 of 15 cases where the released code accepts a token budget, but in 0 of 6 cases where citing papers had to adapt a method without one; those published drops are 12 to 32 points larger than ours and are copied unchanged from paper to paper. Second, whether a method fits depends on its implementation: one method's selection step needs 9.0 GiB of temporary memory, where a reordering of the same arithmetic needs 1.3 GiB, and on the 8 GB Orin Nano the unpruned 4-bit model has no clean run. Speedups also depend on answer length: on desktop GPUs, pruning 576 to 64 tokens saves 7-27% for 32-token answers and, recomputed from the same stage timings, 43-57% for one-word answers. Third, discrete token selection diverges between runs on one GPU and across GPUs, while aggregate accuracy holds. Finally, a device-conditioned cost model's rankings transfer across precisions and methods but not across model implementations, and its ranking did not hold on a rented A100. We therefore recommend measure-then-select: quick, stage-by-stage measurements on the target hardware.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

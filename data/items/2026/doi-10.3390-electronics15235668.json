@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.3390-electronics15235668",
+ "kind": "paper",
+ "title": "Deep Learning-Based P300 Brain–Computer Interface for Real-Time Control of a Mechatronic Vehicle Model",
+ "authors": [
+  "T. Sedláček",
+  "Dávid Ižof",
+  "Erik Kučera",
+  "Oto Haffner"
+ ],
+ "date": "2026-12-03",
+ "url": "https://doi.org/10.3390/electronics15235668",
+ "venue": "Electronics",
+ "ids": {
+  "doi": "10.3390/electronics15235668",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Brain–computer interfaces convert neural activity into commands and are a promising tool for assistive human–machine interaction, yet most P300 systems remain laboratory spellers rather than controllers of physical devices. This paper presents an end-to-end P300 interface that lets a user drive a physical mechatronic vehicle in real time. Electroencephalographic signals are acquired with a wearable eight-channel headset. A visual oddball speller elicits the P300, which is filtered with notch and band-pass filters. Linear discriminant analysis, a support vector machine and six deep neural networks are compared across six filtering configurations. Recognized commands are sent over Wi-Fi to an ESP32-CAM vehicle that streams live video to the operator. Offline, on a public data set, the best deep network reached 86.1% single-flash accuracy on new-session data, ahead of the support vector machine (83.1%) and linear discriminant analysis (76.6%), while the convolutional network deployed online reached 84.1%. A four-user pilot closed-loop test reached 52.5% command-selection accuracy, above the 20% chance level for five commands. The results demonstrate technical feasibility in a pilot setting and suggest that transferring a pretrained model to online use limits performance more than the choice of classifier, with the decision rule accounting for about half of the drop.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

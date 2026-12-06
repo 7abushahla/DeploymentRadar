@@ -1,0 +1,25 @@
+{
+ "id": "arxiv-2612.02074",
+ "kind": "paper",
+ "title": "Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA",
+ "authors": [
+  "Rayane Rocha",
+  "Paolo Ritirato",
+  "Piotr Wzorek",
+  "Tomasz Kryjak",
+  "Karla Stepanova",
+  "Giulia D Angelo"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.02074",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.02074",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Selective visual attention allows biological systems to process only behaviorally relevant regions of a scene, combining stimulus-driven saliency with goal-directed control. Spiking models of visual attention based on perceptual grouping compute stimulus-driven saliency efficiently from event-based data, but have so far remained purely bottom-up. We present a bio-inspired system in which spoken directional keywords steer spiking-based visual attention. Keywords are recognized from the events of a neuromorphic auditory sensor by a graph neural network on an FPGA, with an end-to-end latency of 62 μs and an estimated power consumption below 0.5 W. The network is trained on SpeechEnergy, our voice-range spiking version of the Google Speech Commands dataset, which reduces the event rate by 77%. Following principles of human attention, each direction word shifts attention towards the indicated side until it lands on an object, without prior knowledge of its location, and the object is then maintained by a multiplicative attention field. The system was evaluated on simulated, monitor-recorded and real-world event data, with written, recorded and live spoken commands. With written commands and without clutter, attention reached the nearest object in the commanded direction in 98.4-100% of steps (90.7% in cluttered real scenes). With keywords recognized by the FPGA, it reached the instructed object in 74.7-83.6% of steps without clutter, and still settled on an object in nearly every step. These results demonstrate a compact, efficient bio-inspired system that brings top-down, language-driven guidance to visual attention for robotic systems.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

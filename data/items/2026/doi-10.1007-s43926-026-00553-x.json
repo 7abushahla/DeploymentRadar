@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1007-s43926-026-00553-x",
+ "kind": "paper",
+ "title": "A dynamic prediction and training intensity optimization system for athletic training energy expenditure based on graph neural networks and deep learning",
+ "authors": [
+  "Dong-Yang Sun"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1007/s43926-026-00553-x",
+ "venue": "Discover Internet of Things",
+ "ids": {
+  "doi": "10.1007/s43926-026-00553-x",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Monitoring energy expenditure is crucial for improving athletic performance and developing individual training programs. But traditional estimation methods have limited accuracy, leading to less-than-optimal load management and higher injury risk. This paper introduces a novel dynamic prediction and optimization method by combining the power of Graph Neural Networks (GNNs) with advanced Deep Learning (DL) architectures to tackle these challenges. The system is based on an athletic training energy expenditure dataset (1,000 samples) with over 25 multimodal physiological, biomechanical and contextual sensor features from wearable devices. The data is retrospective, observational, from an open-source repository, and only employed for supervised offline training and evaluation and not actually deployed. To guarantee stable and good quality inputs, the preprocessing involves wavelet-based noise reduction and min–max normalization. To accurately predict the amount of energy a person expends, a novel Attention-tuned Graph-based Bidirectional Long Short-Term Memory (AttG-Bi-LSTM) model is developed to effectively capture both local and global dependencies within the structured sensor data. A Dynamic Prairie Dog Optimization (DPDO) module also adjusts training intensity, frequency, and recovery periods adaptively according to the predicted energy demands and trends in the past, to further optimize training personalization. The proposed DPDO-AttG-Bi-LSTM system introduces a memory mechanism to reinforce the learning of temporal and relational features. Experimental results show that the model has good predictive ability with average errors of MAE = 0.031, MSE = 0.268, RMSE = 0.054, and R²= 0.918. The results validate the effectiveness and stability of the suggested system to reduce prediction error and increase personalization. The GNN-based framework offers a significant step forward in the field of athletic training by providing accurate estimates of energy expenditure and optimizing loads based on that data. Predicts athlete energy use accurately using wearable sensor patterns. Adjusts training intensity dynamically to reduce fatigue and injury risk. Improves personalized training decisions with strong prediction performance.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1016-j.sysarc.2026.104052",
+ "kind": "paper",
+ "title": "SNAP: Spiking neural network-based adaptive data prefetcher via online learning",
+ "authors": [
+  "Chang Ho Ryu",
+  "Tae Hee Han"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.sysarc.2026.104052",
+ "venue": "Journal of systems architecture",
+ "ids": {
+  "doi": "10.1016/j.sysarc.2026.104052",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.1002-adfm.80041",
+ "kind": "paper",
+ "title": "Selective Amplification of Anisotropic Photoresponse and Optoelectronic Synaptic Plasticity in a‐TiO\n 2\n /ReS\n 2\n Heterostructures",
+ "authors": [
+  "Ya-Di Cao",
+  "Jia-Yuan Chen",
+  "Yu-Chen Geng",
+  "Wen-Gui Jiang",
+  "Run-Feng Shi",
+  "Huan-Yu Ye",
+  "Kai Liu",
+  "Rong-Ming Wang",
+  "Ying-Hui Sun"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1002/adfm.80041",
+ "venue": "Advanced Functional Materials",
+ "ids": {
+  "doi": "10.1002/adfm.80041",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Low‐symmetry two‐dimensional (2D) semiconductors offer opportunities for direction‐sensitive neuromorphic visual sensing. Various external modulation strategies have been employed to improve their photoresponse and synaptic performance. However, whether such modulation can further amplify the intrinsic anisotropy of optoelectronic responses and synaptic plasticity in low‐symmetry semiconductors remains unclear. Here, inspired by exogenous regulatory processes in biological neural systems, amorphous TiO\n 2\n (a‐TiO\n 2\n ) is introduced onto anisotropic ReS\n 2\n as an interfacial modulation layer. The a‐TiO\n 2\n modification enhances both the photoresponse and synaptic plasticity of ReS\n 2\n devices with directional dependence. The photocurrent anisotropy ratio increases from 1.1 to 1.7, while the optically induced excitatory postsynaptic current (EPSC) and synaptic plasticity are more strongly enhanced along the\n b\n ‐axis than along the perpendicular direction. Virtual array‐level demonstrations exhibit improved image contrast and memory retention with crystallographic‐direction dependence. Furthermore, a software convolutional neural network (CNN) using features calibrated from measured dual‐axis responses demonstrates seven‐class directional traffic‐sign recognition. These results demonstrate that external interfacial modulation can selectively amplify anisotropic optoelectronic and synaptic responses through coupling with anisotropic carrier transport, providing a strategy for direction‐sensitive neuromorphic visual sensing and memory.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

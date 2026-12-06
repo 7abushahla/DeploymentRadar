@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1109-jiot.2026.3739762",
+ "kind": "paper",
+ "title": "MSTF-SNN: A Brain-Inspired Low-Power Spiking Neural Network for Demagnetization Fault Diagnosis of PMSLMs in Industrial Internet of Things",
+ "authors": [
+  "Zhi Peng",
+  "Jun-Cai Song",
+  "Zhi-Yong Hu",
+  "Zhong-Ping Zhai",
+  "Si-Liang Lu",
+  "Xiao-Xian Wang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3739762",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3739762",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Recently, deep neural networks (DNNs) have shown strong performance in demagnetization fault (DF) diagnosis for permanent magnet synchronous linear motors (PMSLMs). However, their high computational cost and limited robustness restrict their practical deployment in Industrial Internet of Things (IIoT) scenarios. To address this issue, a brain-inspired PMSLM DF diagnosis method for IIoT scenarios is proposed. First, the external stray magnetic field (ESMF) signals of the PMSLM are nonintrusively acquired using a tunnel magnetoresistance sensor array. Then, a lightweight multiscale time–frequency spiking neural network (MSTF-SNN) is constructed to achieve fault identification with a favorable balance among diagnostic accuracy, computational efficiency, and energy efficiency. In particular, a time–frequency ternary spiking encoding module is designed to map the magnetic field signals into sparse spiking features with rich time–frequency information. A lightweight multiscale spiking feature extraction module is designed to fully mine multiscale DF features, and a spiking residual attention mechanism is introduced to emphasize critical features. They preserve event-driven sparsity while improving feature learning. Experimental results indicate that MSTF-SNN attains a diagnostic accuracy of 99.07% $\\pm ~0.21$ %, outperforming popular DNN and spiking neural network (SNN) models. With only 1.83M parameters, MSTF-SNN achieves a single-sample inference time of 2.67 ms on a workstation and exhibits a theoretical energy consumption as low as 0.06 mJ. Finally, a PMSLM hardware experimental platform is established to verify the effectiveness of the proposed method under real-world IIoT conditions. Code is available at https://github.com/zpeng326/MSTF-SNN",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

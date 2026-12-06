@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1117-12.3120348",
+ "kind": "paper",
+ "title": "Optical computing architecture based on 32x32 arrayed waveguide grating routers and convolution acceleration application in LeNet-5",
+ "authors": [
+  "Tian-Yue Yu",
+  "Xu Liu",
+  "Biao-Han Liu",
+  "Qi-Xuan Liu",
+  "Jian-Jun He"
+ ],
+ "date": "2026-12-03",
+ "url": "https://doi.org/10.1117/12.3120348",
+ "venue": "Artificial Intelligence in Photonics II",
+ "ids": {
+  "doi": "10.1117/12.3120348",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper presents a hybrid optoelectronic computing architecture based on 32 × 32 arrayed waveguide grating routers (AWGRs) for accelerating convolutional neural networks. By exploiting the wavelength-routing property of AWGRs, an optical convolution unit (OCU) is designed to map convolution operations into the optical domain. The proposed architecture establishes a linear relationship between input size and device count, which improves scalability and reduces hardware complexity. To validate the proposed approach, the architecture is applied to LeNet-5. In the current implementation, only the first convolutional layer is accelerated optically, while the remaining layers are executed in the electrical domain. This hybrid design combines the high parallelism of optical processing with the flexibility of conventional electronic computation. In the implemented system, the convolution kernel and input image data are partitioned by the host PC and transmitted by the FPGA and fed into the AWGR-based OCU for optical convolution. The optical outputs are then collected and recombined for subsequent electronic processing. Experimental results show that the proposed system achieves a classification accuracy of 98.5%. Driven by a 2.048 GHz FPGA, the optically accelerated convolution is completed in 0.293 ms per frame, corresponding to a throughput of approximately 3.41 kfps. These results demonstrate the feasibility and application potential of AWGR-based optical computing for convolution acceleration.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

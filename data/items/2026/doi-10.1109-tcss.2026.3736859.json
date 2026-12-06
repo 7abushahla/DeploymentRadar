@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1109-tcss.2026.3736859",
+ "kind": "paper",
+ "title": "Federated Learning Using Nesterov’s Momentum for Non-IID Data Handling in Edge Networks",
+ "authors": [
+  "Parvati Viswanathan",
+  "M. Adhikari"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TCSS.2026.3736859",
+ "venue": "IEEE Transactions on Computational Social Systems",
+ "ids": {
+  "doi": "10.1109/TCSS.2026.3736859",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Federated learning (FL) is an emerging distributed machine learning (ML) technique that addresses data privacy concerns by enabling multiple edge devices (EDs) to train a global model while keeping the data decentralized. Despite the advantages, FL faces significant challenges, such as data heterogeneity and slower convergence rates. Conventional FL uses plain gradient descent and momentum-based gradient descent for training models on the EDs, with simple averaging at intervals to update the global model. However, there is limited research on the Nesterov accelerated gradient (NAG) in FL, despite its recognized ability to achieve faster convergence than standard momentum. Motivated by this, we propose a new federated learning with weighted averaging and Nesterov momentum (FedWAN), which combines NAG for model training on the EDs with a weighted averaging method to handle data heterogeneity and update the global model. The weights are calculated using the Kullback–Leibler divergence between the local data distributions and an aggregated global distribution, prioritizing EDs with more diverse data. The performance of the proposed method is examined through extensive simulations on benchmark datasets, and it is observed that the convergence rate on non-independent and identically distributed (Non-IID) data improves by 3%–12% compared to existing Momentum-FL solutions and by approximately 1.5–2$\\mathbf{\\times}$ compared to Non-IID targeted FL solutions.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

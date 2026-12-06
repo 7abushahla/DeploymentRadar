@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1016-j.sysarc.2026.104038",
+ "kind": "paper",
+ "title": "H-MicroKAN: An energy-aware hierarchical Kolmogorov–Arnold Network for TinyML UAV intrusion detection with conditional inference",
+ "authors": [
+  "Abdelmalek Bakiri",
+  "Samir Fenanir",
+  "Lakhdar Goudjil"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.sysarc.2026.104038",
+ "venue": "Journal of systems architecture",
+ "ids": {
+  "doi": "10.1016/j.sysarc.2026.104038",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

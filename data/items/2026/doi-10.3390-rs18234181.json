@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.3390-rs18234181",
+ "kind": "paper",
+ "title": "A Lightweight Convolutional Neural Network-Based Method for Extremely Low-Light RAW Image Enhancement",
+ "authors": [
+  "Xin Zhao",
+  "Si-Hai You"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.3390/rs18234181",
+ "venue": "Remote Sensing",
+ "ids": {
+  "doi": "10.3390/rs18234181",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Extremely low-light RAW image enhancement is critical for applications such as surveillance and night photography, yet existing methods mostly rely on large-parameter diffusion models or deep Transformers, which incur high computational cost and are difficult to deploy in real time. Targeting efficiency, this paper proposes a lightweight fully convolutional U-Net that takes white-balanced packed Bayer RAW as input and jointly performs denoising and brightness recovery in a single forward pass. We adopt the dev-RAW evaluation protocol, which uses a long-exposure RAW developed by a fixed ISP as the supervisory reference, avoiding JPG–RAW misalignment and ISP inconsistency. Instead of training a separate model for each illuminance level, a single model covers the three illuminance levels of the SIED dataset (0.01–0.1/0.001–0.01/0.0001–0.001 lx) without any illuminance prior. On the official SIED Sony 0.01–0.1 lx test set (180 scenes, dev-RAW protocol), the proposed method (base_ch = 32, with SE) achieves 34.37 dB PSNR/0.9059 SSIM, 13.31 dB higher than the fixed-ISP gain baseline (21.06 dB) and significantly better than a SID-style learning baseline trained under the same setting (16.78 dB, due to the JPG-target supervision-domain mismatch). This configuration has only 7.82M parameters and runs at 17.8 FPS on a V100; compressed to base_ch = 8 it has only 0.49M parameters at 82.6 FPS; on the edge device Jetson Orin Nano Super, base_ch = 8 reaches 5.98/7.61 FPS in fp32/fp16. The single model generalizes across cameras without fine-tuning (Canon: 33.58 dB), and its PSNR drops gracefully from 34.37 dB to 31.74 dB across the three illuminance levels. These results indicate that lightweight CNNs can reach usable quality for extremely low-light RAW enhancement at minimal computational cost, making them a practical choice for resource-constrained deployment.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

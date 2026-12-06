@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.62535-eh7fy085",
+ "kind": "paper",
+ "title": "Mamdani Fuzzy Control for Betta Fish Aquarium Water Circulation Based on Turbidity and Water Level",
+ "authors": [
+  "Asti Indriyanti",
+  "Muhamad Ganabitz Dzikri",
+  "Athaya Rifqi Andriansyah",
+  "Sebastian Boanerges",
+  "Annisa Raihanah Maimun",
+  "M. Caesar"
+ ],
+ "date": "2026-11-29",
+ "url": "https://doi.org/10.62535/eh7fy085",
+ "venue": "Journal of Applied Science, Technology &amp; Humanities",
+ "ids": {
+  "doi": "10.62535/eh7fy085",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Betta fish require clean water for optimal health, yet they are highly sensitive to strong currents. Continuous mechanical filtration creates excessive water movement, while manual water replacement causes physiological stress. This study aims to design a Mamdani fuzzy logic control system for water circulation based on Turbidity and Water Level, ensuring water quality maintenance without producing excessive currents. The system utilizes an analog Turbidity sensor and an HC-SR04 ultrasonic sensor, which are processed by an ESP32 microcontroller using Mamdani fuzzy inference. The output is a PWM Duty Cycle that controls a DC circulation pump. The algorithm employs nine rules with minimum implication, maximum aggregation, and centroid Defuzzification. System evaluation under various scenarios demonstrates precise control. For instance, at 20 NTU Turbidity and 13 cm Water Level, the continuous analytic centroid produces 36.06%, while the MATLAB discrete simulation (1001 points) produces 36.03%, indicating an absolute error of 0.03%. A Fail-safe mechanism turns off the pump below the 10% Duty Cycle threshold to prevent Dry-running. Limitations of this study include the use of simulated Turbidity values without physical calibration and the theoretical dynamic evaluation of the pump without physical flow rate validation.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

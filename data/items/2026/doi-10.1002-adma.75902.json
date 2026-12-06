@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.1002-adma.75902",
+ "kind": "paper",
+ "title": "Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise-Robust Neuromorphic Motion Inference.",
+ "authors": [
+  "Minji Kim",
+  "Jong-Hun Moon",
+  "Sion Kim",
+  "Janguk Cho",
+  "Jia-Jia Zha",
+  "Hao-Xin Huang",
+  "Min-Hoi Kim",
+  "Chao-Liang Tan",
+  "H. Kim"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1002/adma.75902",
+ "venue": "Advances in Materials",
+ "ids": {
+  "doi": "10.1002/adma.75902",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Integrated neuromorphic systems mimic the biological pathway from sensing through memory and decision to action, ideally uniting all functions in one architecture. However, existing platforms integrate only part of this pathway, and their conductance-based electrical readout reintroduces the wiring, energy inefficiency, crosstalk, and bandwidth limits. Here, we demonstrate a monolithically integrated van der Waals neuromorphic device architecture written electrically and read optically, in which electrical gate pulses program the ferroelectric gate stack, the retained device state encodes the synaptic weight, and photoluminescence provides a non-destructive emissive readout. Weak gate pulses evoke volatile responses with paired-pulse facilitation up to ∼141%, whereas stronger or longer pulses produce retained optical states, enabling reconfigurable short- and long-term plasticity. The device also exhibits 16 programmed PL levels and 104-cycle program-erase endurance. Replacing the WS2 emitter with a CdSe/CdS quantum-dot film preserves optical retention and synaptic plasticity, demonstrating compatibility of the gate-stack architecture with both emitters. With a 3 × 3 reservoir array for eight-direction motion classification and a numerical 256 × 256 array study of trajectory prediction under rain noise, we demonstrate a photoluminescence-readout-based neuromorphic platform for motion inference.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

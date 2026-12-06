@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3132376",
+ "kind": "paper",
+ "title": "Architecture optimization and performance enhancement in private deployment of computer artificial intelligence",
+ "authors": [
+  "Song Tang"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1117/12.3132376",
+ "venue": "International Conference on Mechanical, Electronic Engineering, and Machine Learning (MEEML 2026)",
+ "ids": {
+  "doi": "10.1117/12.3132376",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "In the scenario of private deployment of artificial intelligence models, where the resource utilization is low, the inference latency is high, and the service links are redundant, a performance optimization method integrating hierarchical computing architecture, model compression, and parallel scheduling is constructed. A unified task distribution and load balancing mechanism is designed around local servers, heterogeneous acceleration devices, and model service nodes. The input tensors, computation graph execution paths, and cache access processes are restructured. On the model side, pruning, quantization, and lightweight operator replacement strategies are introduced, and on the inference side, batch processing control and multi-queue scheduling are combined to achieve throughput improvement. Experimental results show that the optimized system has good performance in terms of latency control, resource occupation, and concurrent processing capabilities, and can provide technical support for efficient inference services in the private deployment environment of artificial intelligence.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

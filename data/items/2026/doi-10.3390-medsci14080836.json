@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.3390-medsci14080836",
+ "kind": "paper",
+ "title": "Wearable Healthcare Devices for Tracking Hemodynamic Decompensation Using a Human Model of Simulated Hemorrhagic Shock",
+ "authors": [
+  "Sofia I. Hernandez Torres",
+  "Jose M. Gonzalez",
+  "Ryan F. Ortiz",
+  "K. Amezcua",
+  "Carlos N. Bedolla",
+  "Isiah Mejia",
+  "V. Convertino",
+  "Eric J. Snider"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.3390/medsci14080836",
+ "venue": "Medical Science",
+ "ids": {
+  "doi": "10.3390/medsci14080836",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Background: Hemorrhage remains a leading cause of preventable death in military and civilian trauma. The body’s compensatory responses can mask ongoing blood loss by maintaining standard vital signs until the onset of decompensation, creating a critical gap for early detection. Wearable devices offer potential continuous, noninvasive monitoring that, when paired with artificial intelligence models, could help close this gap. Here, we used physiological signals prospectively recorded from wearable devices during simulated hypovolemia for artificial intelligence predictions of compensatory reserve and blood loss estimation for early detection and triaging of hemorrhagic shock. Methods: We conducted a prospective human study using lower body negative pressure, a validated model of progressive central hypovolemia, in 31 participants, acquiring photoplethysmography, electrocardiography, and electrodermal activity from commercial wearable sensors alongside clinical-grade references. Wearable-derived heart rate and pulse rate were compared against clinical references, and artificial intelligence approaches were evaluated on the best wearable photoplethysmography device. The photoplethysmography waveforms were used to adapt a compensatory reserve measurement algorithm and train an interpretable, feature-based estimator of percent estimated blood loss. Results: Many devices for measuring electrocardiogram and photoplethysmography had strong correlations with clinical sensors. Devices for electrodermal activity showed increased signal but poor correlation during hypovolemia. Photoplethysmography signals worked like clinical sensors for deriving machine learning metrics. Conclusions: A single wearable, paired with artificial intelligence, can support predictions of compensatory reserve status and estimates of percent blood loss for the early detection of decompensation from hemorrhagic shock.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

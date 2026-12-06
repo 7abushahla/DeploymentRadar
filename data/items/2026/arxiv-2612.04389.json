@@ -1,0 +1,23 @@
+{
+ "id": "arxiv-2612.04389",
+ "kind": "paper",
+ "title": "MonteBianco: an LLM pipeline to translate the Xiangshan CPU from Chisel to readable SystemVerilog",
+ "authors": [
+  "Schiavone Pasquale Davide",
+  "Francesco Conti",
+  "Davide Rossi",
+  "Luca Benini"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2612.04389",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.04389",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Open-source RISC-V cores like XiangShan are written in Chisel, and whose firtool backend ultimately emits flattened, monomorphized SystemVerilog (SV), which is hard to read and maintain, and unsuitable for hardware ownership. This paper presents MonteBianco, a verification-gated LLM pipeline built with Claude Code translating XiangShan Kunminghu (MinimalConfig, commit 8604d87ff) into readable, synthesizable SV. 724 Chisel classes and 1,842 FIRRTL modules became 695 design SV modules, 30 verification companions, and 480 packages (6.2x smaller), with 1,617 unbounded Sequential Equivalence Checking (SEC) proofs and zero failures. Cheshire integration and a Spike lock-step RVA23 campaign (88.88% expression coverage, 0 divergences in 7,600 pairs) verified fidelity and found 55 bugs present in the design.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

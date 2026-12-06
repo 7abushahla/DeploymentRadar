@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1088-1361-6501-aec8a4",
+ "kind": "paper",
+ "title": "EFDINet：enhanced feature and dynamic interaction network for efficient and lightweight speckle structured light stereo matching",
+ "authors": [
+  "Xin-Jun Zhu",
+  "Jing Jiang",
+  "Yong-Feng Ge",
+  "Yao-Wu Yang",
+  "Hong-Yi Wang",
+  "Li-Mei Song"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1088/1361-6501/aec8a4",
+ "venue": "Measurement science and technology",
+ "ids": {
+  "doi": "10.1088/1361-6501/aec8a4",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Binocular speckle structured light stereo matching has been widely used in three-dimensional measurement of textureless scene by actively projecting pseudo-random speckle patterns. However, existing lightweight deep learning models specifically designed for speckle structured light stereo matching still face challenges in balancing matching accuracy and computational efficiency. To address these challenges, we propose EFDINet (Enhanced Feature and Dynamic Interaction Network), an enhanced lightweight network for edge device speckle structured light stereo matching. For the feature extraction of EFDINet, we design the MobileNetV3-ECA module, which employs MobileNetV3-Small as the backbone network and introduces ECA (Efficient Channel Attention) to replace the native SE module, achieving more efficient channel feature recalibration while maintaining fewer parameters and lower computational cost. For the cost volume construction of EFDINet, we propose the Dynamic Interaction Correlation Volume (DICV-Corr), which enables adaptive interaction between left and right view features through a lightweight gating mechanism, improving matching accuracy in speckle structured light scenes without introducing three-dimensional convolutions. Finally, cost aggregation is performed using a bilateral aggregation strategy to achieve efficient disparity estimation. Experimental results demonstrate that EFDINet achieves an effective balance between computational efficiency and high matching accuracy on simulated speckle structured light dataset, self-constructed real object dataset, and in edge-device deployment scenarios.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1038-s41598-026-82816-9",
+ "kind": "paper",
+ "title": "Spiking neural networks make confident decisions by weighting early spikes",
+ "authors": [
+  "Niloofar Shabani",
+  "S. Kheradpisheh",
+  "H. Farahani"
+ ],
+ "date": "2026-11-29",
+ "url": "https://doi.org/10.1038/s41598-026-82816-9",
+ "venue": "Scientific Reports",
+ "ids": {
+  "doi": "10.1038/s41598-026-82816-9",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

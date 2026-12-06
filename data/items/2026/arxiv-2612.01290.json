@@ -1,0 +1,27 @@
+{
+ "id": "arxiv-2612.01290",
+ "kind": "paper",
+ "title": "Small RRAM, Large Network: A Small RRAM Crossbar Can Execute Large Neural Networks",
+ "authors": [
+  "Wenhao Xing",
+  "Xinrui Gong",
+  "Eduardo Perez",
+  "Sogand Bagheri",
+  "Tommaso Rizzi",
+  "Tanja Harbaum",
+  "Christian Wenger",
+  "Grace Li Zhang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01290",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.01290",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Mapping a convolutional neural network that exceeds the RRAM crossbar capacity normally requires replacing weights between layers, so repeated program-and-verify operations can dominate inference. We present a reprogramming-free framework that stores one shared basis bank in a single small RRAM crossbar and digitally combines its outputs with layer-specific coefficients to realize all convolutional layers. Because conductance variations in the shared basis vectors affect computations throughout the network, we add a variation-aware regularizer that limits layer sensitivity, as well as calibrated early exits that stop inputs when continued noisy computation is more likely to harm than improve the prediction. Measured RRAM characteristics extracted from a 4 kbit array fabricated in 130nm technology are used to evaluate the proposed solution. The results show that the proposed framework consistently restores inference accuracy to at least 96% of the variation-free quantized inference accuracy across all evaluated configurations and variation levels with negligible programming cost.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,49 @@
+{
+ "id": "doi-10.1016-j.adhoc.2026.104406",
+ "kind": "paper",
+ "title": "Multi-Level Contrastive Knowledge Distillation for Resource-efficient Visual Inference on Edge Devices",
+ "authors": [
+  "Ting Liang",
+  "Li-Huan Du",
+  "Guo-Hao Lan"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1016/j.adhoc.2026.104406",
+ "venue": "Ad hoc networks",
+ "ids": {
+  "doi": "10.1016/j.adhoc.2026.104406",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "distillation"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "title",
+  "tagged_at": "2026-12-06T10:48:45Z"
+ }
+}

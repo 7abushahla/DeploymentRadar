@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1039-d6mh02104b",
+ "kind": "paper",
+ "title": "Metal-organic frameworks: from materials design to integrated sensing systems.",
+ "authors": [
+  "Zi-Yi Yi",
+  "Zhong-Hui Chen",
+  "Peng-Fei Song",
+  "Li-Wei Han",
+  "Wang-Lin Zhang",
+  "Hong-Ye Yuan"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1039/d6mh02104b",
+ "venue": "Materials Horizons",
+ "ids": {
+  "doi": "10.1039/d6mh02104b",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Intelligent gas sensing systems are of great importance for sensitive, selective, and real-time detection of trace gases in complex environments, with promising applications in environmental monitoring, industrial safety, healthcare, and wearable electronics. The rapid development of metal-organic frameworks (MOFs) has opened new avenues for the advancement of intelligent gas sensing systems. Their tunable pore structures and chemical environments facilitate the selective capture and recognition of target molecules, enabling enhanced sensitivity and improved discrimination. Several recent reviews have comprehensively summarized these advances from the perspectives of different sensing mechanisms and material design strategies. Meanwhile, the rapid development of artificial intelligence (AI) is reshaping the landscape of gas sensing, with increasingly close integration between AI-enabled MOF design and data analytics. Despite this emerging convergence, a systematic perspective on how AI can advance MOF-based gas sensing, from materials design, signal interpretation, and pattern recognition to sensor optimization and intelligent decision-making, remains lacking. This review provides an integrated overview of MOF-based intelligent gas sensing by connecting molecular design, device implementation, and data-enabled recognition. We first elucidate how the structural and chemical characteristics of MOFs govern gas enrichment and molecular sieving, and how the host-guest interactions are transduced into measurable sensing signals. Data-driven MOF discovery is subsequently discussed, with particular emphasis on machine-learning-assisted screening and synthesis of MOFs targeted for gas sensing. Subsequently, we examine individual MOF-based gas sensors designed for specific application scenarios and assess their sensing performance. Finally, sensor arrays coupled with machine-learning-assisted analysis are presented as a key strategy for transforming cross-responsive signals into interpretable recognition patterns. This review provides a unified perspective and a new roadmap for the development of robust, adaptive, and intelligent MOF-based gas-sensing systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

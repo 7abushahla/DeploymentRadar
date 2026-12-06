@@ -1,0 +1,54 @@
+{
+ "id": "doi-10.1109-mce.2026.3740242",
+ "kind": "paper",
+ "title": "Reservoir Computing for Lightweight Anomaly Detection in Smart-Home Routers",
+ "authors": [
+  "Pakayal Edmond Boar",
+  "P. Sharma",
+  "D. Puthal",
+  "A. S. M. Sanwar Hosen"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1109/MCE.2026.3740242",
+ "venue": "IEEE Consumer Electronics Magazine",
+ "ids": {
+  "doi": "10.1109/MCE.2026.3740242",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Smart-home devices, from cameras, speakers, and TVs to thermostats and locks, have turned the home network into a cyber-physical system. Yet most households still rely on basic firewalls and static rules in their home routers. This article asks whether reservoir computing, in the form of echo state networks (ESNs), can support anomaly detection on a router or smart-home hub itself. We first outline a consumer-centric security architecture in which multivariate traffic features are monitored locally, processed by a fixed reservoir with a trainable linear readout, and used to flag unusual behavior without exporting raw packet logs to the cloud. We then implement a prototype evaluated on eight distributed IoT fingerprinting technique smart-home device traces and N-BaIoT Mirai attack traffic across two devices and multiple Mirai attack types, comparing the ESN with isolation forest and one-class support vector machines. We report detection quality and inference cost on a development host, together with a resource-budget view of on-device feasibility. Rather than proposing a new learning algorithm, our goal is to explore how an existing idea from the neural-computation community can be instantiated for consumer devices in a privacy-preserving, on-device form.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "estimated",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "can support anomaly detection on a router or smart-home hub itself",
+    "entity_id": "anomaly-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:47:59Z"
+ }
+}

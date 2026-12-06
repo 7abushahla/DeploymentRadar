@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.48175-ijarsct-41230",
+ "kind": "paper",
+ "title": "BrainLink: An EEG/EOG-based Healthcare and Assistive Technology System",
+ "authors": [
+  "Dr. Shikha Nema, Asst. Prof. Pratibha Mahakal",
+  "Vidhi Santosh Pote",
+  "Manasi Arvind Padwal, Nehal Ramesh Samala"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.48175/ijarsct-41230",
+ "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+ "ids": {
+  "doi": "10.48175/ijarsct-41230",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Individuals with very severe motor or speech impairments can clearly benefit from assistive technology that enables them to communicate their needs in some other way. This paper describes BrainLink, an assistive communication prototype which utilises biosignal acquisition, on-board processing, audio feedback and a mobile application to facilitate independent expression of their basic needs.The live communication system utilises EOG (electrooculography) signals which are generated via intentional blinks. The EOG signals are picked up via a BioAmp EXG Pill front end and an ADS1115 ADC, processed by an ESP32 to determine which of the 8 pre-defined requests the user has made (water, food, medicine, help, pain, doctor, washroom, emergency). The selected request is then shown on the OLED screen, converted to speech via a MAX98357A amp and speaker and sent over Wi-Fi to a Flutter app. The app is integrated with Firebase/Firestore so that both the patient and the caregiver have their own dashboards. The caregiver can see the request on the screen, press a button to acknowledge it and then hear the voice prompt which is perfectly in sync with the device output. There are also doctor and family interfaces as well as multilingual audio support (Marathi, Hindi, English, Malvani, Telugu).In parallel with the live communication prototype we've also developed an offline EEG signal processing and machine learning pipeline using MNE-Python and the Siena Scalp EEG Database (patient PN17). The pipeline takes 2 second EEG windows, extracts 60 time and frequency domain features and then applies a Random Forest classifier to the data to determine whether a seizure or non-seizure is present. On an independent recording the improved model achieved 99.39% accuracy, 42.86% recall and a 56.25% F1 score for the seizure class. A separate 5 class offline Random Forest model for blink and eye state pattern recognition achieved 84.14% accuracy across 145 overlapping windows.The developed prototype demonstrates the integration of real time EOG based communication, embedded control, synchronised audio feedback and mobile caregiver interaction. The separate EEG and offline EOG classification experiments form the basis for future biosignal based assistive applications. BrainLink is a very promising engineering approach to accessible, responsive and multilingual assistive communication with clear scope for further development, user testing and clinical evaluation.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

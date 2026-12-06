@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.1038-s43246-026-01442-0",
+ "kind": "paper",
+ "title": "AI-driven simulation and design exploration of 2D memristive devices",
+ "authors": [
+  "B. Spetzler",
+  "E. Spetzler",
+  "Aurel Hamon",
+  "Saba Zamankhani",
+  "D. Abdel",
+  "Patricio Farrell",
+  "Kai-Uwe Sattler",
+  "M. Ziegler"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1038/s43246-026-01442-0",
+ "venue": "Communications Materials",
+ "ids": {
+  "doi": "10.1038/s43246-026-01442-0",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Modeling memristive devices is computationally demanding due to complex electronic-ionic interactions causing nonlinear, hysteretic charge transport. Here, we combine high-fidelity finite-volume simulations with artificial neural networks (ANNs) for fast surrogate modeling of dynamic current-voltage behavior. Trained on data from a vacancy-driven charge transport model and validated with experiments on lateral memristive devices based on two-dimensional (2D) MoS2, the ANN achieves between four and seven orders of magnitude speedup at <1% test error. The surrogate enables previously prohibitive tasks such as inverse modeling from experimental data, design space exploration via metric mapping and global sensitivity analysis, and multi-objective optimization identifying trade-offs between performance metrics, yielding physical insights into design and operation of 2D memristive devices. Tasks requiring days to months of finite-volume simulations are completed in seconds or minutes. This approach provides a framework for physics-consistent, and rapid modeling of ionic-electronic devices and data-driven design across extended parameter spaces. Efficient modelling of memristive devices is crucial for accelerating the design and optimisation of next-generation neuromorphic and memory technologies, yet detailed physics-based simulations remain computationally expensive. Here, the authors combine finite-volume simulations with neural-network surrogates to achieve orders-of-magnitude faster modelling of 2D MoS₂ memristors, enabling rapid inverse design, sensitivity analysis and multi-objective optimisation.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

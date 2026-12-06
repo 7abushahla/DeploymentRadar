@@ -1,0 +1,20 @@
+{
+ "id": "arxiv-2612.04387",
+ "kind": "paper",
+ "title": "Deploying and Optimizing SmolVLA Base on AMD XDNA 2",
+ "authors": [
+  "Haoyue Zhang"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2612.04387",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.04387",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "We adapted a first-generation AMD XDNA deployment to run the pretrained SmolVLA Base 450M policy on XDNA 2. Getting the model to execute required correcting kernel interfaces, data layouts, and memory allocation for AIE2P. The first working versions still submitted many small kernels and repeatedly moved intermediate results. We reorganized Vision into persistent layer programs, completed the Connector reduction within one device graph, and reused buffers and weights across the Backbone and Action Expert. Tests with varying observations also exposed errors in cache reuse, normalization precision, and nonlinear evaluation. After these corrections, all core forward arithmetic runs on the NPU with a representative end-to-end latency of 1.473 s. Final actions pass the fixed PyTorch elementwise tolerance in all 25 synthetic, 100 DROID replay, and eight additional cases. Some internal twelve-layer Vision tensors still exceed that tolerance.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

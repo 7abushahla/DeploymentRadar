@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1109-jiot.2026.3733824",
+ "kind": "paper",
+ "title": "A Device-Edge-Cloud Collaborative Digital Twin-Driven IIoT Framework for Green Pellet Size Control",
+ "authors": [
+  "Yun-Jie Bai",
+  "Yuwen Ai",
+  "Jie Li",
+  "Xue-Zhi Wu",
+  "Wei-Xing Liu",
+  "Ai-Min Yang"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3733824",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3733824",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Green pellet size control is fundamental to the metallurgical performance of pellets. However, traditional manual experience-driven approaches struggle to achieve precise regulation due to significant detection latency and environmental disturbances. To address this, this article proposes a device-edge-cloud collaborative digital twin (DT)-driven Industrial Internet of Things (IIoT) framework for the precise control of green pellet size. At the edge, lightweight vision algorithms are deployed for low-latency feature extraction of pellet sizes, while a transparent data link is established based on standardized protocols. On the cloud, a virtual-physical synchronized DT is constructed as a data-driven surrogate operating under process-derived constraints. Building upon this, a closed-loop adaptive optimization engine integrating particle swarm optimization (PSO) and model predictive control (MPC) is designed. By leveraging the real-time state prediction capability of the DT and a fast single-step receding horizon optimization mechanism, dynamic regulation for the nonlinear pelletizing process is achieved with millisecond-level responsiveness. Experimental results demonstrate that the framework achieves a hit rate (HR) of 93.6% within a ±0.4-mm prediction threshold. The cloud-side XGBoost predictor achieves an inference latency of 1.82 ms per 1000 samples, while the edge-side YOLOv8-seg algorithm runs at 22.4 ms per frame on the Jetson Xavier NX. Under extreme conditions such as target span adjustments and abrupt feed rate surges, the PSO-MPC strategy restores stability within two discrete control steps, which corresponds to 10 s under a sampling interval of $T_{s} =5$ s. Furthermore, the system exhibits robust adaptive error correction and fault tolerance under a 15% random packet-loss rate, providing a reliable data-driven paradigm for the intelligent upgrading of complex nonlinear processes in the metallurgical industry.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

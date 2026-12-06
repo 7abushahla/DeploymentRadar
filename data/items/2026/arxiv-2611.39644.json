@@ -1,0 +1,25 @@
+{
+ "id": "arxiv-2611.39644",
+ "kind": "paper",
+ "title": "Ambient Backscattering using Uplink Sounding Reference Signals of a Commercial 4G Smartphone",
+ "authors": [
+  "Ahmed ElSanhoury",
+  "Islam Galal",
+  "Khaled AlKady",
+  "Moaz Abdeljalil",
+  "Dinh-Thuy Phan-Huy",
+  "Ayman M. Hassan"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2611.39644",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.39644",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper proposes and experimentally validates an uplink-based cellular ambient backscatter system for battery-less IoT devices. Unlike conventional approaches that backscatter downlink signals and rely on nearby receivers, the proposed system exploits uplink Sounding Reference Signals (SRSs) transmitted by smartphones, enabling the serving base station to detect nearby backscatter ZEDs without dedicated readers. A prototype system using a 4G smartphone, SDR-based BS, and prototype ZED was evaluated in indoor and outdoor environments. To mitigate channel-induced variations, line-coding and high-pass filtering technique is proposed and experimentally validated. Indoor experiments achieved over 90% ZED detection probability with zero false alarms and incorrect-ID detection at 0.5m ZED-smartphone distance and 12m BS distance, with a sub-second detection latency of 0.372s - 11.9x reduction relative to the initial 4.41s baseline design. Under indoor pedestrian mobility, 82 out of 100 transit passes were correctly detected. Outdoor experiments further demonstrated successful detection at 60 m from the BS with 67.5% detection probability. These results demonstrate the feasibility and potential of uplink cellular ambient backscatter for scalable, battery-less IoT connectivity.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

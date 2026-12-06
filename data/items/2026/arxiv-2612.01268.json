@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2612.01268",
+ "kind": "paper",
+ "title": "Software-Defined Earth Sensor for Precision Attitude Determination in CubeSats: AI-Driven Landmark Recognition and FPGA-Accelerated Visual Navigation",
+ "authors": [
+  "Kaan Gokturk",
+  "Esra Cengiz",
+  "Y. Kaplan",
+  "O. B. Iskender",
+  "A. R. Aslan"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.01268",
+ "venue": null,
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.01268",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "High-resolution Earth Observation from CubeSats demands precise, stable attitude. Star trackers provide that accuracy but are often too large, power-hungry and costly for CubeSats, so most attitude determination systems settle for 1 degree or coarser knowledge, limiting resolution and causing motion blur. This paper presents a software-defined Earth sensor that recovers pointing accuracy in software: the imaging payload acts as an attitude sensor, an embedded pipeline matches its imagery against a compact landmark database, and the coarse attitude estimate bounds the search so the match runs in real time. The testbed uses only open data: a georeferenced landmark database from a Sentinel-2 L2A mosaic (7.5-10.0 m/pixel) over Istanbul, a triplet-trained embedding encoder, and a drift-aware sequential localizer whose search radius follows from nadir-projection geometry and a gyroscopic drift budget. Restricting training to patches with at least 30% land cover gave the largest accuracy gain: mean single-shot error fell from 2.81 km to 0.643 km and median error from 1.86 km to 33 m over 100 held-out queries. The sequential tracker reached 0.654 km mean and 0.494 km median error over six simulated passes while searching about 35 times fewer candidates than a full scan, and landmark recognition bounds gyro drift that would otherwise reach 8.73 km in ten minutes. Cross-sensor operation was validated on five crops from a real PAUSAT-1 frame: median error 88 m, worst case 215 m. The FPGA path (Apache TVM + VTA) sustained 14.1-17.8 GOPS on its functional simulator, implying about 51 ms per inference, under the 100 ms budget. The paper states which targets this testbed meets and which it does not, ahead of first-flight validation planned for Q3 2026.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

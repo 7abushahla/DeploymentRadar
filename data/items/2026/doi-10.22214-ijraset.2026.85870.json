@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.22214-ijraset.2026.85870",
+ "kind": "paper",
+ "title": "Krishi Drishti: An Integrated Decision Support System for Crop Health and Farmer Advisory",
+ "authors": [
+  "Harsh Awasthi"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.22214/ijraset.2026.85870",
+ "venue": "International Journal for Research in Applied Science and Engineering Technology",
+ "ids": {
+  "doi": "10.22214/ijraset.2026.85870",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Crop diseases are only often diagnosed at late stages by the smallholder farmers, who are fragmented and access\ninformation on how to treat the disease is unreliable, resulting in lost crops and financial insecurity. The project is Krishi Drishti,\nan AI based crop disease detection and a smart farming companion in the form of a web application (progressive web app) for\nfarmers of the rural population of India, which has a dashboard for officers in agricultural extension for their use. The system\nreceives a photo of a leaf and provides the resulting diagnosis and disease confidence level as well as treatment suggestions. It\nincludes eight modules namely disease detection, treatment advice, weather forecasting, spray timing alerts, soil health\nassessment, crop recommendations, voice interaction in Hindi and regional languages, low bandwidth (2G/3G) operation, offline\nscanning and expense and profit tracking against market prices and an outbreak early-warning feature, which groups\ngeolocated disease reports to alert officers. The disease detection module is a CNN (EfficientNet/ResNet) trained on the\nPlantVillage dataset, a compressed TensorFlow Lite model is used for on-device inference in offline mode and a larger serverside model for online verification; the crop advice is provided using XGBoost over the soil data; the clustering of outbreaks is\ndone using the DBSCAN algorithm over the location queries executed on PostGIS. It is composed of FastAPI, PostgreSQL with\nPostGIS, Redis, Next.js, and leverages OpenWeatherMap and Agmarknet/eNAM APIs. Here benefits are reported as expected,\nrather than measured: The project is currently in the design phase and evaluation will show the accuracy for test-set\nphotographs and produce a confusion matrix in addition to the real field photographs. With the growing adoption of precision\nagriculture, the importance of managing crop diseases increases. As precision agriculture gains traction, the need for crop\ndisease management grows as well.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

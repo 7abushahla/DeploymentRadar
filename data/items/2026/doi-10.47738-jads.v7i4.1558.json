@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.47738-jads.v7i4.1558",
+ "kind": "paper",
+ "title": "Calibrated Probabilistic Forecasting of Heavy-Tailed Financial Returns via Spiking Neural Networks with Dynamic Adaptive Computation",
+ "authors": [
+  "Rani Farida Sinaga"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.47738/jads.v7i4.1558",
+ "venue": "Journal of Applied Data Sciences",
+ "ids": {
+  "doi": "10.47738/jads.v7i4.1558",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

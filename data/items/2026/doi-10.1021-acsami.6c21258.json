@@ -1,0 +1,34 @@
+{
+ "id": "doi-10.1021-acsami.6c21258",
+ "kind": "paper",
+ "title": "Attention-Guided Neuromorphic Vision via 2D Synaptic Transistors with Quantum Dot Floating Gate.",
+ "authors": [
+  "Yu Wen",
+  "Xue Chen",
+  "Yu-Wei Su",
+  "Wen-Min Zhong",
+  "Jia-Xing Yang",
+  "Qi Liu",
+  "Yan-Yu Zhao",
+  "Xi Wang",
+  "Zi-Qi Jia",
+  "Amirthavarshini Muthuraman",
+  "Loganathan Veeramuthu",
+  "Su-Ting Han",
+  "V. A. L. Roy",
+  "Chi-Ching Kuo",
+  "Ye Zhou"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1021/acsami.6c21258",
+ "venue": "ACS Applied Materials and Interfaces",
+ "ids": {
+  "doi": "10.1021/acsami.6c21258",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Biological visual attention fundamentally relies on the selective enhancement of salient features alongside the suppression of irrelevant background noise. While optoelectronic synapses offer a promising pathway for in-sensor neuromorphic computing, achieving efficient light-induced depression remains significantly more challenging than electrical potentiation. Here, we report a WSe2/h-BN/CsPbBr3 floating-gate synaptic transistor based on a two-dimensional (2D)/zero-dimensional (0D) van der Waals heterostructure where incorporating a monolayer of perovskite quantum dots for charge storage. The device exhibits complementary electrical potentiation and 445 nm optical depression, featuring widely tunable short- and long-term synaptic plasticity. Kelvin probe force microscopy (KPFM) and energy-band analysis support floating-gate-mediated channel modulation. We further incorporate complementary long-term potentiation (LTP) and long-term depression (LTD) into an attention-guided convolutional neural network (CNN) to selectively enhance informative features and suppress background responses. For eight animal classes from Animals-10, the network achieves 98.00% accuracy on clean images, retaining 97.42% and 96.95% under reduced and increased image brightness, respectively. It outperforms the CNN without an attention mechanism across all tested noise conditions. This work combines 2D/0D heterostructure engineering with complementary feature modulation, providing a route to selective visual recognition under variable illumination and noise.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

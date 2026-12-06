@@ -1,0 +1,22 @@
+{
+ "id": "arxiv-2612.00225",
+ "kind": "paper",
+ "title": "HERON: Electrocardiogram Reconstruction from Photoplethysmography with Multimodal Conditioning",
+ "authors": [
+  "Shuitsu Koyama",
+  "Shuntaro Suzuki",
+  "Shunya Nagashima"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2612.00225",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.00225",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Photoplethysmography (PPG) is a leading non-invasive technique for continuous cardiovascular monitoring, and generative models have recently enabled the reconstruction of electrocardiogram (ECG) waveforms from it. However, existing methods condition only on PPG, discarding the accelerometer and temperature channels that wearable devices record alongside it, although motion artifacts and temperature variation are important sources of PPG degradation. We propose a modality-masked conditioning mechanism for flow-matching ECG reconstruction, which injects temporally aligned channels (PPG and acceleration) into the sequence stream and slowly varying channels (temperature) into the timestep embedding, with an availability mask so that a single model serves PPG together with any subset of the auxiliary channels. We evaluate it on four real-world PPG datasets under a subject-disjoint protocol against six retrained prior methods. The proposed method achieved a lower heart rate error than all six baselines on every dataset.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

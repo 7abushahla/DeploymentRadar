@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.52902-kjsc.2026.60.567",
+ "kind": "paper",
+ "title": "Fall and Emergency Detection System Using Image Pose Estimation and Acoustic Classification",
+ "authors": [
+  "Hyun Joo Seo",
+  "Siwoo Byun"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.52902/kjsc.2026.60.567",
+ "venue": "Forum of Public Safety and Culture",
+ "ids": {
+  "doi": "10.52902/kjsc.2026.60.567",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This paper proposes a real-time fall and emergency detection system that fuses two complementary edge sensing modalities-visual pose estimation and acoustic event classification-into a single decision pipeline. A MediaPipe Pose module derives a geometry-based fall score from body landmarks, and a YAMNet acoustic module maps 521 audio classes onto a weighted danger taxonomy (scream, crash, glass break, gunshot, etc.). The two streams are combined by a Bayesian-style fusion engine, a four-state hysteresis machine (SAFE/ CAUTION/WARNING/DANGER), and temporal debouncing that suppresses single-frame false alarms. Confirmed DANGER events trigger pre/post-event video clip archiving, asynchronous logging to a normalized MySQL schema, and email notification with the clip attached. Evaluated on 112 event clips (11,800 analyzed frames) from dual front/rear cameras and a single-microphone (1-channel) setup, the fall-score distribution yields data-driven WARNING/DANGER thresholds at the 80th/90th percentiles (0.19/0.38), and 15 high-risk clips (13.4%) were correctly concentrated on the rear camera that recorded the staged fall scenarios. The implemented system integrates on-device multimodal inference with event recording and notification for emergency monitoring. In the original exploratory analysis of 127 clips, mean cross-validation F1 scores were 0.810 for video-only classification and 0.888 for late fusion. To supplement this analysis given missing audio summaries and dependence between clips, a separate public dataset was evaluated. Under source-video-grouped evaluation, fusion maintained fall recall while reducing false positives from 18 to 16 (F1: 0.9191 to 0.9259). However, the conditional 95% interval for the F1 difference included zero, and F1 decreased from 0.9158 to 0.8978 under subject-ID-separated evaluation, indicating that the observed benefit depended on the evaluation split.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-jsen.2026.3743204",
+ "kind": "paper",
+ "title": "HiMMamba: An Efficient Hierarchical Mixed Mamba Framework for 3-D Object Detection From Sparse LiDAR Sensor Data",
+ "authors": [
+  "Xiao-Xu Wei",
+  "Zi-Ting Wang",
+  "Yong-Sheng Wang",
+  "Guo-Ning Zhao"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JSEN.2026.3743204",
+ "venue": "IEEE Sensors Journal",
+ "ids": {
+  "doi": "10.1109/JSEN.2026.3743204",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The LiDAR sensors are essential for robust 3-D perception in autonomous systems, yet they generate massive, sparse, and unstructured point streams that challenge real-time processing on resource-constrained edge devices. While transformer-based architectures excel at capturing global spatial dependencies, their quadratic computational complexity often creates a bottleneck for high-frequency sensor data streams. To address this tradeoff between modeling capacity and latency, we propose Hierarchical Mixed Mamba (HiMMamba), a hierarchical framework for 3-D object detection. Inspired by the efficiency of state-space models (SSMs), HiMMamba integrates a hybrid Mamba–transformer backbone that models long-range dependencies in the sensor data with linear complexity. Specifically, the proposed HiMamba block efficiently encodes the spatial topology of the point cloud, while a novel distance-reweighted multiscale attention block (DRMAB) is introduced to function as a signal enhancement module. The DRMAB is designed to enhance multiscale bird’s-eye-view (BEV) evidence from sparse sensor voxels, with distance-aware routing that emphasizes weak far-field representations. Extensive experiments on the nuScenes and KITTI datasets demonstrate the effectiveness of our approach. HiMMamba achieves 66.8% mean average precision (mAP) and 71.6% nuScenes detection score (NDS) on the nuScenes dataset, outperforming the existing transformer-based methods while demonstrating highly competitive computational efficiency and low inference latency.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3135641",
+ "kind": "paper",
+ "title": "Research on the design and application of neuron computer operating systems based on scaling hardware resources",
+ "authors": [
+  "Na Yan"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1117/12.3135641",
+ "venue": "International Conference on Clean Energy and Power Grid (CEPG 2026)",
+ "ids": {
+  "doi": "10.1117/12.3135641",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "In the expansion of hardware resources, neuronal computers can support more SNN applications to run at the same time. How to effectively allocate neuromorphic computing hardware resources for SNN applications has become extremely challenging. After determining the resource allocation framework of the neuron computer operating system, this paper innovatively introduces the maximum empty rectangle (MER) algorithm to deal with the dynamic allocation problem of resources, and designs a resource allocation algorithm to minimize the cost of communication according to the pulse input and output characteristics of SNN applications. The final results show that compared with the original algorithm, the delay of the neuron computer operation method based on the expansion of hardware resources is reduced and the energy loss is reduced.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

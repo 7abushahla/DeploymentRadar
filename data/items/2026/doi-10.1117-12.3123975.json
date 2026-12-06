@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1117-12.3123975",
+ "kind": "paper",
+ "title": "AI-assisted MZI optical computing: from programmable photonic chips to deployable optical inference systems",
+ "authors": [
+  "Jia-Shu Li",
+  "Kang-Jian Di",
+  "Andy Liu",
+  "Ning-Mu Zou"
+ ],
+ "date": "2026-12-03",
+ "url": "https://doi.org/10.1117/12.3123975",
+ "venue": "Artificial Intelligence in Photonics II",
+ "ids": {
+  "doi": "10.1117/12.3123975",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "AI-assisted MZI optical computing aims to advance programmable silicon photonic meshes from ultrafast optical linear operators to deployable learning systems. We present an integrated framework for Mach–Zehnder interferometer (MZI) chips that integrates chip calibration, hardware-aware learning, and application mapping. At the hardware level, calibrated photonic operators provide reconfigurable optical matrix operations with low propagation latency and scalable parallelism. At the algorithmic level, external AI methods compensate phase drift, device mismatch, constrained photonic matrix parameterization, and photodetector-only readout. Distillation, pruning, compression, meta-reinforcement learning, and programmable silicon photonic all-optical GNNs enable compact optical models that conform to chip-level constraints, while reinforcement-learning-based calibration maintains stable training and inference when reconfigurable optical matrices are used in the computing process. The platform is validated on image classification, wearable optical gesture recognition, reinforcement-learning control, and graph-learning tasks, pointing toward scalable silicon photonic computing platforms for edge AI, near-sensor intelligence, and efficient optical inference.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

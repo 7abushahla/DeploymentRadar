@@ -1,0 +1,31 @@
+{
+ "id": "doi-10.1088-2634-4386-aec8a7",
+ "kind": "paper",
+ "title": "2D materials and MXenes for flexible optoelectronic synapses",
+ "authors": [
+  "Youngsang Ko",
+  "Md Golam Kaium",
+  "S. Tariq",
+  "Sahjahan Islam",
+  "Maahir Rahi",
+  "C. Sitkoff",
+  "June Young Ha",
+  "Jun Seok Yang",
+  "Min Joong Kim",
+  "Sungpil Yoon",
+  "Chung Won Lee",
+  "Yeonwoong Jung"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1088/2634-4386/aec8a7",
+ "venue": "Neuromorphic Computing and Engineering",
+ "ids": {
+  "doi": "10.1088/2634-4386/aec8a7",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Optoelectronic synapses that integrate light sensing, memory, and information processing within a single device platform have emerged as promising building blocks for next-generation neuromorphic visual systems. Two-dimensional (2D) materials and MXenes are particularly attractive for flexible optoelectronic synapses owing to their ultrathin structures, tunable optoelectronic properties, versatile interfacial characteristics, and mechanical flexibility. This review introduces 2D materials, MXenes, and their heterostructures, highlighting their functional roles in synaptic devices and the recent advances enabled by these material platforms. Particular attention is given to flexible two-terminal and three-/multi-terminal architectures in terms of optical plasticity, synaptic performance, and mechanical reliability. Their neuromorphic applications are further examined, ranging from direct optical pattern sensing and memory to artificial neural network-based image recognition and associative learning. Finally, current challenges toward practical implementation are identified, together with future perspectives for advancing flexible optoelectronic neuromorphic systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

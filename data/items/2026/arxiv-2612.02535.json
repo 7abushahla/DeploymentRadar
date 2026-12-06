@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2612.02535",
+ "kind": "paper",
+ "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
+ "authors": [
+  "Dean Brand",
+  "Jiechen Chen",
+  "Bipin Rajendran",
+  "Osvaldo Simeone",
+  "Francesco Petruccione"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.02535",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.02535",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Quantum spiking neurons keep state information between time steps: QLIF [1] neurons store memory in the measured qubit, while SQS [2] neurons use dedicated unmeasured qubits. This note introduces an SQS ansatz that adds a read gate per memory qubit, demonstrating long-term recall.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

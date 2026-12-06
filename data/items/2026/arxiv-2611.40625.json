@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2611.40625",
+ "kind": "paper",
+ "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+ "authors": [
+  "Teck Lun Goh",
+  "Rohan Juneja",
+  "Vishruti Ranjan",
+  "Tulika Mitra",
+  "Li-Shiuan Peh"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2611.40625",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.40625",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Existing EEG systems struggle with degraded signal fidelity under motion and limited responsiveness due to latency and power constraints of tethered processing - limiting their use in real-world Brain-Computer Interface (BCI) applications. We present EdgeWizard, a fully integrated, motion-resilient EEG wearable that combines spring-loaded dry electrodes, a six-layer flexible PCB with a dedicated noise electrode layer, and a low-power SoC with a coarse-grained reconfigurable accelerator (CGRA). To enable efficient edge inference, we developed LPEEGNet, a 6-bit quantized, hardware-aware EEGNet variant that achieves 794x speedup and 25x memory reduction over the float32 baseline at 59.2GOPS/W. In a 15-participant IRB-approved trials, EdgeWizard achieved 95% Steady State Visual Evoked Potential (SSVEP) classification accuracy while users were walking at 3km/h, with end-to-end latency at 34.1ms and 71mW total power consumption (23 hours on a 500 mAh battery). To demonstrate the system's architectural robustness, we further validated the CGRA running LPEEGNet using the Siena Scalp EEG dataset, achieving 94.96% balanced accuracy, nearly matching the performance of the full-precision EEGNet (95.21%) across high-density, wet-electrode clinical data.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.2174-0129503752495174261106070318",
+ "kind": "paper",
+ "title": "Real-Time Road Surface Defect Detection and Environmental Assessment using Advanced Deep Neural Networks",
+ "authors": [
+  "S. Bhosale",
+  "Sivaram Ponnusamy"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.2174/0129503752495174261106070318",
+ "venue": "Current Artificial Intelligence",
+ "ids": {
+  "doi": "10.2174/0129503752495174261106070318",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Road degradation is a persistent challenge for transportation authorities, particularly in developing economies with limited maintenance budgets. Convention-al visual surveys and simple image thresholding perform poorly in real operating conditions. This study aimed to develop a hybrid deep-learning framework for simultaneous real-time road sur-face defect detection, severity classification, and environmental risk assessment.\n \n \n \n The proposed architecture combines a YOLOv9 detection head with a ResNet-50 clas-sification backbone through weighted late fusion and was trained and validated on 47,200 anno-tated road images spanning eight surface condition categories and twelve geographic and climatic zones. An environmental assessment sub-module correlates temperature, humidity, precipitation, and illumination with visual detections to produce an Environmental Risk Score for each defect.\n \n \n \n The ensemble achieved 96.2% detection accuracy, 95.4% mean Average Precision (mAP), and 61 frames per second on an NVIDIA RTX 3080 GPU. Accuracy remained above 88% at night under headlamp illumination only, where competing models degraded markedly. Improvements over six published architectures were statistically significant in both accuracy and speed.\n \n \n \n Using meteorological context as a dynamic re-weighting prior, rather than only for data augmentation, offers a practical advantage over purely visual detection, especially in low light. Limitations include reduced generalisation to unpaved roads and a model size (81.3 million parameters) that exceeds the capacity of entry-level edge devices.\n \n \n \n The proposed ensemble delivers high accuracy at real-time speed and converts raw defect detections into weather-aware maintenance priorities that municipal planners can act on directly.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

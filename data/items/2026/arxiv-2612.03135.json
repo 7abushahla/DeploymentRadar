@@ -1,0 +1,28 @@
+{
+ "id": "arxiv-2612.03135",
+ "kind": "paper",
+ "title": "Predicting falls and near falls with wearable IMU and ECG in parkinson",
+ "authors": [
+  "Muqing Jian",
+  "Wenbo Ding",
+  "Xusheng Zhu",
+  "Nahid Olfati",
+  "Fahimeh Akhoundi",
+  "Enqiao Lu",
+  "Michael Skipworth",
+  "Irene Litvan",
+  "Tzyy-Ping Jung"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03135",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03135",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Falls are a major cause of injury in people with Parkinson disease(PwP), yet nowadays wearable systems mostly detect falls when they happen or estimate long-term risk of falls in Parkinson. This brings out the application of real time predictive fall alert equipments and algorithm. In this paper, we use shoe-mounted inertial measurement units (IMUs) and chest-worn electrocardiography (ECG) signals to achieve proactive fall warning several seconds in advance for Parkinson's disease patients, and evaluate the contribution of each modality. We use the frozen-weight foundation models NormWear and ECGFounder to extract risk scores for the two modalities respectively, combine them through fixed or ECG-quality-adaptive weighting, and evaluate using leave-one-participant-out validation. At a longer lead time (25 s), using foot kinematic features alone achieves the best discrimination (AUROC 0.748); whereas at a shorter lead time (5 s) paired with a longer history window (30 s), ECG autonomic changes provide complementary information, enabling IMU-ECG fusion (AUROC 0.725) to surpass either single modality. These findings suggest that portable devices could provide fall alerts several seconds in advance for PwP and inform the development of lightweight wearable systems for active fall prevention.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,27 @@
+{
+ "id": "arxiv-2611.41651",
+ "kind": "paper",
+ "title": "A Programmable SoC for Heterogeneous Neural Acquisition",
+ "authors": [
+  "Juan Sapriza",
+  "Natalia Martínez",
+  "Tommaso Terzano",
+  "David Mallasén",
+  "Davide Schiavone",
+  "Berkay Özbek",
+  "Timothy G. Constandinou",
+  "David Atienza"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2611.41651",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.41651",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Neural interfaces are used across a wide range of applications, each with different requirements for signal bandwidth, information content, processing, and communication. However, implantable electronics are severely constrained in power and area, making a one-size-fits-all acquisition approach inefficient when only reduced-bandwidth signals, features, or sparse events are needed. This work explores heterogeneous acquisition with a shared programmable infrastructure. HEEPokranios, a 65-nm system-on-chip (SoC), integrates delta-sigma, voltage-controlled oscillator, and level-crossing acquisition paths with analog band-power extraction and a common 32-bit RISC-V back-end. Dedicated processing, event handling, DMA-based data movement, buffering, and wired or wireless communication support different neural-data representations. The shared acquisition funnel occupies 2,282 $μ$m$^2$ (0.08% of the active core) and consumes 0.18 $μ$W at 1 MHz. Representative end-to-end paths are simulated using artifact-laden non-human primate microwire neural recordings. Example configurations include a 5-channel wired mode producing 641 kbps at 29 $μ$W/ch, a 5-channel wireless mode producing 33.8 kbps at 27 $μ$W/ch, and a 2-channel local-processing mode operating at 73 $μ$W/ch without continuous off-chip transmission. Simulation results illustrate the value of integrating heterogeneous acquisition strategies within a shared programmable system to address diverse neural-interface requirements.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

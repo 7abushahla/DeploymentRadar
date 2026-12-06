@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1109-jiot.2026.3736442",
+ "kind": "paper",
+ "title": "FedMOCS: Multiobjective Closed-Loop Orchestration for Resource-Aware Federated Intrusion Detection in Heterogeneous IIoT",
+ "authors": [
+  "Jia-Li Wang",
+  "Wan-Zhi Chen"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3736442",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3736442",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Industrial Internet of Things (IIoT) deployments rely on heterogeneous edge devices to monitor safety-critical processes, yet maintaining the reliable intrusion detection is challenging because clients differ in energy budgets, connectivity, computational capability, and exposure to local attack patterns. Federated learning (FL) preserves data locality, but existing federated intrusion-detection methods commonly optimize model quality or resource use without coordinating client selection and local workload overextended training horizons. We propose client selection with multi-objective orchestration for federated learning (FedMOCS), a closed-loop orchestration framework that selects client identities and client-specific epoch budgets under a fixed participation budget, while coordinating a fixed round-indexed exposure schedule and divergence-aware aggregation. The controller receives round-level feedback from a fixed labeled server-side validation split; validation inference and proximal policy optimization (PPO) optimization are excluded from the reported selected-client surrogate accounting totals. We evaluate the framework under severe and mild statistical heterogeneity on Edge-IIoTset and use a nonstandard pooled network security library-knowledge discovery and data mining (NSL-KDD) repartition as secondary evidence. Across all four settings, a cached selected-client predicted-class diversity proxy remains within 0.41 percentage points in accuracy, 0.008 in macro-<inline-formula> <tex-math notation=\"LaTeX\">$F_1$ </tex-math></inline-formula>, and 0.006 in balanced accuracy of the oracle exact-label descriptor. For the Exact-<inline-formula> <tex-math notation=\"LaTeX\">$q_{i}$ </tex-math></inline-formula> oracle benchmark configuration on severe Edge-IIoTset, FedMOCS achieves 97.45% accuracy, 0.946 macro-<inline-formula> <tex-math notation=\"LaTeX\">$F_1$ </tex-math></inline-formula>, and 0.975 weighted <inline-formula> <tex-math notation=\"LaTeX\">$F1$ </tex-math></inline-formula> over 100 synchronous rounds. Compared with fixed-workload FedProx, FedMOCS uses substantially less realized client workload and reduces the selected-client surrogate accounting totals for energy and time by 67.8% and 43.4%, respectively; these estimates are derived from the experimental cost model rather than hardware measurements.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

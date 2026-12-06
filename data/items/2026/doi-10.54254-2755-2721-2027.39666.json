@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.54254-2755-2721-2027.39666",
+ "kind": "paper",
+ "title": "FPGA Acceleration and Hardware–Software Co-design for Real-Time Motion Control of Robot Manipulators: Research Progress, System Constraints, and Evaluation Methods",
+ "authors": [
+  "Yuxuan Zhu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.54254/2755-2721/2027.39666",
+ "venue": "Applied and Computational Engineering",
+ "ids": {
+  "doi": "10.54254/2755-2721/2027.39666",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Robot manipulator control simultaneously involves kinematics solving, trajectory generation, joint servoing, sensor acquisition, and safety monitoring, but these tasks are computationally heterogeneous: high-level planning and task management require strong software flexibility, whereas encoder sampling, digital filtering, multi-axis synchronization, and high-speed closed-loop control place greater emphasis on fixed latency and parallel processing. A field-programmable gate array (FPGA) can construct application-specific datapaths according to the control cycle and perform multi-channel synchronous computation through on-chip parallel resources, and it has therefore long been used in robot controllers and hardware accelerators. In recent years, related research has expanded from single proportional–integral–derivative (PID) or kinematics intellectual property (IP) cores toward force/torque control, sliding-mode and backstepping control, neural-network motion planning, neuromorphic control, and hardware–software co-design of ROS 2 with FPGAs. Drawing mainly on papers published in the past five years, this review organizes the literature around five links of the manipulator control chain—kinematics and numerical computation, motion planning, joint and torque control, condition monitoring, and system integration—and compares the FPGA role, validation methods, and practical limitations of the reported solutions. The available evidence indicates that the principal value of an FPGA is not to replace all computation on the manipulator, but to form a stable hardware execution domain for high-frequency, deterministic, and parallelizable tasks, while the CPU or system-on-chip (SoC) handles planning, communication, and task logic. On this basis, fixed-point precision, communication overhead, end-to-end verification, portability, and safety certification are discussed, and future research directions concerning SoC FPGAs, ROS 2, and learning-based control are identified.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

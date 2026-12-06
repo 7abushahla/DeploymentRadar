@@ -1,0 +1,25 @@
+{
+ "id": "arxiv-2612.02496",
+ "kind": "paper",
+ "title": "Large Language Models for RTL Design: A Review of Generation, Verification, Evaluation, and Implementation",
+ "authors": [
+  "Hepziba Susan",
+  "Shivaranjani G. R.",
+  "Malik Imran",
+  "Sumathi Gokulanathan",
+  "Muhammad Rashid",
+  "Zain Ul Abideen"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2612.02496",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.02496",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Large language models (LLMs) have been explored for register-transfer-level (RTL) generation, debugging, verification, and optimization. However, the rapid growth of this field has led to considerable variation in evaluation and reporting practices. Existing reviews mainly focus on LLM applications in electronic design automation, model architectures, and RTL-generation techniques. However, they offer limited discussion of how to validate, evaluate, and interpret generated code. This paper fills this gap by providing a comprehensive review of LLM-assisted RTL design. It examines generation methods together with verification, evaluation, implementation, benchmarking, and reproducibility considerations. We introduce a staged evaluation framework that checks whether generated RTL can be processed by design tools, behaves as specified, and meets hardware constraints such as area, timing, and power. This review connects generation methodologies with the verification and implementation evidence needed to interpret reported results. The analysis shows that RTL quality cannot be characterized by functional correctness, implementation quality, or hardware cost alone. Moreover, designs that pass functional checks can still exhibit significantly different implementation outcomes. The review subsequently examines reported results for 24 representative designs across nine LLM generators, together with FPGA and 65 nm ASIC synthesis results. We also report how an LLM-generated PID controller moves from RTL to GDS; the generated design used fewer FPGA lookup tables but more flip-flops and digital signal processing blocks, and its mapped ASIC area was about 5.7 times that of the reference design. The review identifies what studies should report to support fair comparisons and outlines priorities for hierarchical generation, verification-guided repair, and optimization under explicit hardware constraints.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1109-jiot.2026.3734401",
+ "kind": "paper",
+ "title": "iSee: An Adaptable Anomaly Detector Using Machine Learning and Internet of Things",
+ "authors": [
+  "Abdullah Almurayh",
+  "Alaa Y. Alahmadi"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3734401",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3734401",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Rapid advancements in smart city infrastructures and the proliferation of Internet of Things (IoT) devices have introduced significant security vulnerabilities, ranging from data breaches to operational disruptions. Existing anomaly detection systems often struggle with scalability and adaptability due to their rigid dependency on specific environmental configurations. This article presents iSee, an innovative anomaly detection framework designed to adapt to diverse IoT environments. The study evaluates the framework’s ability to detect abnormal patterns under varying operational scenarios. Unlike conventional methods, iSee leverages a modular “plug-and-play” architecture by utilizing interconnected IoT sensors and an ensemble of machine learning (ML) algorithms to identify irregularities. As a proof of concept, the system was evaluated in a real-world IoT setting and achieved a detection accuracy of 91.13%. The results demonstrate the practical utility of the proposed method in a deployed IoT environment. However, the current empirical validation is limited to a specific deployment setting, which motivates further research to assess the framework’s generalizability across broader and more varied contexts.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

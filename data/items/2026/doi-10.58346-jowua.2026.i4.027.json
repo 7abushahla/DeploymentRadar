@@ -1,0 +1,53 @@
+{
+ "id": "doi-10.58346-jowua.2026.i4.027",
+ "kind": "paper",
+ "title": "A Frangi Filter-Assisted Comparative Framework for HOG-SVM and CNN-Based Face Recognition",
+ "authors": [
+  "E. M. Jamel",
+  "A. Al-Qaisi",
+  "Qutaiba J. Altai"
+ ],
+ "date": "2026-12-30",
+ "url": "https://doi.org/10.58346/jowua.2026.i4.027",
+ "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+ "ids": {
+  "doi": "10.58346/jowua.2026.i4.027",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Reliable face recognition is essential for secure identity verification, yet the choice between\nlightweight handcrafted pipelines and deep learning models remains unclear for small, controlled\ndatasets. After preprocessing the images of ORL database using the Frangi filter, this paper compares\ntwo recognition pipelines: Histogram of Oriented Gradients with a Support Vector Machine\n(HOG-SVM) and a Convolutional Neural Network (CNN). Images are resized to 128 × 128,\nconverted to grayscale, enhanced by Frangi filter and partitioned into training and testing. While\nSVM was used to classify HOG descriptors, a three-stage CNN with 8x16x32 filters was used to\nlearn features directly from the pixels. Evaluation was based on accuracy, precision, recall, F1-score,\nerror rate, and confusion matrices, and an ablation study was performed to measure the impact of\nFrangi preprocessing. The HOG-SVM pipeline achieved 95.00% accuracy, 98.33% precision,\n95.00% recall, and a 96.64% F1-score, whereas the CNN reached 84.17%, 86.20%, 84.17%, and\n85.17%, respectively. The error rate of the SVM was approximately one-third of the CNN (5.00%),\nand the confusion matrices revealed fewer subjects misclassified for the SVM. These results show\nthat using HOG coupled with an SVM is more accurate and less time-consuming than using a\nshallow CNN trained from scratch with a small number of images. The results focused on\nrecognition (not detection) and were only tested on one dataset. Vulnerability of deployment on edge\ndevices and authentication systems is discussed, as well as cross-dataset validation and comparison\nwith an embedding-based model to be done next.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "face recognition",
+    "evidence": "Reliable face recognition is essential for secure identity verification",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:48:52Z"
+ }
+}

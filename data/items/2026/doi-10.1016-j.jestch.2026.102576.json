@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1016-j.jestch.2026.102576",
+ "kind": "paper",
+ "title": "Hardware-aware CNN optimization for resource-efficient image classification on FPGA-constrained platforms",
+ "authors": [
+  "Noura Jariri",
+  "Kaoutar Allabouche",
+  "Mohamed Benaly",
+  "Achraf El Bouazzaoui",
+  "A. Mezouari",
+  "A. Hadjoudja"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.jestch.2026.102576",
+ "venue": "Engineering Science and Technology, an International Journal",
+ "ids": {
+  "doi": "10.1016/j.jestch.2026.102576",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

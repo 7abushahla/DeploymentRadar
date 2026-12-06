@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.48175-ijarsct-41249",
+ "kind": "paper",
+ "title": "AI Powered Supply Chain Optimization",
+ "authors": [
+  "Bhise Sneha Ramdas, Kanase Dnyaneshwari Sunil",
+  "Patade J. M. Auti Tanvi Kailas"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.48175/ijarsct-41249",
+ "venue": "International Journal of Advanced Research in Science, Communication and Technology",
+ "ids": {
+  "doi": "10.48175/ijarsct-41249",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Modern supply chains operate under volatile demand, long and uncertain lead times, rising logistics costs and frequent disruptions. Rule-based planning and spreadsheet-driven forecasting are no longer sufficient to manage this complexity. This paper presents an AI powered supply chain optimization framework that combines machine learning based demand forecasting, reinforcement learning based inventory control, metaheuristic route optimization and data driven supplier risk scoring within a single decision support platform. The framework ingests data from enterprise systems, IoT devices and external sources, processes it through a unified pipeline and returns actionable recommendations to planners through a dashboard. The paper describes the system architecture, the role of each AI module, the evaluation metrics and the expected benefits in terms of forecast accuracy, inventory cost, service level and delivery efficiency. Challenges such as data quality, explainability and integration with legacy systems are also discussed",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

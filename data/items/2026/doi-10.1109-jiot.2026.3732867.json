@@ -1,0 +1,26 @@
+{
+ "id": "doi-10.1109-jiot.2026.3732867",
+ "kind": "paper",
+ "title": "Congestion-Game-Inspired Server Selection for Edge DNN Inference",
+ "authors": [
+  "Mateus S. Gilbert",
+  "Nicolas Peugnet",
+  "Anne Fladenmuller",
+  "Kinda Khawam",
+  "M. D. De Campos",
+  "M. Campista",
+  "M. Dias de Amorim"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3732867",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3732867",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Edge computing has emerged as a critical paradigm for delivering deep neural network (DNN)-based services to end users in networks with resource-constrained Internet of Things (IoT) devices. This approach provides lower latency and higher reliability than cloud deployment while mitigating the limitations of running DNNs locally on constrained devices. Deploying multiple DNN-hosting servers further increases service resilience and availability through redundancy. However, selecting the optimal DNN in heterogeneous wireless networks can be challenging, particularly when nodes are highly mobile and frequently disconnected, which is exacerbated if nodes compete for the best DNN and are uncooperative. This presents a scenario well-suited for game-theoretic solutions. Motivated by this, we introduce a decentralized DNN server-selection framework that is resilient to node mobility and network partitions. The framework integrates a noncooperative congestion-game-inspired selection algorithm with a shared data space via the Matrix protocol, enabling end users to estimate server load within their network partition and select the DNN that best meets their service-quality and latency requirements. Simulation-based evaluation demonstrates that the proposed system outperforms baseline strategies that always select either the server with the highest performing DNN, the one hosted in the closest server, as well as the best DNN that strictly satisfies the client’s time constraints. Using both synthetic and real-world mobility traces, we show that the system is resilient to user mobility and network partitioning, adapting to server overload and dynamic network conditions.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

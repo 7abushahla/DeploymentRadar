@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1002-smll.76736",
+ "kind": "paper",
+ "title": "Memristor-Based Computing for Event-Driven Spiking Neural Networks.",
+ "authors": [
+  "Bo-Yan Jin",
+  "Zhi-Peng Xia",
+  "Xiao Sun",
+  "Tian-Yu Wang",
+  "Jia-Lin Meng"
+ ],
+ "date": "2026-11-29",
+ "url": "https://doi.org/10.1002/smll.76736",
+ "venue": "Small",
+ "ids": {
+  "doi": "10.1002/smll.76736",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Spiking neural networks (SNNs) offer a brain-inspired computing paradigm based on sparse spikes, temporal dynamics, and event-driven operation. However, conventional von Neumann hardware suffers from intensive data movement between memory and processing units, resulting in high energy consumption, latency, and limited scalability. Memristors provide a promising device platform for efficient SNN hardware because their conductance states are history-dependent and support nonvolatile storage, nonlinear dynamics, synapse-like plasticity, and in-memory computing. Herein, recent progress in memristor-based event-driven SNN computing is reviewed from the perspectives of computing principles, device mechanisms, circuit structures, system architectures, neuromorphic applications, and future challenges. The characteristics, conduction mechanisms, and neuromorphic learning behaviors of volatile, nonvolatile, two-terminal, and three-terminal memristive devices are summarized, including spike-timing-dependent plasticity, short-term plasticity, long-term plasticity. The integration of memristors into synaptic arrays, artificial neuron circuits, and fully hardware SNN systems is further discussed, together with representative applications in multimodal sensory perception and learning, combinatorial optimization, and biomedical diagnosis. Key challenges and future directions involving device variability, circuit overhead, system scalability, hardware nonidealities, training algorithms, hybrid integration, and edge intelligence are also outlined. These advances suggest that memristor-based event-driven SNNs may provide an important hardware route toward real-time, energy-efficient neuromorphic intelligence in the post-Moore era.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

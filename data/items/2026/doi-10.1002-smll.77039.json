@@ -1,0 +1,33 @@
+{
+ "id": "doi-10.1002-smll.77039",
+ "kind": "paper",
+ "title": "High-Mobility Conjugated Polymer Enabled by Pseudo-Regular Side-Chain Engineering for Flexible Optoelectronic Synapses.",
+ "authors": [
+  "Wei Feng",
+  "Zhao-Yang Qin",
+  "Li-Jin Xu",
+  "Peng Ren",
+  "Tian-Qiang Cui",
+  "Bo-Hua Liang",
+  "Zhao-Qiong Zhou",
+  "Pin-Yung Chen",
+  "Bao-Xin Zhang",
+  "Qi Wang",
+  "Cheng-Shan Yuan",
+  "Xiang-Feng Shao",
+  "Hao-Li Zhang",
+  "Zi-Tong Liu"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1002/smll.77039",
+ "venue": "Small",
+ "ids": {
+  "doi": "10.1002/smll.77039",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Photonic synaptic transistors are vital for low-power neuromorphic computing, yet single-component conjugated polymers inherently suffer from a trade-off between high mobility and persistent photocarrier retention. Here, we present a spatial-conformation strategy in pseudo-regular donor-acceptor polymers by relocating the side-chain branching center away from the conjugated backbone. This displacement relieves local steric crowding to preserve coplanar backbone alignment while inducing side-chain conformational flexibility. This unique \"ordered backbone-disordered side-chain\" configuration suppresses paracrystalline disorder and triggers a coexisting edge-on/face-on microstructural orientation, establishing a quasi-three-dimensional π-π percolation network that efficiently buffers mechanical strain. Consequently, PDPPSe-12B achieves high carrier mobilities alongside good persistent photoconductivity under near-infrared excitation. Flexible OFETs based on PDPPSe-12B maintain stable electrical performance over 1000 bending cycles, underpinning its integration into resilient optoelectronic hardware. The resulting photonic synapses exhibit superior short- and long-term plasticity, high paired-pulse facilitation, and reproducible memory switching. Using the experimentally measured synaptic responses for artificial neural network simulations, the system achieves recognition accuracies of 94.5% for 8 × 8 handwritten digits, 92.3% for 28 × 28 digits, and 90.7% for file-type classification, offering a clear molecular design route for single-component neuromorphic hardware.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

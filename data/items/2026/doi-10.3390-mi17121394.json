@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.3390-mi17121394",
+ "kind": "paper",
+ "title": "A Wearable Plantar-Pressure Sensing System with a Bilateral Channel-Aware Mamba Network for Parkinson’s Disease Gait Assessment",
+ "authors": [
+  "Dong-Jing Yang",
+  "Chun-Liang Ma",
+  "You-Yong Tian",
+  "Liao-Yi Zhang",
+  "Xiao-Jiao Dai",
+  "Jia-Qi Feng"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.3390/mi17121394",
+ "venue": "Micromachines",
+ "ids": {
+  "doi": "10.3390/mi17121394",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Objective and low-cost gait assessment is important for Parkinson’s disease (PD), as conventional evaluation often relies on subjective clinical judgment or specialized laboratory equipment. This study developed a portable plantar-pressure acquisition and gait assessment system for characterizing plantar-pressure gait patterns, using smart shoes integrated with piezoresistive sensors and a deep learning model. The shoes were fabricated from TPU 90A using 3D printing, with four piezoresistive sensors positioned on the foot-facing surface of each sole at the toe, metatarsal, forefoot–midfoot transition, and heel regions to record regional sensor responses during walking. An STM32 microcontroller enabled multi-channel sampling, data storage, and wireless transmission. To integrate regional plantar-pressure patterns, bilateral relations, and temporal dynamics, a bilateral channel-aware Mamba network was developed. The network combined summed sensor response and center-of-pressure proxy features with shared single-foot encoding, explicit bilateral relations, and channel attention. The study included 191 participants, comprising 100 healthy controls and 91 patients with PD, all aged 59–79 years. Model performance was evaluated using subject-independent five-fold cross-validation, with data partitioning performed at the participant level to prevent data leakage between training and evaluation sets. Classification performance was reported at both the window and participant levels. The proposed model achieved a window-level accuracy of 88.86 ± 0.91% and a macro F1 score of 87.83 ± 0.80%, while participant-level accuracy and macro F1 were 97.80 ± 0.48% and 97.92 ± 0.54%, respectively, with 30,448 trainable parameters. These findings demonstrate the feasibility of wearable plantar-pressure-based gait pattern classification within the studied cohort but do not establish the system’s capability for clinical screening, differential diagnosis, or longitudinal monitoring of PD progression. Further validation in independent, demographically balanced cohorts, including relevant differential-diagnosis groups, and prospective longitudinal studies is warranted.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

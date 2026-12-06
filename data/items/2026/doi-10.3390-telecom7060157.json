@@ -1,0 +1,31 @@
+{
+ "id": "doi-10.3390-telecom7060157",
+ "kind": "paper",
+ "title": "AI-Enabled Wake Scheduling for Low-Power IoT Devices: Simulated Benchmarks for Event-Driven NB-IoT Traffic and Beam-Sweep Paging",
+ "authors": [
+  "Miracle Agholor",
+  "S. Ekpo",
+  "Stanislus Tochukwu Ukwuani",
+  "Leandra De Almeida",
+  "Zacheous Aasa",
+  "Fanuel Elias",
+  "C. Nwankwo",
+  "I. Narayana",
+  "Michael Ejim",
+  "Mehmood Ul Haq",
+  "E. Ituen",
+  "Stephen Alabi"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3390/telecom7060157",
+ "venue": "Telecom",
+ "ids": {
+  "doi": "10.3390/telecom7060157",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Low-power Internet of Things (IoT) devices save energy by sleeping, and every wake-up decision trades battery life against delay or missed paging. This paper reports two simulation benchmarks that investigate when a learned predictor actually improves that decision. Study 1 considers narrowband IoT (NB-IoT) devices that carry a fixed hourly heartbeat plus bursty, diurnally modulated event traffic. Heartbeat reports are served by deterministic wakes, and extra wakes for event messages follow an energy–latency control law driven by an estimate of the event rate. We compare a fixed rate taken from the previous week, an exponentially weighted moving average (EWMA) estimator, a tabular reinforcement-learning (RL) controller, a deep soft actor–critic (SAC) RL controller, a small neural network, and a genie that knows the true rate, using measured NB-IoT sleep and wake energies and including the microcontroller cost of the predictions. Over five random seeds, at matched mean latency of 5–20 min, the learned estimator used 19–27% less energy than the fixed-rate policy, against 17–23% for the EWMA estimator, 21–23% for the tabular RL controller, 6–28% for the SAC controller and 28–35% for the genie bound. At matched 95th-percentile latency, no adaptive policy beat the fixed-rate policy. The SAC controller, which learns the wake interval directly, required 31–40% more energy than the fixed-rate policy at matched tail latency. Study 2 considers an idle device that must listen for its own slot in a directional beam sweep whose per-beam dwell times vary with load. Both a causal predictor that uses only the device’s own past arrival times and a Kalman filter on the same data cut the awake time needed for a 99% paging hit rate by about 12–14% relative to a beam-index-aware rule when load persists across sweeps (ρ = 0.85), for 8 and 64 beams, and show no gain without persistence. The Kalman filter matched or slightly outperformed the neural network. In both problems, the benefit comes from exploiting predictable structure, and it depends on the metric and on the traffic or load statistics.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

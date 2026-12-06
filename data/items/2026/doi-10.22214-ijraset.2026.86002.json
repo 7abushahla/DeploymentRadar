@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.22214-ijraset.2026.86002",
+ "kind": "paper",
+ "title": "Design and Physical Implementation of High Throughput Accelerator Mini TPU Using 45 nm CMOS Technology",
+ "authors": [
+  "Raghavendra H. N.",
+  "Nayana R. Shenoy",
+  "Nikitha V",
+  "Priyanka Prakash"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.22214/ijraset.2026.86002",
+ "venue": "International Journal for Research in Applied Science and Engineering Technology",
+ "ids": {
+  "doi": "10.22214/ijraset.2026.86002",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The increasing demand for efficient edge artificial intelligence (AI) has created a need for hardware accelerators that\ncan perform high-throughput computations while reducing power consumption and hardware complexity. Matrix multiplication\nis a key operation in many neural network workloads and involves a large number of multiply-accumulate (MAC) operations.\nThis paper presents the design and physical implementation of an INT8 systolic-array accelerator for efficient matrix\nmultiplication. The proposed architecture consists of a 4×4 array of processing elements (PEs), with each PE performing\nmultiply-accumulate operations using 8-bit integer operands. A weight-stationary dataflow is employed to keep weights close to\nthe processing elements, allowing them to be reused and reducing unn ecessary data transfers. To maintain a wider numerical\nrange during computation, the design uses INT32 accumulation, followed by re-quantization to INT8 for subsequent\nprocessing. The accelerator is described in Verilog HDL and functionally verified through simulation. It is targeted for\nimplementation using 45 nm CMOS technology, with the physical design flow covering synthesis, floor planning, placement,\nclock-tree synthesis, and routing. The implementation is examined in terms of its structural characteristics and the practical\nfactors affecting area, timing, and power. The proposed 4×4 architecture provides a compact hardware platform for accelerating\nmatrix computations in resource-constrained edge-AI applications.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

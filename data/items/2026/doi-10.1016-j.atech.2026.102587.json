@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1016-j.atech.2026.102587",
+ "kind": "paper",
+ "title": "HEART-Net: An ultra-lightweight multimodal neural network for on-device cattle live-weight estimation and precision phytogenic dosing",
+ "authors": [
+  "Ashif Ahmed Shuvo",
+  "Sakibul Hasan",
+  "Abir Anjum",
+  "Asaduzzaman Shahed",
+  "M. Al-Mamun"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.atech.2026.102587",
+ "venue": "Smart Agricultural Technology",
+ "ids": {
+  "doi": "10.1016/j.atech.2026.102587",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

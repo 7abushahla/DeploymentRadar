@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.35143-whw50s05",
+ "kind": "paper",
+ "title": "Sistem Akuisisi Data Panel Surya Multisensor Terintegrasi untuk Eksperimen Pembelajaran Mesin dalam Prediksi Daya Listrik",
+ "authors": [
+  "Muzni Sahar",
+  "Y. Syahbana",
+  "Zulkarnaen",
+  "Viona Suci Aulia",
+  "Jonatan Situmeang"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.35143/whw50s05",
+ "venue": "Jurnal Elektro dan Mesin Terapan",
+ "ids": {
+  "doi": "10.35143/whw50s05",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The adoption of solar photovoltaic systems as a sustainable energy solution is increasing, yet it faces the main challenge of solar irradiance intermittency and environmental fluctuations that disrupt the stability and predictability of power output. Accurate short-term forecasting to address this relies heavily on the availability of high-quality datasets with fine temporal resolution and comprehensive environmental variables, which remain limited in current research. To meet this need, this study develops a prototype multisensor solar data acquisition system capable of recording environmental and electrical parameters in real-time, to support deep learning-based power prediction experiments. The system integrates four sensors: DHT22, Pyranometer, an Anemometer, and PZEM-017. All sensors are connected to an ESP32 microcontroller equipped with Wi-Fi and local storage for continuous data logging and transmission. The prototype was tested for 15 days under tropical outdoor conditions to validate its stability, accuracy, and reliability. The research outputs include a functional prototype, a high-resolution experimental dataset, and a technical report on system performance and data integrity. This work is at Technology Readiness Level 3 and provides a fundamental data infrastructure for further studies in intelligent PV power forecasting using deep learning models such as BiLSTM and GRU.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

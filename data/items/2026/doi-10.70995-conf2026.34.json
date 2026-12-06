@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.70995-conf2026.34",
+ "kind": "paper",
+ "title": "MACHINE VISION AND ARTIFICIAL INTELLIGENCE FOR SAFETY AND SECURITY: AN OVERVIEW OF CONTEMPORARY APPLICATIONS",
+ "authors": [
+  "Marin Kajba",
+  "Tomaž Kramberger",
+  "B. Rupnik"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.70995/conf2026.34",
+ "venue": "Theory and Practice",
+ "ids": {
+  "doi": "10.70995/conf2026.34",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Cameras are now everywhere, and the deep-learning methods needed to make sense of what they see have matured quickly. This review examines how machine vision and artificial intelligence are currently used to keep people safe and to keep assets and spaces secure. We synthesise recent work spanning the underlying techniques — convolutional detectors, generative and attention models, and their deployment on edge hardware — and a wide range of applications, from industrial and construction sites to road networks, surveillance, biometrics, crowd monitoring, fire detection and eldercare. Across these domains the pattern is consistent: detection is largely a solved problem, effort is shifting towards real-time and on-device operation, and the open difficulties are robustness in adverse conditions, scarce training data, and privacy and governance. We map the field, highlight where safety and security increasingly share the same methods, and set out the gaps that most need attention.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

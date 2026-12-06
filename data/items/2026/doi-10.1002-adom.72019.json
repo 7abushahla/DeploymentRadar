@@ -1,0 +1,28 @@
+{
+ "id": "doi-10.1002-adom.72019",
+ "kind": "paper",
+ "title": "Optoelectronic Synaptic Memristors Enabled by (111)‐Oriented FA\n 0.85\n MA\n 0.15\n PbI\n 3\n Perovskite Thin Films for Neuromorphic Visual Information Processing",
+ "authors": [
+  "Zi-Wei Yue",
+  "Si-Yu Zhao",
+  "Peng-Yu Hao",
+  "Yu-Chun Li",
+  "Jia-Shuo Li",
+  "Ling-Zhi Tang",
+  "Ying-Ke Ren",
+  "Jing-Juan Wang",
+  "Jing Chen"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1002/adom.72019",
+ "venue": "Advanced Optical Materials",
+ "ids": {
+  "doi": "10.1002/adom.72019",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Neuromorphic visual systems inspired by the human visual system offer a solution to overcome the limitations of traditional von Neumann architectures, with optoelectronic memristors as core hardware. α‐FAPbI\n 3\n formamidinium perovskites (FAPbI\n 3\n ) are promising for memristors due to their excellent optoelectronic properties and facile solution‐processability. Herein, (111)‐oriented FA\n 0.85\n MA\n 0.15\n PbI\n 3\n films are fabricated via a modified solution process. Electrical measurements confirm the memristor delivers reliable bipolar resistive switching with robust cyclic stability (200 cycles) and long‐term retention (over 40 days), attributed to the (111) orientation's suppressed ion migration and low defect density. Under optical stimulation, the device achieves stable photonic synaptic plasticity, including excitatory postsynaptic current (EPSC) modulation, paired‐pulse facilitation (PPF), and short‐term to long‐term memory transition, with high sensitivity to light of different wavelengths and powers. Upon integration into a neuromorphic neural network, the memristor array achieves iris pattern recognition with a classification accuracy of approximately 95%, demonstrating great potential for high‐precision biometric identification. This work advances stable perovskite‐based optoelectronic synapses, promoting the practical application of neuromorphic visual systems in intelligent recognition and autonomous driving.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

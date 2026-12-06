@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.37394-23203.2026.21.56",
+ "kind": "paper",
+ "title": "Characterizing Large Language Model Serving on Ascend NPUs: Parallelism, Host–Device Timing, and Compute Utilization",
+ "authors": [
+  "I. Burova",
+  "N. L. Shanarova",
+  "M. E. Cherevko",
+  "N. A. Kubyakin",
+  "V. A. Bek",
+  "S. A. Bogdanov",
+  "I. Miroshnichenko",
+  "N. A. Demidov"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.37394/23203.2026.21.56",
+ "venue": "WSEAS transactions on systems and control",
+ "ids": {
+  "doi": "10.37394/23203.2026.21.56",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The performance of large language model (LLM) serving depends on interactions among model parallelism, continuous batching, host-side execution, and accelerator utilization. Device-level kernel measurements alone do not necessarily predict the latency observed by a serving client. This paper presents a measurement-based characterization of Qwen2.5-32B-Instruct inference with the vLLM serving engine on a server with eight Ascend 910B3 neural processing units (NPUs). We examine four tensor/pipeline parallel decompositions and a separate prompt-heavy experiment in which the maximum batched-token budget is varied. Across the four decompositions, the measured median inter-token latency ranges from 142.4 to 210.0 ms. In a prompt-heavy benchmark in which all 2,000 requests were served, the measured AI-Core utilization ranges from 67.88% to 70.72% across five token budgets. In a host-bound Decode regime, a full serving step takes approximately 120–155 ms, whereas the corresponding device execution takes approximately 11–28 ms. These observations emphasize the need to distinguish request latency, device execution, and true compute-core utilization when assessing LLM serving configurations. The measurements were collected with the profiling and benchmarking tools of llmsim, a framework for the simulation of LLM serving developed by the authors, and serve as reference data for the calibration of its simulator. The study reports observed hardware behavior rather than predicting the performance of unimplemented optimizations.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-jiot.2026.3732571",
+ "kind": "paper",
+ "title": "Distributed Inference Path Optimization for Predeployed Split AI Models in IoT Networks",
+ "authors": [
+  "Chen-Shan Ren",
+  "Chao-Yan Ni",
+  "Yan-Feng Li",
+  "Xinchen Lyu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3732571",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3732571",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Split artificial intelligence (AI) inference distributes deep neural network (DNN) layers across edge nodes to serve resource-constrained Internet of Things (IoT) devices. However, in large-scale, dynamic IoT deployments, redeploying or repartitioning model portions for individual requests incurs prohibitive orchestration overhead. We study this inference-path selection problem under time-varying link and computing conditions. The problem is formulated as a 0–1 integer program. Processing and transmission decisions are coupled because the processing nodes selected for adjacent model portions determine the endpoints of the intermediate transmission. We show that this problem admits an exact reformulation as a shortest path problem on a multilayer graph. The graph connectivity encodes the model-portion execution order and the no-redeployment constraint. We solve the reformulated problem using a distributed adaptive Bellman–Ford (ABF) solver. For path discovery on a fixed network state, the iteration bound depends on the graph size rather than on numerical edge-weight values. After a topology change, the update corrects stale distance estimates and allows the inference path to reconverge without a coordinated global restart. Evaluations on real-world workloads show up to 41.44% lower end-to-end inference latency than local execution.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

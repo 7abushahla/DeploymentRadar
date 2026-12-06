@@ -1,0 +1,26 @@
+{
+ "id": "doi-10.1109-tcsi.2026.3731050",
+ "kind": "paper",
+ "title": "A 40-nm Sample-Wise Adaptive SNN Processor for Edge AI With Dynamic Neuron-Pruning and an Unstructured-Model-Aware Architecture",
+ "authors": [
+  "Jin-Qiao Yang",
+  "Zi-Kai Zhu",
+  "Longrun Xv",
+  "An-Qin Xiao",
+  "Zi-Yi Yang",
+  "Li-Rong Zheng",
+  "Zhuo Zou"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TCSI.2026.3731050",
+ "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+ "ids": {
+  "doi": "10.1109/TCSI.2026.3731050",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This manuscript presents a sample-wise adaptive Spiking Neural Network (SNN) processor fabricated in 40-nm CMOS, designed to achieve ultra-low energy consumption through a Dynamic Neuron-Pruning mechanism and an Unstructured-Model-Aware Architecture. Addressing the computational redundancy of static models, the processor employs a Perception Network (PN) to identify inference-relevant (IR) neurons on the fly, effectively pruning superfluous pathways in the Inference Network (IN). To optimize energy efficiency and throughput, an Unstructured-Model-Aware Architecture supporting a unified PN-IN reconfigurable datapath and Active-Weight Scheduling for sparse computing is introduced. At the circuit level, we propose a Coarse-grained Asynchronous and Fine-grained Synchronous (CAFS) control strategy to manage clocks under the workload variations inherent to dynamic sparsity: a workload monitor gates clocks for processing clusters based on workload completion, while fine-grained synchronous datapaths execute deep pipelining for active weights and non-zero spike clusters. The processor achieves energy efficiency of 0.62 pJ/SOP and 1.2 pJ/SOP at 4-bit and 8-bit precision, respectively. Validated across MIT-BIH, N-MNIST, and DVS-Gesture benchmarks, the design consumes between $0.05~\\mu $ J and $1.4~\\mu $ J per inference, delivering energy reductions of 74.61%, 87.85%, and 87.55% relative to the baseline with Dynamic Neuron-Pruning, Active-Weight Scheduling, and CAFS disabled.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

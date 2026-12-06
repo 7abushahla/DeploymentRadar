@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3135653",
+ "kind": "paper",
+ "title": "EdgeShield for RISC-V edge intelligence: lightweight adversarial input filtering for low-latency and energy-efficient collaborative inference",
+ "authors": [
+  "Guo-Qing Li"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1117/12.3135653",
+ "venue": "International Conference on Clean Energy and Power Grid (CEPG 2026)",
+ "ids": {
+  "doi": "10.1117/12.3135653",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The ability to customize ISA allows processors based on the RISC-V architecture to integrate better with respect to performance, power consumption, and cost for a variety of intelligent systems such as cameras and industrial automation, thereby gaining wider industry adoption. Edge devices such as these have constrained computing power and memory with less I/O interfaces. This makes it hard to support full Deep Neural Networks (DNNs) locally. Non-ideal inputs to a system can contain adversarial patches that increase the requirements on a system further with respect to computational load, latency, and energy consumption. Full DNN systems require the ability to process and classify all types of inputs including adversarial patches. Centralized systems can offload this work to a backend server, but this increases latency and energy consumption. EdgeShield is a lightweight framework that uses RISC-V processors to screen adversarial inputs and communicate only clean, validated inputs to the backend for inference. This work presents EdgeShield for edge-intelligence systems. The detector extracts activation features using a small number of shallow convolutional layers and creates an attention-based scalar indicator. It then compares the indicator to a calibrated threshold to determine whether the input is clean or attacked. The detector can efficiently perform operations such as shallow feature extraction, channel-wise aggregation, maximum-value reduction, and threshold comparison, on RISC-V scalar cores, vector extensions, or lightweight accelerators, with minimal changes to the backend model. Results from VGG-16, ResNet-50, and MobileNet-V2 on various GPU and CPU platforms show speedups of 2.46× to 30.04×, and energy savings of 55.27% to 97.05% compared to full-model inference. While the authors do not report results from a physical RISC-V processor, EdgeShield requires a single threshold and has a low computational complexity and predictable execution, which makes it a good candidate for edge-vision systems using constrained RISC-V processors.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

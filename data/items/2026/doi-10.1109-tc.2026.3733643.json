@@ -1,0 +1,24 @@
+{
+ "id": "doi-10.1109-tc.2026.3733643",
+ "kind": "paper",
+ "title": "Enabling Distributed Cooperative Full-Size LLM Inference With Tensor Parallelism Across Heterogeneous Edge Devices",
+ "authors": [
+  "Yao-Dong Huang",
+  "Wei-Xuan Peng",
+  "Yi Guo",
+  "Lin Zhu",
+  "Lai-Zhong Cui"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TC.2026.3733643",
+ "venue": "IEEE transactions on computers",
+ "ids": {
+  "doi": "10.1109/TC.2026.3733643",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Large language models (LLMs) are increasingly penetrating various fields, enhancing a wide range of tasks and services. Enabling edge devices for LLM inference can benefit real-time applications for end users. However, resource limitations and heterogeneity over edge devices hinder the deployment of the full-size LLM. In this paper, we propose a novel LLM inference system in edge environments, facilitating cooperative inference across low-profile edge devices. The system incorporates tensor parallelism technologies across heterogeneous devices, addressing challenges related to limited resources and asynchronous operations in such scenarios. We formulate the problem as a convex integer optimization problem to determine optimal partition strategies. We propose solutions with theoretical bounds on the optimal value. We conduct extensive experiments with real edge devices and large-scale numerical simulations to assess the performance of the proposed solutions. Results from experiments and simulations demonstrate that our approach achieves efficient model partitioning and up to 0.65 seconds per token for full-size model inference performance in edge environments.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

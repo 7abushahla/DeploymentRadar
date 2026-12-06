@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1016-j.ijhydene.2026.158657",
+ "kind": "paper",
+ "title": "Spiking Neural Network Energy Management for PEM Fuel Cell Transient Mitigation in Hydrogen-Powered More-electric Aircraft",
+ "authors": [
+  "Nurbanu Catalbas",
+  "Mehmet Cem Çatalbaş"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.ijhydene.2026.158657",
+ "venue": "International journal of hydrogen energy",
+ "ids": {
+  "doi": "10.1016/j.ijhydene.2026.158657",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

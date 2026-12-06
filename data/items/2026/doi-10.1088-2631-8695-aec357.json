@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1088-2631-8695-aec357",
+ "kind": "paper",
+ "title": "YOLO-MSD: a method for real-time sorting of corn seeds using intelligent sowing equipment",
+ "authors": [
+  "En-Qiang Liang",
+  "Jia-Li Kong",
+  "V. S. Astakhov",
+  "G. O. Ivanchikov",
+  "Xin-Yu Ai",
+  "Hui-Min Lv"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1088/2631-8695/aec357",
+ "venue": "Engineering Research Express",
+ "ids": {
+  "doi": "10.1088/2631-8695/aec357",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Real-time and accurate detection of maize seed defects is essential for intelligent sowing equipment and pre-sowing seed quality sorting. However, maize seed defects usually exhibit small target sizes, weak texture differences, low contrast, and irregular boundaries, which make them difficult to distinguish from natural seed coat textures and background interference. To address these challenges, this paper proposes YOLO-MSD, a lightweight maize seed defect detection model based on YOLO11n. First, a C3k2-FourierSR module is designed by embedding Fourier super-resolution into the C3k2 structure, enabling the model to enhance high-frequency texture, edge, and local defect information from the frequency domain. Second, a C2PSA-single depth-wise transposed attention module is introduced after the SPPF layer to strengthen deep spatial dependency modeling and improve the response to weak defect regions. Third, an MAFusion module is employed in the neck network to replace conventional feature concatenation, allowing adaptive fusion of shallow texture details and deep semantic representations. Experiments were conducted on the Corn Seeds Computer Vision Dataset and the Maize Computer Vision Dataset. On the Corn Seeds Computer Vision Dataset, YOLO-MSD achieved 96.25% mAP50 and 92.88% mAP50:95, outperforming YOLO11n by 4.37 and 3.30 percentage points, respectively. On the Maize Computer Vision Dataset, YOLO-MSD achieved 95.74% mAP50 and 54.18% mAP50:95, indicating promising detection performance while highlighting the challenges of precise localization under stricter intersection over union (IoU) thresholds. Meanwhile, the model contains only 2.91 M parameters and 6.5 GFLOPs, achieving inference speeds of 554 frames per second (FPS) and 653 FPS on an RTX 4090 GPU with a batch size of 1, excluding preprocessing and post-processing. The results indicate that YOLO-MSD achieves a favorable balance among detection accuracy, computational complexity, and real-time performance, making it suitable for intelligent maize seed sorting and edge-device deployment.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

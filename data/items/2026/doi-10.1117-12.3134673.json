@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1117-12.3134673",
+ "kind": "paper",
+ "title": "FPGA-oriented robust spatio-temporal blind-pixel detection for infrared focal-plane arrays",
+ "authors": [
+  "Jun-Jie Xiao",
+  "Xu Zhang",
+  "Zheng Lv",
+  "Wan-Lin Niu",
+  "Yin-Wu Xu",
+  "Ming-Li Dong"
+ ],
+ "date": "2026-12-03",
+ "url": "https://doi.org/10.1117/12.3134673",
+ "venue": "Infrared, Millimeter-Wave, and Terahertz Technologies XIII",
+ "ids": {
+  "doi": "10.1117/12.3134673",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Blind-pixel responses in infrared focal-plane arrays may resemble normal image edges and moving dim targets, increasing false alarms in online detection. We propose an FPGA-oriented spatio-temporal blind-pixel detector. First, the center pixel is excluded from its 3 × 3 neighborhood: the median of the eight neighbors provides a local intensity reference, while an approximate interquartile range and a trimmed range define an adaptive scale with a noise-related lower bound. This formulation mitigates the self-masking effect caused by including an anomalous center value in the local statistics. Next, the sign consistency of center-to-neighbor deviations is evaluated over four pairs of opposite neighbors, thereby retaining sensitivity to isolated anomalous responses while suppressing candidates induced by normal image edges. To prevent moving image structures from generating spurious temporal evidence, motion protection uses local correspondence between current-frame candidates and a disk-dilated mask of previous-frame candidates. Detector-coordinate evidence is subsequently updated by leaky evidence accumulation with a constant per-frame decrement and converted into a confirmed defect state through a dual-threshold hysteresis mechanism, detecting persistent and intermittently blinking blind pixels. Unlike neural-network-based approaches, the proposed method requires neither model training nor learned-weight storage and is primarily composed of sorting, addition/subtraction, and comparison operations, facilitating fixed-point and pipelined implementation on resource-constrained FPGAs. Experiments on two controlled scenes yielded a median detection delay of two frames in both cases while maintaining a target-region nonconfirmation rate of at least 99.5%, demonstrating a favorable balance between rapid blind-pixel detection and moving dim-target protection.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

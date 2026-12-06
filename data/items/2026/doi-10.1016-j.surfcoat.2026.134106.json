@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.1016-j.surfcoat.2026.134106",
+ "kind": "paper",
+ "title": "Electronic synapses based on ZnTiO₃ memristors for device-aware ANN/SNN neuromorphic computing",
+ "authors": [
+  "Xiao-Lin Wang",
+  "Mao-Cheng Liao",
+  "Ze-Ren Rong",
+  "Ye-Si Lu",
+  "Wen-Chao Huang",
+  "Xian-Da Zhou",
+  "Jia-Xiong Xu",
+  "Zhen Liu"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.surfcoat.2026.134106",
+ "venue": "Surface & Coatings Technology",
+ "ids": {
+  "doi": "10.1016/j.surfcoat.2026.134106",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

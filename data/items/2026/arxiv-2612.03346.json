@@ -1,0 +1,23 @@
+{
+ "id": "arxiv-2612.03346",
+ "kind": "paper",
+ "title": "Neuromorphic Integrated Sensing, Communication, and Computation: Sensing-Aware Polarity Coding of Spike-Based Waveforms for Split Inference",
+ "authors": [
+  "Yaya Etiabi",
+  "Wessam Ajib",
+  "El Mehdi Amhoud",
+  "Halima Elbiaze"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03346",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03346",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This letter presents a neuromorphic integrated sensing, communication, and computation (ISCC) architecture mapping spiking neural network (SNN) activations to impulse-radio ultra-wideband waveforms with sensing-aware polarity coding. The design preserves spike values, support, and transmit energy. Compared with coding optimized on coordinate-shuffled SNN activations, it reduces mean normalized integrated sidelobe level by 42.6% and increases the probability of correctly ranging a weaker target by 9.8 percentage points at a 20-dB strong-to-weak power ratio. These results demonstrate that sensing-aware polarity coding can improve sensing without compromising communication under coherent compensation, highlighting the potential of spike-based waveforms for neuromorphic ISCC.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3135636",
+ "kind": "paper",
+ "title": "SDR-YOLOv11: an improved lightweight network for metal zipper defect detection in industrial scenarios",
+ "authors": [
+  "Man-De Shen"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1117/12.3135636",
+ "venue": "International Conference on Clean Energy and Power Grid (CEPG 2026)",
+ "ids": {
+  "doi": "10.1117/12.3135636",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Metal zipper defect detection is a critical step in intelligent manufacturing for textile and apparel. Existing methods still suffer from insufficient detection of micro-targets, interference from metal reflections, and difficulty in real-time deployment on edge devices. This paper proposes an improved object detection network named SDR-YOLOv11 (where SDR corresponds to Semantic-Detail, Directional, and Robustness, respectively) for zipper defect detection, and further lightweight the model via structural re-parameterization and channel pruning. First, a Direction-Aware Feature Enhancement (DAFE) module is designed to explicitly model the axial arrangement of zipper teeth using factorized convolutions. Second, an Asymmetric Cross-Scale Guidance Attention (ACGA) mechanism is proposed, which introduces a high-resolution P2 branch and combines asymmetric attention fusion to enhance feature preservation for micro-targets such as top stops. Third, a Feature-level Illumination Normalization (FIN) module is introduced to suppress metal reflection interference through the decoupled fusion of instance normalization and batch normalization. On this basis, the DAFE module is evolved into a Rep-DAFE (re-parameterized structure) for efficient inference, and the Network Slimming channel pruning strategy based on BN sparsity is adopted to remove redundant feature channels. Experimental results on a self-built zipper dataset show that SDR-YOLOv11 achieves a mAP@0.5 of 98.7%, which is 5.3 percentage points higher than the YOLOv11n baseline. After undergoing lightweight processing, the model parameters were reduced to 2.59 M, the computational cost was lowered to 6.2 GFLOPs, the detection speed reached 168 FPS, and the mAP@0.5 remained at 98.2%. Field deployment verification in the actual production line showed that the system's detection accuracy reached 97.71%, meeting the real-time quality inspection requirements of industrial production lines.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

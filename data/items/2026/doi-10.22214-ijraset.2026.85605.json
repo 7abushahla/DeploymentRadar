@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.22214-ijraset.2026.85605",
+ "kind": "paper",
+ "title": "Smart Energy Consumption Monitoring and Forecasting System Using Machine Learning",
+ "authors": [
+  "C. C",
+  "D. P.",
+  "Dinesh Kumar K",
+  "Akshaya C"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.22214/ijraset.2026.85605",
+ "venue": "International Journal for Research in Applied Science and Engineering Technology",
+ "ids": {
+  "doi": "10.22214/ijraset.2026.85605",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Conventional utility meteringrelies on periodic manual readings, so instantaneous power spikes, standby loads and\nequipment faults remain hidden until the bill arrives. This paper presents WattWise, an end-to-end IoT and analytics platform\nfor smart energy consumption monitoring and forecasting. An ESP32 microcontroller with an INA219 current and power\nsensor streams voltage, current, active power and accumulated energy every 2 seconds over Wi-Fi to an Express.js REST\nbackend, and an optocoupler relay allows remote or scheduled load shedding. Two lightweight and explainable engines run on\nthe incoming data: a seasonal day-of-week forecasting engine with a bounded 7-day trend multiplier, evaluated by MAE\nand MAPE on a held-out window, and a rolling Z-score anomaly detector that grades events as Low, Medium, High or\nCritical and suppresses duplicate alerts. A React 19 single-page application gives live power waveforms, an appliance\nautomation matrix, a historical calendar, tariff-based cost projection and budget alerts. In testing, the forecasting engine\nreached an MAE of 0.84 kWh and a MAPE of 6.2%, the anomaly engine identified all injected power spikes within two\nsampling intervals, and the ESP32 node showed zero packet drop over 24-hour test cycles.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.1109-tnnls.2026.3756846",
+ "kind": "paper",
+ "title": "Interpretable Zeroing-Spiking Neural Framework: Bridging the Temporal Sim2Real Gap in Discontinuous Manipulation.",
+ "authors": [
+  "Chang-Jiang Han",
+  "De-Chao Chen"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/TNNLS.2026.3756846",
+ "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+ "ids": {
+  "doi": "10.1109/TNNLS.2026.3756846",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Spiking neural networks (SNNs) provide an event-driven computational paradigm for robotic control, yet their control mechanisms are often embedded in neural dynamics and lack explicit analytical interpretation. This work proposes zeroing-guided operating-region rate analysis (ZORA), a neural-to-control reconstruction framework that establishes an explicit connection between zeroing-guided convergence objectives and spiking neural implementations. For a deterministic push-pull leaky integrate-and-fire (LIF) realization operating within a locally linear firing-rate regime, the resulting neural feedback controller admits an equivalent proportional control representation with a computable bounded residual. Based on this principle, a ZORA-SNN controller is constructed. Experiments on an inverted pendulum and a physical contact manipulation task validate the proposed neural-to-control transformation. Inverted-pendulum simulations demonstrate closed-loop stabilization with approximately 60% control sparsity and validate the reconstructed equivalent gain and residual characterization. Controller-replacement experiments on a physical snap-fit assembly task further show that the reconstructed proportional controller preserves the dominant closed-loop behavior of the original ZORA-SNN controller. These results support ZORA as an interpretable and experimentally verifiable neural-to-control reconstruction framework.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

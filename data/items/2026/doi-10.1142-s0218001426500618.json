@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.1142-s0218001426500618",
+ "kind": "paper",
+ "title": "Multi-scale Action Recognition of Athletes Based on Fusion of Large Language Models and Graph Convolutional Neural Networks",
+ "authors": [
+  "Yuan Liu",
+  "Hao Liu",
+  "Gautam Srivastava"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1142/s0218001426500618",
+ "venue": "International journal of pattern recognition and artificial intelligence",
+ "ids": {
+  "doi": "10.1142/s0218001426500618",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Aiming at the problems of single utilization of skeletal information, insufficient fusion of prior knowledge, and weak feature aggregation mechanism in existing skeleton-based action recognition methods, this paper proposes a language model knowledge-assisted multi-scale action recognition method (LA-GCN). This method deeply fuses the semantic understanding capability of the lightweight large language model ALBERT with graph convolutional networks for the first time, and achieves innovations from three aspects: 1. Construct a multi-scale skeleton graph structure to realize the complementary fusion of joint information with different granularities; 2. Utilize the semantic knowledge extracted by ALBERT to build a temporal relation graph and a hierarchical category relation graph, injecting prior knowledge from the spatio-temporal and semantic dimensions, respectively; 3. Design an encoder composed of multi-hop attention graph convolution and multi-scale temporal convolution modules to enhance the feature aggregation capability and dynamic topology modelling performance. Experiments on the public dataset NTU RGB+D and the self-constructed action dataset AS show that LAGCN is significantly superior to the latest mainstream methods in multiple evaluation metrics. Compared with the baseline model, the proposed method achieves an accuracy of 95.9% and 98.4% on NTU RGB+D under the X-Sub and X-View settings, and 94.3% on the self-constructed AS dataset, all obtaining the optimal performance. The number of model parameters is only 1.32M, enabling real-time processing capability on edge devices. This study provides a new paradigm of “semantic-driven, multi-scale collaboration” for action recognition and improves the model’s ability to understand and discriminate in complex sports scenarios.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

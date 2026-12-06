@@ -1,0 +1,22 @@
+{
+ "id": "doi-10.3390-sym18122014",
+ "kind": "paper",
+ "title": "Reducing Energy Consumption in an Embedded Classification Pipeline for Fault Diagnosis on a Multicore Microcontroller",
+ "authors": [
+  "Robertas Ūselis",
+  "A. Serackis",
+  "R. Pomarnacki"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.3390/sym18122014",
+ "venue": "Symmetry",
+ "ids": {
+  "doi": "10.3390/sym18122014",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Diagnosing motor faults on battery-powered microcontrollers requires energy-efficient inference while maintaining classification performance. We optimized a principal component analysis and XGBoost pipeline on the RP2350 at 150 MHz, comparing Arm, RISC-V and mixed-core configurations. Arithmetic, memory access and workload partitioning optimizations were evaluated individually and in combination. Identical cores provide symmetric processing resources, but projection approximation can introduce workload asymmetry. We balanced workloads by redistributing retained projection computations between cores. Board-supply energy measurements covered the complete numerical pipeline with inputs already in random-access memory. Using labeled training data, we selected 40 of 70 component–channel blocks for omission, retaining ten projection outputs and the unchanged XGBoost ensemble without retraining. The fastest and lowest-energy tested configuration combined standardization and projection, hardware floating-point arithmetic on two Arm cores, workload balancing and input reuse. It required 242 μs and 12.14 μJ per prediction, compared with 10.55 ms and 297.68 μJ for the reference implementation. Inference time and prediction energy decreased by 97.71% and 95.92%, respectively, with a macro-F1 decrease of 0.47 percentage points. An idealized 800 mAh, 3.7 V battery model using measured 200 ms benchmark cycle energy predicts a runtime increase from 53.8 to 99.0 h (1.84-fold), excluding live data acquisition.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3133932",
+ "kind": "paper",
+ "title": "Multivariate coupled continuous-time modeling for lithium-ion battery SOC estimation using extended Kalman filter",
+ "authors": [
+  "Xiang-Kai Ning"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1117/12.3133932",
+ "venue": "International Conference on Mechanical, Electronic Engineering, and Machine Learning (MEEML 2026)",
+ "ids": {
+  "doi": "10.1117/12.3133932",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The power consumption of lithium-ion batteries in smartphones is influenced by the coupling of variables across multiple scenarios, making dynamic SOC prediction challenging. Furthermore, traditional methods suffer from issues such as initial value bias and cumulative error, making them ill-suited to the continuous-time simulation requirements of real-world usage. To address this issue, this paper combines the physical principles of lithium-ion battery discharge with the Modified Ampere-Hour Integration Method, Open Circuit Voltage Method and Extended Kalman Filter to construct a basic SOC model. It further incorporates key terminal usage variables such as screen, processor and network, and utilizes Random Forest and Neural Network algorithms to establish a continuous-time SOC dynamic model that accounts for multi-factor coupling. Using this model, we predict battery depletion times under different initial charge levels and usage scenarios, conduct sensitivity analyses of temperature coefficient weights, quantify prediction uncertainty, and identify high current loads and current fluctuations as the core drivers of rapid battery drain. We also derive targeted recommendations for users to optimize battery life and extend the model to portable devices such as tablets and smart wearables. Experimental validation demonstrates that the model maintains SOC estimation errors within a reasonable range under low-load steady-state conditions, whilst prediction accuracy improves significantly under high-load conditions following parameter optimization. This research provides a physics-based, multi-method fusion analytical framework for the dynamic continuous prediction of smartphone battery power consumption, and offers theoretical references and practical solutions for power management and runtime optimization in various portable lithium-ion battery devices.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,74 @@
+{
+ "id": "doi-10.1145-3801927.3858646",
+ "kind": "paper",
+ "title": "Fulcrum: Optimizing Concurrent DNN Training and Inference on Edge Accelerators",
+ "authors": [
+  "S. K. Prashanthi",
+  "Saisamarth Taluri",
+  "Pranav Gupta",
+  "Amartya Ranjan Saikia",
+  "Kunal Kumar Sahoo",
+  "A. Joshi",
+  "Lakshya Karwa",
+  "Kedar Dhule",
+  "Y. Simmhan"
+ ],
+ "date": "2026-12-13",
+ "url": "https://doi.org/10.1145/3801927.3858646",
+ "venue": "Proceedings of the 27th International Middleware Conference",
+ "ids": {
+  "doi": "10.1145/3801927.3858646",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The proliferation of GPU-accelerated edge devices such as NVIDIA Jetsons, together with growing privacy concerns, is increasing the need for concurrent DNN training and inference at the edge. However, inference and training have different QoS goals, while the evaluated Jetson devices lack MPS and MIG support, and also expose thousands of power-mode configurations. As a result, selecting execution configurations for such workloads requires runtime coordination that can enforce latency and power constraints with limited profiling overhead. We present Fulcrum, a node-local runtime optimization and coordination framework for concurrent DNN training and inference on programmable Jetson-class edge accelerators under latency and power constraints. Fulcrum combines managed interleaving with lightweight runtime optimization to jointly optimize and select the device power mode and inference minibatch size, maximizing training throughput while satisfying latency and power budgets. We propose GMD, an efficient multidimensional search that profiles only 15 power modes, and ALS, an active-learning approach that identifies reusable Pareto-optimal configurations using 50–150 profiled modes. We evaluate both techniques across more than 273k configurations spanning 15 DNN workloads, including dynamic inference arrivals and concurrent inference workloads. ALS and GMD outperform both simpler and more sophisticated baselines that require substantially more profiling. Their solutions satisfy latency and power constraints in more than 97% of cases and achieve training throughput within 7% of the 441-mode nominal reference on average.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "measured-on-device",
+  "platforms": [
+   {
+    "name": "NVIDIA Jetsons",
+    "role": "deployed-on",
+    "evidence": "GPU-accelerated edge devices such as NVIDIA Jetsons",
+    "entity_id": null
+   },
+   {
+    "name": "Jetson-class edge accelerators",
+    "role": "deployed-on",
+    "evidence": "concurrent DNN training and inference on programmable Jetson-class edge accelerators under latency and power constraints",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "concurrent DNN training and inference",
+    "evidence": "concurrent DNN training and inference at the edge",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": true,
+  "measurements": {
+   "power": true,
+   "energy": false,
+   "latency": true,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:48:55Z"
+ }
+}

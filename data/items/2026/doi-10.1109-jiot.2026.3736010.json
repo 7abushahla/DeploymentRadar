@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.1109-jiot.2026.3736010",
+ "kind": "paper",
+ "title": "TF-LSNet: Lightweight Heart Sound Classification via Large-Small Receptive Field Modeling and Reinforced Distillation",
+ "authors": [
+  "Xing-Hao Ma",
+  "En-Ze Li",
+  "Hao-Jie Zhang",
+  "Kun Qian",
+  "Bin Hu",
+  "Björn Schuller"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3736010",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3736010",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "This study aims to develop an accurate, ultralightweight, and practically deployable heart sound classification framework for heterogeneous mobile devices. We propose a time–frequency large-small network (TF-LSNet) built on a time–frequency large-small convolution (TF-LSConv), which decouples long-range contextual modeling from local feature aggregation. Two variants are designed for different resource budgets: Large-TF-LSNet for accuracy-oriented deployment and Small-TF-LSNet for highly constrained devices. To recover the accuracy lost through extreme compression, we further introduce physiology-aware dual-teacher knowledge distillation with reinforcement learning (PADKD-RL), which adaptively assigns sample-wise teacher weights using model-state and heart-sound physiological information. The models are evaluated on PhysioNet 2016, ZCHSound, a noise-corrupted PhysioNet set, and a cross-dataset benchmark, and are deployed in an Android application. Large-TF-LSNet contains only 47.7 K parameters and requires 37.7 M floating-point operations (FLOPs), achieving an accuracy of 93.19% <inline-formula> <tex-math notation=\"LaTeX\">$\\pm ~1.52$ </tex-math></inline-formula>% and an unweighted average recall (UAR) of 93.37% <inline-formula> <tex-math notation=\"LaTeX\">$\\pm ~1.34$ </tex-math></inline-formula>% on PhysioNet 2016 and 93.58% <inline-formula> <tex-math notation=\"LaTeX\">$\\pm ~3.15$ </tex-math></inline-formula>%/93.06% <inline-formula> <tex-math notation=\"LaTeX\">$\\pm ~3.28$ </tex-math></inline-formula>% on the high-quality ZCHSound subset. With only 4.7 K parameters and 8.9 M FLOPs, PADKD-RL-enhanced Small-TF-LSNet achieves 93.36% <inline-formula> <tex-math notation=\"LaTeX\">$\\pm ~1.76$ </tex-math></inline-formula>% accuracy and 92.49% <inline-formula> <tex-math notation=\"LaTeX\">$\\pm ~1.46$ </tex-math></inline-formula>% UAR on PhysioNet 2016 while maintaining low on-device inference latency. These results demonstrate a favorable balance among classification performance, computational efficiency, robustness, and mobile deployability.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

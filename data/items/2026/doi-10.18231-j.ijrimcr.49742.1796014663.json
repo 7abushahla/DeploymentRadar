@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.18231-j.ijrimcr.49742.1796014663",
+ "kind": "paper",
+ "title": "Agentic artificial intelligence in drug therapy: Autonomous systems for precision prescribing and clinical decision-making",
+ "authors": [
+  "S. Shaikh",
+  "Kedar Mathpati",
+  "V. Pande",
+  "V. Wagh"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.18231/j.ijrimcr.49742.1796014663",
+ "venue": "International Journal of Recent Innovations in Medicine and Clinical Research",
+ "ids": {
+  "doi": "10.18231/j.ijrimcr.49742.1796014663",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Agentic artificial intelligence (Agentic AI) represents a transformative paradigm in healthcare by enabling autonomous, goal-oriented systems capable of perceiving clinical environments, reasoning over multimodal data, making evidence-based decisions, and continuously learning from outcomes. Unlike conventional artificial intelligence models that primarily perform predictive or analytical tasks, Agentic AI integrates large language models, machine learning, reinforcement learning, knowledge graphs, and autonomous software agents to support dynamic clinical decision-making with minimal human intervention. Agentic AI can further enhance medication management by automating clinical workflows, improving adherence monitoring through digital therapeutics and wearable devices, and facilitating personalized treatment recommendations based on patient-specific biological, clinical, and behavioral data. Recent advances in multimodal foundation models, digital twins, electronic health records, and federated learning have accelerated the development of autonomous clinical systems capable of supporting clinicians across diverse therapeutic domains, including oncology, cardiology, infectious diseases, and metabolic disorders. Despite these promising developments, significant challenges remain regarding explainability, algorithmic bias, cybersecurity, data privacy, ethical governance, regulatory approval, medico-legal accountability, and interoperability within healthcare ecosystems. Addressing these issues is essential for the safe and responsible implementation of Agentic AI in routine clinical practice. This review comprehensively examines the technological foundations, current applications, clinical evidence, implementation challenges, regulatory considerations, and future perspectives of Agentic AI in precision drug therapy. It highlights how autonomous intelligent systems are reshaping modern pharmacotherapy and provides strategic insights into their integration within next-generation precision medicine, ultimately supporting safer, more effective, and patient-centered therapeutic decision-making.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

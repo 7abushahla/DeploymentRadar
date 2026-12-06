@@ -1,0 +1,49 @@
+{
+ "id": "doi-10.1109-jstqe.2026.3741765",
+ "kind": "paper",
+ "title": "Reconfigurable Dual-Operation All-Optical Activation Unit for Multilayer Perceptron and Spiking Neural Networks",
+ "authors": [
+  "J. Crnjanski",
+  "Petar A. Atanasijević",
+  "Mladen Ž. Banović",
+  "M. Krstić",
+  "D. Gvozdić"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1109/JSTQE.2026.3741765",
+ "venue": "IEEE Journal of Selected Topics in Quantum Electronics",
+ "ids": {
+  "doi": "10.1109/JSTQE.2026.3741765",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "We propose, theoretically investigate, and experimentally verify a dual-operation all-optical activation unit based on a coupled semiconductor optical amplifier and distributed feedback laser system. Depending on the selected output, the same device provides either a perceptron-type nonlinear activation or a spiking-neuron response. In perceptron mode, the unit provides a broad variety of reconfigurable sigmoid-like transfer functions, quantitatively characterized using an Affine Optimal Transport-based affinity metric with scores ranging from 0.56 to 0.99. Simulation results predict high-speed operation at bit-rates up to 5 Gb/s and an estimated energy consumption of 60–144 pJ per nonlinear operation. In spiking mode, the unit exhibits a sharp input-power threshold, temporal integration, a refractory period of 250–400 ps, sub-nanosecond latency of 150–250 ps, and cascadability-relevant spike-energy gain of 8.9–13.5 dB.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:48:04Z"
+ }
+}

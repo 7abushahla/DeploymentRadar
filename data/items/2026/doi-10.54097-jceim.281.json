@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.54097-jceim.281",
+ "kind": "paper",
+ "title": "Energy-Aware Inference Scheduling for Heterogeneous AI Accelerators under Latency Deadlines",
+ "authors": [
+  "Thomas van Aken"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.54097/jceim.281",
+ "venue": "Journal of Computing and Electronic Information Management",
+ "ids": {
+  "doi": "10.54097/jceim.281",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Heterogeneous AI accelerator pools that combine GPUs, FPGAs, and application-specific integrated circuits (ASICs) are increasingly used to serve deep neural network (DNN) inference. In such pools, the accelerator that minimizes the energy of a request is rarely the one that minimizes its latency, and the most energy-efficient devices are also the scarcest. Under latency deadlines, greedily routing every request to the most energy-efficient feasible accelerator saturates that accelerator, inflates queueing delay, and denies it to later requests that would save more energy. This paper presents DEAS, a lightweight online dispatcher that combines a deadline-feasibility filter with a drift-plus-penalty cost in which the backlog of each accelerator acts as a congestion price, so that scarce energy-efficient capacity is granted to the requests with the highest energy saving per unit of occupied time. A linear-programming fluid relaxation further provides a lower bound on the energy of any deadline-compliant schedule. Experiments driven by 46,875 latency and energy profiles of an edge GPU, an FPGA, and an Eyeriss ASIC from HW-NAS-Bench show that, at a normalized load of 0.7, DEAS reduces the energy per request by 6.0% compared with an energy-greedy scheduler and by 34.2% compared with earliest-finish-time scheduling, stays within 16% of the lower bound, meets 99.6% of the deadlines, and lowers the 99th-percentile latency by 40.1% relative to the energy-greedy scheduler. DEAS also tolerates latency uncertainty and makes each decision in about 5 µs.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

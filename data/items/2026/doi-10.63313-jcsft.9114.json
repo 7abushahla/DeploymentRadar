@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.63313-jcsft.9114",
+ "kind": "paper",
+ "title": "Yinling Zhixing: A Conceptual Design of an AI-Driven Dual-Modal Fall Prevention System for Outdoor Use by Older Adults",
+ "authors": [
+  "Jia-Xuan Gao",
+  "Chu-Dan Chen"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.63313/jcsft.9114",
+ "venue": "Journal of Computer Science and Frontier Technologies",
+ "ids": {
+  "doi": "10.63313/jcsft.9114",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Falls constitute the leading cause of injury-related death among individuals aged 65 and older, with a substantial proportion of incidents occurring outdoors without a witness present. Existing commercial devices primarily react after a fall has occurred; the few preventive solutions available are often costly or carry a clinical appearance that discourages adoption among older adults. This paper presents Yinling Zhixing, a compact collar-mounted camera system that leverages the user’s existing smartphone. The system employs the camera to monitor pavement conditions—including wet surfaces, steps, uneven tiles, and obstacles—while utilising the smartphone’s inertial motion sensors to analyse gait patterns. A rule-based algorithm fuses these multimodal signals to deliver graded warnings several seconds before a potential fall and notifies family members via WeChat. The design is grounded in a survey of 400 participants, which revealed that 92% of older respondents walk outdoors daily, 85% have rejected wearable bands or necklaces due to social stigma, and 78% of their adult children are willing to pay 20–30 RMB monthly for a family monitoring service. To ensure privacy, all video data are processed locally and never leave the device by default. This paper details the hardware architecture, dual-model inference framework, warning-state algorithm, and a twelve-month development roadmap. Key performance targets include a warning latency of 500 ms and a total hardware cost below 150 RMB; it is noted that all quantitative figures presented are projected design targets rather than empirical measurements.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

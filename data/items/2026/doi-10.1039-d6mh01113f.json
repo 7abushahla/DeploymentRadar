@@ -1,0 +1,31 @@
+{
+ "id": "doi-10.1039-d6mh01113f",
+ "kind": "paper",
+ "title": "Dual-mode tunable Gaussian organic electrochemical transistors enabling Gaussian attention and dendritic computation.",
+ "authors": [
+  "Li-Chao Peng",
+  "Sai Jiang",
+  "Jian-Dong Yan",
+  "Jin-Rui Sun",
+  "Chao-Ran Wu",
+  "Xing-Yu Chen",
+  "Zi-Yan Zhang",
+  "Sheng Li",
+  "Qi-Jing Wang",
+  "Hua-Fei Guo",
+  "Jian-Hua Qiu",
+  "Yun Li"
+ ],
+ "date": "2026-12-03",
+ "url": "https://doi.org/10.1039/d6mh01113f",
+ "venue": "Materials Horizons",
+ "ids": {
+  "doi": "10.1039/d6mh01113f",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Gaussian functions are core computational primitives for probabilistic inference, attention, and dendritic integration in next-generation neuromorphic systems. However, hardware that can physically instantiate and quantitatively program Gaussian kernels in a single compact device-circuit framework remains challenging. In this work, we present Gaussian organic electrochemical transistors (OECTs) using poly(benzimidazobenzophenanthroline) (BBL), combining ion-electron coupled electrochemical gating with external circuit assistance to configure voltage-dependent and time-dependent Gaussian responses. These responses support dendritic nonlinear computation and temporal Gaussian attention. Leveraging this framework, we demonstrate a simulated spiking neural network (SNN) for electrocardiogram (ECG) analysis based on experimentally measured OECT parameters, achieving peak test accuracies of 97.2% in arrhythmia classification, rising to 98.5% with Gaussian-enhanced preprocessing (GEP), and 81.5% accuracy in obstructive sleep apnea (OSA) classification, each within 0.2-0.4 percentage points of the corresponding ideal-Gaussian model. This work showcases programmable Gaussian OECTs as a promising platform for neuromorphic computing, offering a bio-inspired, low-voltage approach to bridging artificial intelligence with biological information processing.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

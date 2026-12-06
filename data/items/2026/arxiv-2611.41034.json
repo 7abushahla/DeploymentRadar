@@ -1,0 +1,26 @@
+{
+ "id": "arxiv-2611.41034",
+ "kind": "paper",
+ "title": "MM-CleanJerk: A Synchronized Multimodal Wearable-IMU and Dual-View Video Dataset of Olympic Clean and Jerk Lifting with Phase Annotations",
+ "authors": [
+  "Thevindu Samarasekera",
+  "Janith Yapa",
+  "Praveen Rathnayaka",
+  "Roshan Godaliyadda",
+  "Parakrama Ekanayake",
+  "Chanaka Senanayake",
+  "Asela Ratnayake"
+ ],
+ "date": "2026-11-30",
+ "url": "https://arxiv.org/abs/2611.41034",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.41034",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Two clean and jerk lifts can take the same time even when an athlete spends longer recovering from the clean in one lift and stabilising the bar overhead in the other. MM-CleanJerk captures this variation across 246 lifts performed in 54 sets by 19 athletes during coached training in Sri Lanka. Participants ranged from novices to national competitors. We recorded acceleration and angular velocity at 100 Hz using 26 inertial measurement units on the limbs and spine. Front and side videos recorded at 30 frames per second were synchronised with the sensor signals and are available for 28 sets. The median absolute residual lag after synchronisation was 31.2 ms. Three annotators independently marked 12 events defining 11 phases in each lift. Across all events, the median standard deviation of their timestamps was 69.4 ms. The release includes individual annotations, consensus markers and barbell loads, allowing researchers to compare phase timing across repeated lifts and evaluate methods for detecting transitions from wearable sensors.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

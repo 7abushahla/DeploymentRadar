@@ -1,0 +1,58 @@
+{
+ "id": "doi-10.1016-j.bspc.2026.112027",
+ "kind": "paper",
+ "title": "Multi-scale spiking neural network with learnable graded spike coding for end-to-end sEMG gesture recognition",
+ "authors": [
+  "Blagoj Hristov",
+  "B. Gerazov",
+  "Vesna Ojleska Latkoska",
+  "G. Nadzinski"
+ ],
+ "date": "2027-01-01",
+ "url": "https://doi.org/10.1016/j.bspc.2026.112027",
+ "venue": "Biomedical Signal Processing and Control",
+ "ids": {
+  "doi": "10.1016/j.bspc.2026.112027",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "gesture recognition",
+    "evidence": "end-to-end sEMG gesture recognition",
+    "entity_id": "gesture-dvs"
+   }
+  ],
+  "precision": [
+   "spiking"
+  ],
+  "toolchains": [],
+  "method_families": [
+   "direct-snn-training"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "title",
+  "tagged_at": "2026-12-06T10:48:34Z"
+ }
+}

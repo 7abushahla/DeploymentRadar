@@ -1,0 +1,21 @@
+{
+ "id": "doi-10.67868-nijor-0304.033",
+ "kind": "paper",
+ "title": "An Intelligent Machine Learning Framework for Secure and Efficient Internet of Things",
+ "authors": [
+  "M. J. Yeldu",
+  "Anas Muhammad Gulumbe"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.67868/nijor/0304.033",
+ "venue": "Nigerian Journal of Operations Research",
+ "ids": {
+  "doi": "10.67868/nijor/0304.033",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The scale, heterogeneity and continuous operation of Internet of Things (IoT) deployments create security challenges that are difficult to address using signature-based and cloud-centred intrusion detection alone. IoT devices have constrained processing, memory, energy and communication resources, while their traffic distributions and threat profiles change over time. This paper presents a design-science framework that integrates resource-aware machine learning (ML), deep learning (DL), edge intelligence, The authors introduce three novel methods to the IoT network intrusion detection system (IDS) federated learning (FL), explainable artificial intelligence (XAI) and concept-drift monitoring. The framework assigns lightweight detectors to constrained devices and progressively more expressive models to capable edge nodes, subject to measured resource availability and end-to-end latency budgets. Raw traffic remains at the participating site during federated training, only authenticated, clipped and optionally differentially private model updates are eligible for robust aggregation. A formal threat model identifies adversarial capabilities and maps them to layered controls. The paper further specifies a latency-aware model-selection policy, a non-IID-aware federated aggregation procedure, and an evaluation protocol that includes temporal and cross-environment validation. The work is an architectural and methodological contribution, it does not claim completed implementation or experimental performance. Its proposed evaluation plan defines the measurements and tests required before operational claims can be made. The framework provides a testable blueprint for developing privacy-conscious, adaptive and resource-efficient IoT network intrusion detection systems.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

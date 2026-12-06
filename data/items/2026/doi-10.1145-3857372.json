@@ -1,0 +1,27 @@
+{
+ "id": "doi-10.1145-3857372",
+ "kind": "paper",
+ "title": "LanguEdge: Characterizing Small Language Models at the Edge",
+ "authors": [
+  "Vincent Lannurien",
+  "Louis Morge-Rollet",
+  "Meriem Bouzouad",
+  "Lina Sadi",
+  "Chakib Kedadsa",
+  "L. Lemarchand",
+  "Abdelmalek Toumi",
+  "Jalil Boukhobza"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1145/3857372",
+ "venue": "Proceedings of the ACM on Measurement and Analysis of Computing Systems",
+ "ids": {
+  "doi": "10.1145/3857372",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Growing interest for Large Language Models (LLMs), across both the general public and sensitive applications, has driven a shift from centralized cloud-based inference toward edge deployment on resource-constrained devices. While this transition opens up new possibilities (e.g., in autonomous systems), it introduces complex trade-offs between performance, latency, cost, and data privacy in highly heterogeneous hardware environments. Fitting within the memory, compute and energy budgets of edge devices rules out LLMs and motivates Small Language Models (SLMs), which are compact alternatives to large-scale cloud models. A key open challenge is how to rigorously measure the relevance and deployability of such models for a given set of tasks under edge constraints. While existing work largely considers generative quality and runtime efficiency in isolation, we propose a systematic methodology for evaluating SLMs along two complementary axes: generative quality, assessed through a suite of task-diverse benchmarks; and Quality of Service, encompassing latency, throughput, resource usage, and energy consumption. We apply this methodology to several state-of-the-art SLM families and derive actionable recommendations for model selection across varied deployment scenarios. We further present an open, configurable, and extensible experimental testbench for SLMs, compatible with heterogeneous hardware platforms, and release it as open source software. Our study considers 36 configurations, including six model families, each of them at six compression levels, deployed on both GPU and CPU on three different hardware platforms. We find that (i) under a fixed memory budget, a larger, aggressively quantized model is preferable to a smaller full-precision one; (ii) inference performance boils down to a dominant trade-off between quality and throughput; (iii) different relationships exist between inference performance and deployment footprint according to the execution device; (iv) on edge SoCs, deployment footprint is a hard constraint, with some families not loading due to limited memory capacity; and (v) quality rankings are mostly stable across task types, but the strongest family rotates per task type, suggesting that model selection should be task-aware.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

@@ -1,0 +1,20 @@
+{
+ "id": "doi-10.1117-12.3132889",
+ "kind": "paper",
+ "title": "Edge intelligence-based anomaly detection for industrial IoT sensors with lightweight deep models",
+ "authors": [
+  "Yanjun Pu"
+ ],
+ "date": "2026-11-30",
+ "url": "https://doi.org/10.1117/12.3132889",
+ "venue": "International Conference on Mechanical, Electronic Engineering, and Machine Learning (MEEML 2026)",
+ "ids": {
+  "doi": "10.1117/12.3132889",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The proliferation of Industrial Internet of Things (IIoT) systems has generated massive volumes of sensor data, making real-time anomaly detection critical for predictive maintenance and operational safety. However, deploying deep learning models on resource-constrained edge devices remains challenging due to computational and memory limitations. This paper proposes a Lightweight Attention-CNN (LA-CNN) framework for edge intelligence-based anomaly detection in IIoT sensor data. The proposed architecture integrates multi-scale convolutional feature extraction with a channel-spatial attention mechanism to capture both local patterns and global temporal dependencies. To enable efficient edge deployment, we introduce a structured knowledge distillation strategy that compresses the teacher model while preserving detection accuracy. Experiments on two benchmark datasets (SKAB and CWRU) demonstrate that LA-CNN achieves F1 scores of 0.9487 and 0.9623 respectively, outperforming existing methods including LSTM-AE, DeepAnT, and CNN-AE, while requiring only 0.42M parameters and 18.6 MFLOPs, making it suitable for deployment on edge devices such as NVIDIA Jetson Nano and Raspberry Pi 4.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

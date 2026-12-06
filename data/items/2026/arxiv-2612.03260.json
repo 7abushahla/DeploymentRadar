@@ -1,0 +1,21 @@
+{
+ "id": "arxiv-2612.03260",
+ "kind": "paper",
+ "title": "Route-then-Refine: Decoupling Routing from Adaptation for Few-Shot Continual Learning of Vision-Language Models",
+ "authors": [
+  "Sungho Jeon",
+  "Myeongjae Jeon"
+ ],
+ "date": "2026-12-02",
+ "url": "https://arxiv.org/abs/2612.03260",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.03260",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Pre-trained vision-language models (VLMs), such as CLIP, can recognize classes from their names alone, but adapting them after deployment relies on labeled data that arrives sequentially and in small amounts. Few-shot continual learning (CL) of VLMs adapts the model to a sequence of tasks with a few labeled examples per class, while retaining what it already knows. When each task is learned in a separate module, prediction involves two roles: routing, which selects the appropriate module for an input, and recognition, which separates the classes within it. We find that adapting the visual representation improved recognition, while the frozen representation routed as accurately as the adapted one. Within a task, the gain from an adapted representation depended on the classifier paired with it, and refitting the classifier to that representation improved recognition with the same visual adapter. Therefore, routing can rely on the frozen representation, and recognition can pair an adapted representation with a classifier refitted to it. Based on these observations, we propose Route-then-Refine (RtR), a few-shot CL method that decouples routing from adaptation. RtR routes each input in a shared frozen space with a selection criterion refitted as tasks arrive, and refines recognition in a task-specific space by adapting the representation and refitting the classifier to it. On X-TAIL and MTIL, RtR achieves state-of-the-art final accuracy across all shot settings. RtR also adapts with low GPU memory usage, nearly unchanged from 1 to 16 shots, on a commodity GPU and a real-world edge device, and it is the only profiled method that completes every setting on the edge device.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

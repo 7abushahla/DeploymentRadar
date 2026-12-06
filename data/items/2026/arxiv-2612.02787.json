@@ -1,0 +1,22 @@
+{
+ "id": "arxiv-2612.02787",
+ "kind": "paper",
+ "title": "Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection",
+ "authors": [
+  "Nicholas A. Welsh",
+  "Lennon J. Shikhman",
+  "Ryan T. White"
+ ],
+ "date": "2026-12-01",
+ "url": "https://arxiv.org/abs/2612.02787",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2612.02787",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Vision-language models let text prompts specify new spacecraft inspection targets after launch but strain tight onboard size, weight, and power budgets. This work evaluates the Segment Anything Model 3 (SAM3) for prompt-driven segmentation of spacecraft bodies, solar arrays, antennas, and thrusters. With text prompts and fixed weights, SAM3 reaches a test average precision (AP) of 0.390 at 1008 px, 0.055 below a supervised YOLO11n. Label-free encoder adaptation before launch leaves clean accuracy unchanged and, in a confirmatory test, reduces the AP lost to simulated shadow by 0.046 and 0.068 at two levels, on bodies and solar arrays only, with shadow from the training simulator. In exploratory runs, pruning 30% of the encoder's multilayer perceptron channels makes it about 10% faster on the edge board without measurable accuracy loss, and weight-only INT8 quantization nearly halves the weights but slows the encoder. On an emulated 10 W Jetson Orin Nano 4GB, frozen SAM3 takes 1.99 s per frame at 672 px and 4.80 s at 1008 px, against 0.17 s and 0.41 s on a Dell Pro Max with GB10. Promptable models suit flexible post-launch targeting, fixed detectors stay cheaper for recurring tasks, and larger edge hardware brings onboard use closer.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

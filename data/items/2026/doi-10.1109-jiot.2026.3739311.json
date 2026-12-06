@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1109-jiot.2026.3739311",
+ "kind": "paper",
+ "title": "ProtoKAN+KD: Kolmogorov–Arnold Networks Meet Knowledge Distillation for Resource-Constrained IoT Cyber Resilience",
+ "authors": [
+  "Sumit Howlader Dipro",
+  "Md. Shirajum Munir",
+  "Md. Golam Rabiul Alam",
+  "Xu Tao"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1109/JIOT.2026.3739311",
+ "venue": "IEEE Internet of Things Journal",
+ "ids": {
+  "doi": "10.1109/JIOT.2026.3739311",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Cyber resiliency of resource-constrained Internet of Things (IoT) devices poses a crucial challenge due to limited computational power, the mutation of cyber threats, and the need for time-sensitive feedback. An evolvable and low-computing-power artificial intelligence (AI) model can be a potential candidate to overcome such challenges. Therefore, this research focuses on developing a novel prototypical neural network (NN)-based knowledge distillation (KD) framework to adapt to both common and rare types of cyber threats in IoT networks. In particular, this work proposes and develops a new KD-based Kolmogorov–Arnold networks (KANs), where support embedding of KAN derives from the prototype. Therefore, this work introduces a ProtoKAN+KD framework, where a multiple teacher and multiple student-based architecture is adopted for ensuring KD to capture rare types of cyber threats in the IoT network. IoT services act as students, and macro cell base stations (BSs) act as teachers in the edge computing environment, where IoT services obtain knowledge from edge servers to detect intrusions and adapt to cyber threats as a resilient system. ProtoKAN+KD has been evaluated with three benchmark datasets: Army Cyber Institute (ACI) IoT Network Traffic Dataset 2023, CIC-IDS 2017 dataset, and CIC Internet of Medical Things (IoMT) 2024 dataset. The proposed framework achieved accuracies of 98.14%, 99.67%, and 99.31%, in the ACI IoT Network Traffic Dataset 2023, the CIC-IDS-2017 dataset, and the CIC-IoMT 2024 dataset, respectively. The experiments and performance in the benchmark datasets establish that the proposed framework is computationally efficient as well as resilient against all types of cyber threat level intrusions and can protect resource-constrained IoT services.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

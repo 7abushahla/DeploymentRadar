@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1016-j.sysarc.2026.104043",
+ "kind": "paper",
+ "title": "SNNorlax: Accelerating the training and inference of Spiking Neural Networks on FPGA",
+ "authors": [
+  "A. Esteban-Sauce",
+  "L. Mori",
+  "J. A. Pascual",
+  "J. Navaridas"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.1016/j.sysarc.2026.104043",
+ "venue": "Journal of systems architecture",
+ "ids": {
+  "doi": "10.1016/j.sysarc.2026.104043",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

@@ -1,0 +1,25 @@
+{
+ "id": "doi-10.12928-telkomnika.v24i6.27783",
+ "kind": "paper",
+ "title": "VeiLight-Net: a lightweight CNN architecture for real-time finger vein recognition on embedded systems",
+ "authors": [
+  "Abdelhalim Hazzem",
+  "L. Ziet",
+  "Imane Kouadra",
+  "Abd-ettouab Manallah",
+  "Anfal Rouabhi",
+  "T. Bekkouche"
+ ],
+ "date": "2026-12-01",
+ "url": "https://doi.org/10.12928/telkomnika.v24i6.27783",
+ "venue": "TELKOMNIKA (Telecommunication Computing Electronics and Control)",
+ "ids": {
+  "doi": "10.12928/telkomnika.v24i6.27783",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": null,
+ "abstract_source": "none",
+ "low_confidence": true
+}

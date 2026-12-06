@@ -1,0 +1,30 @@
+{
+ "id": "doi-10.1002-adfm.79969",
+ "kind": "paper",
+ "title": "Self‐Aligned Twin MoS\n 2\n Memtransistor Crossbar Arrays for Hardware‐Efficient Neural Network Adaptation",
+ "authors": [
+  "Min-A Kang",
+  "Kevin J. Liu",
+  "Nethmi Jayasinghe",
+  "Zachary J. Trdinich",
+  "Rui-Qing Wu",
+  "P. Lim",
+  "Thomas T. Zeng",
+  "V. Dravid",
+  "A. R. Trivedi",
+  "V. Sangwan",
+  "M. Hersam"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1002/adfm.79969",
+ "venue": "Advanced Functional Materials",
+ "ids": {
+  "doi": "10.1002/adfm.79969",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "The realization of edge computing at analog data interfaces is an emerging frontier for energy‐efficient artificial intelligence algorithms in ubiquitous sensors, robotics, and wearable electronics. While inference engines based on pre‐trained parameters are becoming practical, the main challenge of on‐chip training remains problematic for both optimized digital approaches and emerging non‐volatile memories. Here, we address this unmet need using a scalable crossbar array where each node has two self‐aligned MoS\n 2\n memtransistors at the two edges of a metal electrode that are independently controlled by two gates. These independently gated twin MoS\n 2\n memtransistors store two weight matrices in the same crossbar that can be addressed with sneak currents at the instrumental noise floor. Furthermore, the electrostatic asymmetry between the self‐aligned twin MoS\n 2\n memtransistors offers two gate‐modulated volatile conductance vectors at diagonal nodes of a crossbar‐like circuit for element‐wise multiplication, thus enabling efficient device‐aware adaptation. Using standard datasets from wearable electromyography interfaces for prosthetic hand control and rehabilitation, our self‐aligned twin MoS\n 2\n memtransistor crossbar array effectively restores the accuracy loss from varying inputs using 40‐fold fewer parameter updates than state‐of‐the‐art digital approaches. Overall, this self‐aligned twin MoS\n 2\n memtransistor neuromorphic architecture offers a hardware‐efficient route for adaptation in edge computing applications.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}

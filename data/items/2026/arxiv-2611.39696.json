@@ -1,0 +1,24 @@
+{
+ "id": "arxiv-2611.39696",
+ "kind": "paper",
+ "title": "DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller",
+ "authors": [
+  "Eugenio Lomurno",
+  "Greta Corti",
+  "Giacomo Bossi",
+  "Manuel Pariente",
+  "Matteo Matteucci"
+ ],
+ "date": "2026-11-29",
+ "url": "https://arxiv.org/abs/2611.39696",
+ "venue": "arXiv",
+ "ids": {
+  "doi": null,
+  "arxiv": "2611.39696",
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "Neural accelerators can run deep networks on microcontrollers, whose memory is limited. Quantization reduces the memory footprint, and some accelerators accept 2-bit weights. Quantization is applied after or during training. Post-training quantization converts a trained network without retraining it, but can degrade accuracy, especially at low bit-widths. Quantization-aware training simulates quantization during training, so that the network adapts to it. Recent methods distill the quantized network, the student, from its full-precision version, the teacher. This work proposes DIstillation Across Pixels, Affinities, Scenes, and Outputs from One Network (DIAPASON), a quantization-aware self-distillation method for classification, segmentation and depth estimation. The student learns from the teacher's outputs and the task labels. In segmentation and depth estimation, distillation covers every pixel and adds pair-wise feature affinities. Segmentation also uses an adversarial term on the whole output map. On the CIFAR-10 and CIFAR-100 classification benchmark of prior self-distillation methods, DIAPASON improves the best published result in 9 of 12 configurations. Beyond this benchmark, DIAPASON brings its students to the GAP9 microcontroller as fully integer networks, with 8-bit activations and first and last layers. Before export, all these students with 8-bit weights, and the dense ones with 4-bit weights, match or exceed their teachers, whereas post-training quantization loses up to 85% of the teacher's task metric even at 8 bits. With 2-bit weights, the students keep on average 97.6% of their teachers' task metric in classification and segmentation, and run up to 2.82 times faster on the GAP9 chip than with 8-bit weights.",
+ "abstract_source": "arxiv",
+ "low_confidence": false
+}

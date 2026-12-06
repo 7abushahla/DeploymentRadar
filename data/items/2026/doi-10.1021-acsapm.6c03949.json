@@ -1,0 +1,23 @@
+{
+ "id": "doi-10.1021-acsapm.6c03949",
+ "kind": "paper",
+ "title": "Multifunctional TiO2–Silicone Composite-Based\nTriboelectric Nanogenerators for Energy Harvesting and Intelligent\nHuman–Machine Interaction",
+ "authors": [
+  "L. Bochu",
+  "Uday Kumar Khanapuram",
+  "Rakesh Kumar Rajaboina",
+  "P. Kodali"
+ ],
+ "date": "2026-12-02",
+ "url": "https://doi.org/10.1021/acsapm.6c03949",
+ "venue": "ACS Applied Polymer Materials",
+ "ids": {
+  "doi": "10.1021/acsapm.6c03949",
+  "arxiv": null,
+  "openalex": null
+ },
+ "institutions": [],
+ "abstract": "There has been growing interest in designing triboelectric nanogenerators (TENGs) with superior performance to serve as energy harvesters for wearable electronics, smart sensors, and intelligent human–machine interfaces (HMIs). The major drawback of polymer-based TENGs is their relatively low electrical output, which makes their integration into self-powered systems challenging. In the present research, silicone rubber-based composite films filled with SiO2, TiO2, and Fe2O3 nanoparticles are used to enhance the triboelectric performance of polymer-based TENGs. From the experimental investigation carried out with different oxide fillers, it was found that the TiO2-silicone composite shows superior triboelectric properties. Furthermore, the optimal combination of 2 wt % TiO2-silicone composite with PMMA yields the best electrical performance of 620 V and 185 μA. Furthermore, the optimized TENG was utilized as a single-channel self-powered sensing platform for handwritten numeric pattern recognition using a hybrid SE-CNN + BiLSTM + Attention deep-learning model, demonstrating its potential for intelligent HMI and wearable self-powered sensing applications. The trained model was further deployed on Raspberry Pi 5 and Jetson Nano platforms for real-time edge AI-assisted pattern recognition. The developed system offers strong potential for future applications in sustainable energy harvesting, wearable electronics, assisted sensing, and next-generation intelligent human–machine interfaces.",
+ "abstract_source": "semanticscholar",
+ "low_confidence": false
+}
