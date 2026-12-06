@@ -1,0 +1,96 @@
+- id: kws
+  name: Keyword spotting
+  type: application
+  aliases:
+  - KWS
+  - keyword spotting
+  - wake word
+  - wake-word detection
+  - Speech Commands
+  parent: null
+  vendor: null
+- id: image-classification
+  name: Image classification
+  type: application
+  aliases:
+  - image classification
+  - Vision
+  - visual wake words
+  - CIFAR-10
+  - ImageNet
+  parent: null
+  vendor: null
+- id: object-detection
+  name: Object detection
+  type: application
+  aliases:
+  - object detection
+  - person detection
+  - face detection
+  parent: null
+  vendor: null
+- id: har
+  name: Human activity recognition
+  type: application
+  aliases:
+  - HAR
+  - human activity recognition
+  - activity recognition
+  parent: null
+  vendor: null
+- id: gesture-dvs
+  name: Gesture and event vision
+  type: application
+  aliases:
+  - gesture recognition
+  - DVS gesture
+  - DVS128 Gesture
+  - event-based vision
+  - event camera
+  parent: null
+  vendor: null
+- id: anomaly-detection
+  name: Anomaly detection
+  type: application
+  aliases:
+  - anomaly detection
+  - predictive maintenance
+  - condition monitoring
+  parent: null
+  vendor: null
+- id: speech
+  name: Speech and audio
+  type: application
+  aliases:
+  - speech recognition
+  - audio classification
+  - Speech
+  - sound event detection
+  parent: null
+  vendor: null
+- id: ecg-biomedical
+  name: Biomedical signals
+  type: application
+  aliases:
+  - ECG
+  - EEG
+  - EMG
+  - biomedical
+  - arrhythmia detection
+  - seizure detection
+  parent: null
+  vendor: null
+- id: radar
+  name: Radar
+  type: application
+  aliases:
+  - radar
+  - mmWave radar
+  parent: null
+  vendor: null
+- id: other
+  name: Other
+  type: application
+  aliases: []
+  parent: null
+  vendor: null

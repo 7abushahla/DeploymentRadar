@@ -1,0 +1,235 @@
+platform:
+- 128 GB RAM)
+- 2 chips)
+- 256 GB memory)
+- 2x Intel Xeon E5-2680v3 per node (2.5 GHz
+- 32 nodes
+- 48 chips)
+- 5 fabricated chips)
+- 512 KB SRAM)
+- 82 cores
+- 9 fabricated chips tested)
+- 944 compute nodes
+- ai8x-training / ai8x-synthesis
+- akida-1
+- akida-2
+- Apollo4b
+- Arduino Nano 33
+- Arduino Nano 33 BLE Sense
+- Arduino Nano 33 BLE Sense Rev2
+- 'Arduino Portenta H7 (STM32H747: Cortex-M7 @ 480 MHz + Cortex-M4'
+- Ariel-ML
+- ARM Cortex-M4 MCU (part not named)
+- Arm Ethos-U toolchain (Vela)
+- Autotiler)
+- BLE Sense Rev2
+- BrainScaleS
+- brainscales-2
+- CMSIS-NN
+- commercial)
+- 'comparator: desktop Intel Core i3-10100F CPU'
+- 'comparator: Innatera SNP analog-mixed-signal neuromorphic chip'
+- 'comparator: Intel Compute Stick (64-bit floating-point)'
+- 'comparator: SpiNNaker digital neuromorphic hardware'
+- 'comparators: an embedded GPU and Intel Loihi'
+- CRI FPGA-based neuromorphic hardware (UCSD HiAER-Spike)
+- dual-core 143 MHz)
+- DYNAP-SE (physical
+- DynapCNN/Speck
+- each with 1 Fujitsu SPARC64 VIIIfx 8-core 2.0 GHz processor
+- Edge Impulse
+- ESP32-C3
+- ESP32-C6
+- ESP32-P4
+- ExecuTorch
+- fabricated)
+- 'FeNN-DMA: RISC-V system-on-chip (softcore + vector co-processor) on AMD/Xilinx
+  Kria KV260 FPGA boards (single-core 175 MHz'
+- 'FeNN: RISC-V soft vector processor (CV32E40X scalar core + custom vector co-processor)
+  on an AMD/Xilinx Kria KV260 FPGA board'
+- FPGA (attention tile sub-block only
+- GAP8
+- GAP9
+- GAPFlow (nntool
+- Google Coral Edge TPU Dev Board (8-bit fixed-point NPU)
+- H7 Plus
+- HEEPstor
+- HPC cluster
+- HX6538-WE2
+- IBM NorthPole (12nm
+- IBM TrueNorth (NS1e/NS16e boards)
+- IBM TrueNorth (physical)
+- in-house 16-chip Intel Loihi 2 VPX development board
+- INT8
+- Intel Loihi (37 cores)
+- Intel Loihi (72-core network)
+- Intel Loihi (Kapoho Bay
+- Intel Loihi (Nahuku 8-chip board)
+- Intel Loihi (up to 16 chips)
+- Intel Loihi 1 (Kapoho Bay) and Loihi 2 (Oheo Gulch
+- Intel Loihi 1 (Nahuku 32 board
+- Intel Loihi 1 board (ncl-ext-ghrd-01)
+- Intel Loihi 2
+- Intel Loihi 2 (single-chip
+- Intel Xeon Silver 4210R host CPU
+- 'K computer at RIKEN AICS: 82'
+- KV260
+- Loihi route asserted but no generation or physical board identified
+- loihi-1
+- loihi-2
+- Lynxi HP201 (commercial successor to Tianjic)
+- MAX78000
+- MAX78002
+- measured in the same paper
+- MinUn
+- mixed-signal)
+- MorphIC ASIC (65nm
+- MSPM0G5187
+- mu-Brain ASIC (fabricated 40nm prototype)
+- multi-board
+- ncl-ext-ghrd-01)
+- Neural-ART (STM32N6)
+- NNoM
+- not exercised in this paper)
+- not full-chip silicon)
+- nRF52840
+- Nucleo-F401RE
+- NVIDIA A100-SXM-80GB GPU (Ubuntu 18.04 server
+- NVIDIA Titan V GPU (12 GB)
+- NXP MCXN94
+- ODIN ASIC (28nm FDSOI
+- Oheo Gulch)
+- OpenMV Cam H7
+- physical implementation)
+- physical PCIe card)
+- physical single-chip SpiNNaker2 board
+- physical SpiNNaker2 board
+- power-scaling estimates extrapolated to 48-chip board)
+- PULP-NN
+- ReckOn ASIC (28nm FDSOI
+- referenced in the same paper
+- remote)
+- single chip)
+- Sony Spresense
+- SparkFun Edge
+- speck-2f
+- Speck1 (SynSense)
+- Speck2e Devkit (SynSense)
+- Spikey
+- SpiNNaker
+- SpiNNaker (103-machine
+- SpiNNaker (physical)
+- SpiNNaker (single chip
+- spinnaker-1
+- spinnaker-2
+- STM32Cube.AI
+- STM32F746G
+- STM32F756ZG
+- STM32H7 ARM Cortex-M7 MCU
+- STM32H743iit6
+- STM32H747XI (M4)
+- STM32H747XI (M7)
+- STM32H750vbt6
+- STM32H7A3
+- STM32H7B3I
+- STM32L4R9
+- STM32N6
+- 'STM32N657X0 MCU: ST Neural-ART NPU and Cortex-M55 CPU (same chip'
+- SynSense Speck
+- SynSense Speck2f
+- TensorFlow Lite for Microcontrollers
+- Tianjic chip (physical
+- TinyMaix
+- TinyNN
+- Tofu interconnect
+- two execution paths)
+- Xilinx ARM-FPGA SoC boards (ZCU102
+- Xilinx FPGA (physical synthesis + deployment)
+- Xilinx XC7Z100 FPGA (200MHz
+- XpulpNN
+- Xylo Audio 2 (SynSense
+- xylo-audio-2
+- ZCU104
+- ZCU104)
+- ZED)
+- Zynq UltraScale+ edge FPGA boards (xczu3eg/xczu5ev/xczu7ev
+toolchain:
+- 40nm CMOS
+- ai8x-tools
+- ARM Cortex-M4 MCU / Innatera SNP
+- BPTT-trainable (via snnTorch) or offline-trained
+- ChFrenkel/ODIN)
+- ChFrenkel/ReckOn)
+- Coral Edge TPU Dev Board (8-bit fixed-point)
+- EdgeImpulse
+- Eedn + Corelet compilation flow
+- Eedn/Corelet
+- GAP8 Autotiler
+- GeNN (CUDA)
+- hand-designed Loihi microcode
+- HDL simulator + power-estimation software
+- hs_api (CRI-format conversion)
+- Lava
+- mlGeNN
+- mlGeNN (EventProp)
+- native toolchains per hardware
+- NEST (development version tagged '2aa733a') with MPI+OpenMP
+- NEST 2.8 / SpiNNaker software stack
+- NEST/GeNN for software baselines
+- NetX
+- NeuralCasting
+- NeuroSim circuit simulation + FPGA prototype
+- nntool
+- not established from the accepted abstract
+- nxkernel 0.3.0 with modified Loihi 2 microcode
+- NxSDK (Loihi 1) / Lava (Loihi 2)
+- NxTF/NxSDK (deployment)
+- on a Kria KV260 development board
+- on Kria KV260 boards
+- ONNX Runtime
+- profiled with Scalasca/Score-P
+- PyNN (simulator-independent description)
+- PyTorch
+- PyTorch (training)
+- PyTorch + SpikingJelly
+- PyTorch + SpikingJelly + timm
+- PyTorch and Lava-DL
+- Rockpool
+- RTL + Synopsys Design Compiler
+- RTL + Synopsys Design Compiler + CACTI 7.0 + Python cycle-level simulator
+- Sinabs
+- Sinabs + BPTT direct training (contrasted with ANN2SNN in the same table)
+- single NVIDIA GTX 1080Ti
+- SLAYER (training)
+- SNN Toolbox (conversion)
+- SNN Toolbox (own software simulator)
+- SNN Toolbox + NxSDK
+- SNN Toolbox + NxTF
+- SNNtoolbox (Rueckauer et al.) + custom RTL
+- SNNTorch (PyTorch)
+- Speck2e SDK for deployment
+- SpikingJelly
+- SpikingJelly (PyTorch-based)
+- SpikingJelly (training)
+- SpiNNaker native toolchain
+- SpiNNaker software stack
+- STBP (direct training)
+- STEdgeAI (STMicroelectronics)
+- STM32Cube.AI
+- STM32N657X0 (NUCLEO-N657X0-Q board)
+- Table 1 baselines include unmodified QCFS and SRP
+- TensorFlow
+- TensorFlow Lite
+- TFLite
+- TFLM
+- Tianjic native toolchain
+- training toolchain not stated in the retrieved abstract)
+- Vitis HLS/SDSoC (github.com/SFU-HiAccel/SyncNN)
+- Xylo
+vendor:
+- BrainChip
+- Heidelberg University Electronic Vision(s)
+- Intel
+- SpiNNcloud Systems and TU Dresden
+- SynSense
+- University of Manchester

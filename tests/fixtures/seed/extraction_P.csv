@@ -1,0 +1,4 @@
+name,kind,family,cpu,accelerator,clock,flash,ram,precisions,ref,used_by,verified
+Arduino Nano 33 BLE Sense,device,ARM,Cortex-M4F,--,64 MHz,1 MB,256 KB RAM,"INT8, INT16, FP32",,,no
+MAX78000,device,NPU,Cortex-M4F + RISC-V,CNN accelerator,100 MHz,512 KB,128 KB RAM,"INT1, INT2, INT4, INT8",,,no
+GAP9,device,RISC-V,10-core RISC-V,NE16,370 MHz,2 MB,1.5 MB RAM,"INT8",,,no

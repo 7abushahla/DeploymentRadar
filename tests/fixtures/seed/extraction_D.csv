@@ -1,0 +1,4 @@
+bibkey,family,devices,category,quant_method,bit_width,framework,task_metric,power_mw,energy_mj,measurement_level,latency_ms,model_size_kb,ram_kb,estimates,source_loc,verified
+ulkar2021ultra,NPU,MAX78000,Speech,INT8 QAT,INT8,"PyTorch,; ai8x-tools",96.30% Acc.,,0.251,not stated,3.5,419.8,,,"Table II",yes
+other2022,ARM,STM32H7; STM32F4,Vision,PTQ,INT8,TFLite Micro,90% Acc.,,,,,,,,,no
+third2023,RISC-V,GAP9,Speech,PTQ,INT8,NNTool,,,,,,,,,,no

@@ -1,0 +1,718 @@
+- id: arduino-nano-33-ble
+  name: Arduino Nano 33 BLE Sense
+  type: platform
+  aliases:
+  - Arduino Nano 33
+  - Arduino Nano 33 BLE
+  - Arduino Nano 33 BLE Sense Rev2
+  - Nano 33 BLE Sense
+  parent: nrf52840
+  vendor: arduino
+  class: mcu
+- id: sparkfun-edge
+  name: SparkFun Edge
+  type: platform
+  aliases:
+  - SparkFun Edge Apollo3
+  parent: apollo3
+  vendor: sparkfun
+  class: mcu
+- id: apollo3
+  name: Ambiq Apollo3
+  type: platform
+  aliases:
+  - Apollo3
+  - Apollo3 Blue
+  parent: null
+  vendor: ambiq
+  class: mcu
+- id: apollo4
+  name: Ambiq Apollo4
+  type: platform
+  aliases:
+  - Apollo4
+  - Apollo4b
+  - Apollo4 Blue Plus
+  parent: null
+  vendor: ambiq
+  class: mcu
+- id: apollo510
+  name: Ambiq Apollo510
+  type: platform
+  aliases:
+  - Apollo510
+  - Apollo5
+  parent: null
+  vendor: ambiq
+  class: mcu
+- id: sony-spresense
+  name: Sony Spresense
+  type: platform
+  aliases:
+  - Spresense
+  - CXD5602
+  parent: null
+  vendor: sony
+  class: mcu
+- id: stm32
+  name: STM32 (all)
+  type: platform
+  aliases:
+  - STM32
+  parent: null
+  vendor: st
+  class: mcu
+- id: stm32f4
+  name: STM32F4
+  type: platform
+  aliases:
+  - STM32F4
+  - STM32F401RE
+  - Nucleo-F401RE
+  - STM32F446RE
+  - STM32F407
+  parent: stm32
+  vendor: st
+  class: mcu
+- id: stm32f7
+  name: STM32F7
+  type: platform
+  aliases:
+  - STM32F7
+  - STM32F746G
+  - STM32F746
+  - STM32F756ZG
+  - STM32F767ZI
+  parent: stm32
+  vendor: st
+  class: mcu
+- id: stm32h7
+  name: STM32H7
+  type: platform
+  aliases:
+  - STM32H7
+  - STM32H743
+  - STM32H743iit6
+  - STM32H743ZI
+  - STM32H747XI
+  - STM32H747
+  - STM32H750vbt6
+  - STM32H7A3
+  - STM32H7B3I
+  - STM32H7 ARM Cortex-M7 MCU
+  parent: stm32
+  vendor: st
+  class: mcu
+- id: stm32l4
+  name: STM32L4
+  type: platform
+  aliases:
+  - STM32L4
+  - STM32L4R9
+  - STM32L476RG
+  - B-L475E-IOT01A
+  parent: stm32
+  vendor: st
+  class: mcu
+- id: stm32u5
+  name: STM32U5
+  type: platform
+  aliases:
+  - STM32U5
+  - STM32U585
+  parent: stm32
+  vendor: st
+  class: mcu
+- id: stm32n6
+  name: STM32N6
+  type: platform
+  aliases:
+  - STM32N6
+  - STM32N657
+  - STM32N657X0
+  - Neural-ART
+  - ST Neural-ART
+  - Neural-ART (STM32N6)
+  parent: stm32
+  vendor: st
+  class: mcu-npu
+- id: arduino-portenta-h7
+  name: Arduino Portenta H7
+  type: platform
+  aliases:
+  - Portenta H7
+  parent: stm32h7
+  vendor: arduino
+  class: mcu
+- id: openmv-h7
+  name: OpenMV Cam H7
+  type: platform
+  aliases:
+  - OpenMV H7
+  - OpenMV Cam H7 Plus
+  - H7 Plus
+  parent: stm32h7
+  vendor: openmv
+  class: mcu
+- id: esp32
+  name: ESP32 (all)
+  type: platform
+  aliases:
+  - ESP32
+  parent: null
+  vendor: espressif
+  class: mcu
+- id: esp32-s3
+  name: ESP32-S3
+  type: platform
+  aliases:
+  - ESP32-S3
+  - ESP32S3
+  - ESP32-S3-EYE
+  parent: esp32
+  vendor: espressif
+  class: mcu
+- id: esp32-c3
+  name: ESP32-C3
+  type: platform
+  aliases:
+  - ESP32-C3
+  parent: esp32
+  vendor: espressif
+  class: mcu
+- id: esp32-c6
+  name: ESP32-C6
+  type: platform
+  aliases:
+  - ESP32-C6
+  parent: esp32
+  vendor: espressif
+  class: mcu
+- id: esp32-p4
+  name: ESP32-P4
+  type: platform
+  aliases:
+  - ESP32-P4
+  parent: esp32
+  vendor: espressif
+  class: mcu
+- id: nrf52840
+  name: nRF52840
+  type: platform
+  aliases:
+  - nRF52840
+  - nRF52840 DK
+  parent: null
+  vendor: nordic
+  class: mcu
+- id: nrf5340
+  name: nRF5340
+  type: platform
+  aliases:
+  - nRF5340
+  parent: null
+  vendor: nordic
+  class: mcu
+- id: nrf54h20
+  name: nRF54H20
+  type: platform
+  aliases:
+  - nRF54H20
+  - nRF54
+  parent: null
+  vendor: nordic
+  class: mcu
+- id: rp2040
+  name: Raspberry Pi RP2040
+  type: platform
+  aliases:
+  - RP2040
+  - Raspberry Pi Pico
+  parent: null
+  vendor: raspberry-pi
+  class: mcu
+- id: rp2350
+  name: Raspberry Pi RP2350
+  type: platform
+  aliases:
+  - RP2350
+  - Raspberry Pi Pico 2
+  parent: null
+  vendor: raspberry-pi
+  class: mcu
+- id: nxp-imxrt1060
+  name: NXP i.MX RT1060
+  type: platform
+  aliases:
+  - i.MX RT1060
+  - iMXRT1060
+  - MIMXRT1060
+  parent: null
+  vendor: nxp
+  class: mcu
+- id: nxp-mcxn94
+  name: NXP MCX N94x
+  type: platform
+  aliases:
+  - MCXN94
+  - MCXN947
+  - MCX N947
+  - NXP MCXN94
+  parent: null
+  vendor: nxp
+  class: mcu-npu
+- id: ti-mspm0g5187
+  name: TI MSPM0G5187
+  type: platform
+  aliases:
+  - MSPM0G5187
+  parent: null
+  vendor: texas-instruments
+  class: mcu-npu
+- id: ti-tms320f28p55x
+  name: TI TMS320F28P55x
+  type: platform
+  aliases:
+  - TMS320F28P55x
+  - F28P55x
+  parent: null
+  vendor: texas-instruments
+  class: mcu-npu
+- id: himax-we2
+  name: Himax WiseEye2
+  type: platform
+  aliases:
+  - HX6538-WE2
+  - WiseEye2
+  - WE2
+  - HX6538
+  parent: null
+  vendor: himax
+  class: mcu-npu
+- id: alif-ensemble
+  name: Alif Ensemble
+  type: platform
+  aliases:
+  - Alif Ensemble
+  - Ensemble E3
+  - Ensemble E7
+  - Alif E7
+  parent: null
+  vendor: alif
+  class: mcu-npu
+- id: renesas-ra8
+  name: Renesas RA8
+  type: platform
+  aliases:
+  - RA8
+  - RA8M1
+  - RA8P1
+  parent: null
+  vendor: renesas
+  class: mcu
+- id: infineon-psoc-edge
+  name: Infineon PSOC Edge
+  type: platform
+  aliases:
+  - PSOC Edge
+  - PSoC Edge E84
+  parent: null
+  vendor: infineon
+  class: mcu-npu
+- id: silabs-efr32mg24
+  name: Silicon Labs EFR32MG24
+  type: platform
+  aliases:
+  - EFR32MG24
+  - MG24
+  parent: null
+  vendor: silicon-labs
+  class: mcu-npu
+- id: max78000
+  name: MAX78000
+  type: platform
+  aliases:
+  - MAX78000
+  - MAX78000FTHR
+  parent: null
+  vendor: analog-devices
+  class: mcu-npu
+- id: max78002
+  name: MAX78002
+  type: platform
+  aliases:
+  - MAX78002
+  parent: null
+  vendor: analog-devices
+  class: mcu-npu
+- id: gap8
+  name: GAP8
+  type: platform
+  aliases:
+  - GAP8
+  - GAPuino
+  parent: null
+  vendor: greenwaves
+  class: mcu
+- id: gap9
+  name: GAP9
+  type: platform
+  aliases:
+  - GAP9
+  - GAP9 EVK
+  parent: null
+  vendor: greenwaves
+  class: mcu-npu
+- id: syntiant-ndp120
+  name: Syntiant NDP120
+  type: platform
+  aliases:
+  - NDP120
+  - NDP101
+  - NDP200
+  parent: null
+  vendor: syntiant
+  class: edge-npu
+- id: ethos-u55
+  name: Arm Ethos-U55
+  type: platform
+  aliases:
+  - Ethos-U55
+  parent: null
+  vendor: arm
+  class: edge-npu
+- id: ethos-u65
+  name: Arm Ethos-U65
+  type: platform
+  aliases:
+  - Ethos-U65
+  parent: null
+  vendor: arm
+  class: edge-npu
+- id: ethos-u85
+  name: Arm Ethos-U85
+  type: platform
+  aliases:
+  - Ethos-U85
+  parent: null
+  vendor: arm
+  class: edge-npu
+- id: coral-edge-tpu
+  name: Google Coral Edge TPU
+  type: platform
+  aliases:
+  - Coral Edge TPU
+  - Edge TPU
+  - Coral Dev Board
+  - Google Coral Edge TPU Dev Board
+  - Coral USB Accelerator
+  parent: null
+  vendor: google
+  class: edge-npu
+- id: hailo-8
+  name: Hailo-8
+  type: platform
+  aliases:
+  - Hailo-8
+  - Hailo-8L
+  - Hailo8
+  parent: null
+  vendor: hailo
+  class: edge-npu
+- id: axelera-metis
+  name: Axelera Metis
+  type: platform
+  aliases:
+  - Metis AIPU
+  - Axelera Metis
+  parent: null
+  vendor: axelera
+  class: edge-npu
+- id: northpole
+  name: IBM NorthPole
+  type: platform
+  aliases:
+  - NorthPole
+  - IBM NorthPole
+  parent: null
+  vendor: ibm
+  class: edge-npu
+- id: jetson-nano
+  name: NVIDIA Jetson Nano
+  type: platform
+  aliases:
+  - Jetson Nano
+  parent: null
+  vendor: nvidia
+  class: other-edge
+- id: jetson-orin-nano
+  name: NVIDIA Jetson Orin Nano
+  type: platform
+  aliases:
+  - Jetson Orin Nano
+  parent: null
+  vendor: nvidia
+  class: other-edge
+- id: jetson-xavier-nx
+  name: NVIDIA Jetson Xavier NX
+  type: platform
+  aliases:
+  - Jetson Xavier NX
+  parent: null
+  vendor: nvidia
+  class: other-edge
+- id: raspberry-pi-4
+  name: Raspberry Pi 4
+  type: platform
+  aliases:
+  - Raspberry Pi 4
+  - RPi 4
+  - Raspberry Pi 4B
+  parent: null
+  vendor: raspberry-pi
+  class: other-edge
+- id: raspberry-pi-5
+  name: Raspberry Pi 5
+  type: platform
+  aliases:
+  - Raspberry Pi 5
+  - RPi 5
+  parent: null
+  vendor: raspberry-pi
+  class: other-edge
+- id: xilinx-zynq
+  name: AMD Xilinx Zynq
+  type: platform
+  aliases:
+  - Zynq
+  - ZCU102
+  - ZCU104
+  - XC7Z100
+  - Zynq UltraScale+
+  - PYNQ-Z2
+  parent: null
+  vendor: amd-xilinx
+  class: fpga
+- id: kria-kv260
+  name: AMD Kria KV260
+  type: platform
+  aliases:
+  - KV260
+  - Kria KV260
+  parent: null
+  vendor: amd-xilinx
+  class: fpga
+- id: loihi
+  name: Intel Loihi
+  type: platform
+  aliases:
+  - Loihi
+  - Loihi 1
+  - loihi-1
+  - Intel Loihi
+  - Kapoho Bay
+  - Nahuku
+  - Pohoiki Springs
+  parent: null
+  vendor: intel
+  class: neuromorphic
+- id: loihi-2
+  name: Intel Loihi 2
+  type: platform
+  aliases:
+  - Loihi 2
+  - Loihi2
+  - Intel Loihi 2
+  - Oheo Gulch
+  - Kapoho Point
+  - Hala Point
+  parent: null
+  vendor: intel
+  class: neuromorphic
+- id: spinnaker
+  name: SpiNNaker
+  type: platform
+  aliases:
+  - SpiNNaker
+  - SpiNNaker1
+  - spinnaker-1
+  parent: null
+  vendor: university-of-manchester
+  class: neuromorphic
+- id: spinnaker-2
+  name: SpiNNaker2
+  type: platform
+  aliases:
+  - SpiNNaker2
+  - SpiNNaker 2
+  - spinnaker-2
+  parent: null
+  vendor: spinncloud
+  class: neuromorphic
+- id: speck
+  name: SynSense Speck
+  type: platform
+  aliases:
+  - Speck
+  - Speck2e
+  - Speck2f
+  - Speck 2f
+  - speck-2f
+  - Speck1
+  - SynSense Speck
+  - SynSense Speck2f
+  - DynapCNN
+  - DynapCNN/Speck
+  - Speck2e Devkit
+  parent: null
+  vendor: synsense
+  class: neuromorphic
+- id: xylo
+  name: SynSense Xylo
+  type: platform
+  aliases:
+  - Xylo
+  - Xylo Audio
+  - Xylo Audio 2
+  - xylo-audio-2
+  - Xylo IMU
+  parent: null
+  vendor: synsense
+  class: neuromorphic
+- id: akida
+  name: BrainChip Akida (all)
+  type: platform
+  aliases:
+  - Akida
+  parent: null
+  vendor: brainchip
+  class: neuromorphic
+- id: akd1000
+  name: Akida AKD1000
+  type: platform
+  aliases:
+  - AKD1000
+  - akida-1
+  - Akida 1.0
+  parent: akida
+  vendor: brainchip
+  class: neuromorphic
+- id: akd1500
+  name: Akida AKD1500
+  type: platform
+  aliases:
+  - AKD1500
+  parent: akida
+  vendor: brainchip
+  class: neuromorphic
+- id: akida-2
+  name: Akida 2.0
+  type: platform
+  aliases:
+  - Akida 2.0
+  - Akida 2
+  - Akida Pico
+  parent: akida
+  vendor: brainchip
+  class: neuromorphic
+- id: truenorth
+  name: IBM TrueNorth
+  type: platform
+  aliases:
+  - TrueNorth
+  - IBM TrueNorth
+  - NS1e
+  - NS16e
+  parent: null
+  vendor: ibm
+  class: neuromorphic
+- id: dynap-se
+  name: DYNAP-SE
+  type: platform
+  aliases:
+  - DYNAP-SE
+  - DYNAP-SE1
+  parent: null
+  vendor: synsense
+  class: neuromorphic
+- id: dynap-se2
+  name: DYNAP-SE2
+  type: platform
+  aliases:
+  - DYNAP-SE2
+  parent: dynap-se
+  vendor: synsense
+  class: neuromorphic
+- id: brainscales-2
+  name: BrainScaleS-2
+  type: platform
+  aliases:
+  - BrainScaleS-2
+  - BrainScaleS 2
+  - brainscales-2
+  - BrainScaleS
+  parent: null
+  vendor: heidelberg-university
+  class: neuromorphic
+- id: tianjic
+  name: Tianjic
+  type: platform
+  aliases:
+  - Tianjic
+  parent: null
+  vendor: tsinghua-university
+  class: neuromorphic
+- id: lynxi-hp201
+  name: Lynxi HP201
+  type: platform
+  aliases:
+  - Lynxi HP201
+  - HP201
+  - KA200
+  parent: null
+  vendor: lynxi
+  class: neuromorphic
+- id: innatera-snp
+  name: Innatera SNP
+  type: platform
+  aliases:
+  - Innatera SNP
+  - Innatera Pulsar
+  - Pulsar
+  - Innatera T1
+  parent: null
+  vendor: innatera
+  class: neuromorphic
+- id: odin
+  name: ODIN
+  type: platform
+  aliases:
+  - ODIN ASIC
+  parent: null
+  vendor: null
+  class: neuromorphic
+- id: reckon
+  name: ReckOn
+  type: platform
+  aliases:
+  - ReckOn ASIC
+  parent: null
+  vendor: null
+  class: neuromorphic
+- id: morphic
+  name: MorphIC
+  type: platform
+  aliases:
+  - MorphIC ASIC
+  parent: null
+  vendor: null
+  class: neuromorphic
+- id: hiaer-spike
+  name: HiAER-Spike
+  type: platform
+  aliases:
+  - CRI
+  - UCSD HiAER-Spike
+  parent: null
+  vendor: null
+  class: neuromorphic

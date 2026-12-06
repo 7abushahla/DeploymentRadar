@@ -1,0 +1,247 @@
+- id: analog-devices
+  name: Analog Devices
+  type: vendor
+  aliases:
+  - ADI
+  - Maxim Integrated
+  parent: null
+  vendor: null
+- id: st
+  name: STMicroelectronics
+  type: vendor
+  aliases:
+  - ST
+  parent: null
+  vendor: null
+- id: greenwaves
+  name: GreenWaves Technologies
+  type: vendor
+  aliases:
+  - GreenWaves
+  parent: null
+  vendor: null
+- id: espressif
+  name: Espressif
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: nordic
+  name: Nordic Semiconductor
+  type: vendor
+  aliases:
+  - Nordic
+  parent: null
+  vendor: null
+- id: nxp
+  name: NXP
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: texas-instruments
+  name: Texas Instruments
+  type: vendor
+  aliases:
+  - TI
+  parent: null
+  vendor: null
+- id: renesas
+  name: Renesas
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: infineon
+  name: Infineon
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: silicon-labs
+  name: Silicon Labs
+  type: vendor
+  aliases:
+  - Silabs
+  parent: null
+  vendor: null
+- id: microchip
+  name: Microchip
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: ambiq
+  name: Ambiq
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: alif
+  name: Alif Semiconductor
+  type: vendor
+  aliases:
+  - Alif
+  parent: null
+  vendor: null
+- id: syntiant
+  name: Syntiant
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: arm
+  name: Arm
+  type: vendor
+  aliases:
+  - ARM
+  parent: null
+  vendor: null
+- id: intel
+  name: Intel
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: ibm
+  name: IBM
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: synsense
+  name: SynSense
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: innatera
+  name: Innatera
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: spinncloud
+  name: SpiNNcloud Systems
+  type: vendor
+  aliases:
+  - SpiNNcloud
+  parent: null
+  vendor: null
+- id: brainchip
+  name: BrainChip
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: prophesee
+  name: Prophesee
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: hailo
+  name: Hailo
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: axelera
+  name: Axelera AI
+  type: vendor
+  aliases:
+  - Axelera
+  parent: null
+  vendor: null
+- id: nvidia
+  name: NVIDIA
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: google
+  name: Google
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: meta
+  name: Meta
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: raspberry-pi
+  name: Raspberry Pi
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: arduino
+  name: Arduino
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: sony
+  name: Sony
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: sparkfun
+  name: SparkFun
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: himax
+  name: Himax
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: openmv
+  name: OpenMV
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: lynxi
+  name: Lynxi
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: amd-xilinx
+  name: AMD Xilinx
+  type: vendor
+  aliases:
+  - Xilinx
+  - AMD
+  parent: null
+  vendor: null
+- id: edge-impulse-inc
+  name: Edge Impulse Inc.
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: university-of-manchester
+  name: University of Manchester
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: heidelberg-university
+  name: Heidelberg University
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null
+- id: tsinghua-university
+  name: Tsinghua University
+  type: vendor
+  aliases: []
+  parent: null
+  vendor: null

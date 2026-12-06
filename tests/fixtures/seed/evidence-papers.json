@@ -1,0 +1,5 @@
+{"papers": [
+ {"id": "a", "population": "deployment", "target_hardware": "Loihi 2; Kapoho Point", "toolchain": "Lava -> Loihi 2"},
+ {"id": "b", "population": "deployment", "target_hardware": "Speck 2f", "toolchain": "Sinabs, samna"},
+ {"id": "c", "population": "algorithm", "target_hardware": "none (GPU simulation)", "toolchain": "SpikingJelly"}
+], "sources": []}

@@ -1,0 +1,296 @@
+- id: tflite-micro
+  name: TFLite Micro / LiteRT
+  type: toolchain
+  aliases:
+  - TensorFlow Lite for Microcontrollers
+  - TFLite Micro
+  - TFLM
+  - TensorFlow Lite Micro
+  - LiteRT
+  - LiteRT for Microcontrollers
+  - TensorFlow Lite
+  - TFLite
+  parent: null
+  vendor: google
+- id: st-edge-ai
+  name: ST Edge AI
+  type: toolchain
+  aliases:
+  - STM32Cube.AI
+  - X-CUBE-AI
+  - ST Edge AI Core
+  - STM32Cube AI
+  - Cube.AI
+  parent: null
+  vendor: st
+- id: ai8x
+  name: ai8x
+  type: toolchain
+  aliases:
+  - ai8x-training
+  - ai8x-synthesis
+  - ai8x-tools
+  - ai8x-training / ai8x-synthesis
+  parent: null
+  vendor: analog-devices
+- id: cmsis-nn
+  name: CMSIS-NN
+  type: toolchain
+  aliases:
+  - CMSIS-NN
+  - CMSIS NN
+  parent: null
+  vendor: arm
+- id: vela
+  name: Arm Vela
+  type: toolchain
+  aliases:
+  - Vela
+  - Arm Ethos-U toolchain
+  - Arm Ethos-U toolchain (Vela)
+  parent: null
+  vendor: arm
+- id: tvm
+  name: TVM / microTVM
+  type: toolchain
+  aliases:
+  - TVM
+  - Apache TVM
+  - microTVM
+  - uTVM
+  parent: null
+  vendor: null
+- id: executorch
+  name: ExecuTorch
+  type: toolchain
+  aliases:
+  - ExecuTorch
+  parent: null
+  vendor: meta
+- id: edge-impulse
+  name: Edge Impulse
+  type: toolchain
+  aliases:
+  - Edge Impulse
+  - EON Compiler
+  parent: null
+  vendor: edge-impulse-inc
+- id: nnom
+  name: NNoM
+  type: toolchain
+  aliases:
+  - NNoM
+  parent: null
+  vendor: null
+- id: tinyengine
+  name: TinyEngine / MCUNet
+  type: toolchain
+  aliases:
+  - TinyEngine
+  - MCUNet
+  parent: null
+  vendor: null
+- id: tinymaix
+  name: TinyMaix
+  type: toolchain
+  aliases:
+  - TinyMaix
+  parent: null
+  vendor: null
+- id: pulp-nn
+  name: PULP-NN
+  type: toolchain
+  aliases:
+  - PULP-NN
+  - XpulpNN
+  - PULP
+  parent: null
+  vendor: null
+- id: gapflow
+  name: GAPFlow
+  type: toolchain
+  aliases:
+  - GAPFlow
+  - NNTool
+  - Autotiler
+  - GAPflow
+  - GAPFlow (nntool, Autotiler)
+  parent: null
+  vendor: greenwaves
+- id: nxp-eiq
+  name: NXP eIQ
+  type: toolchain
+  aliases:
+  - eIQ
+  - eIQ Toolkit
+  parent: null
+  vendor: nxp
+- id: esp-dl
+  name: ESP-DL
+  type: toolchain
+  aliases:
+  - ESP-DL
+  parent: null
+  vendor: espressif
+- id: vitis-ai
+  name: Vitis AI
+  type: toolchain
+  aliases:
+  - Vitis AI
+  parent: null
+  vendor: amd-xilinx
+- id: finn
+  name: FINN
+  type: toolchain
+  aliases:
+  - FINN
+  parent: null
+  vendor: amd-xilinx
+- id: hls4ml
+  name: hls4ml
+  type: toolchain
+  aliases:
+  - hls4ml
+  parent: null
+  vendor: null
+- id: tensorrt
+  name: TensorRT
+  type: toolchain
+  aliases:
+  - TensorRT
+  parent: null
+  vendor: nvidia
+- id: hailo-dfc
+  name: Hailo Dataflow Compiler
+  type: toolchain
+  aliases:
+  - Hailo Dataflow Compiler
+  - Hailo DFC
+  parent: null
+  vendor: hailo
+- id: lava
+  name: Lava
+  type: toolchain
+  aliases:
+  - Lava
+  - lava-dl
+  - Lava-DL
+  - Lava DL
+  parent: null
+  vendor: intel
+- id: nxsdk
+  name: NxSDK
+  type: toolchain
+  aliases:
+  - NxSDK
+  parent: null
+  vendor: intel
+- id: nengo
+  name: Nengo
+  type: toolchain
+  aliases:
+  - Nengo
+  - NengoLoihi
+  - Nengo Loihi
+  - NengoDL
+  parent: null
+  vendor: null
+- id: sinabs
+  name: Sinabs
+  type: toolchain
+  aliases:
+  - Sinabs
+  - sinabs-dynapcnn
+  parent: null
+  vendor: synsense
+- id: samna
+  name: samna
+  type: toolchain
+  aliases:
+  - samna
+  - Specksim
+  parent: null
+  vendor: synsense
+- id: rockpool
+  name: Rockpool
+  type: toolchain
+  aliases:
+  - Rockpool
+  parent: null
+  vendor: synsense
+- id: metatf
+  name: MetaTF
+  type: toolchain
+  aliases:
+  - MetaTF
+  - cnn2snn
+  - Akida MetaTF
+  parent: null
+  vendor: brainchip
+- id: snn-toolbox
+  name: SNN Toolbox
+  type: toolchain
+  aliases:
+  - SNN Toolbox
+  - SNN-TB
+  parent: null
+  vendor: null
+- id: spikingjelly
+  name: SpikingJelly
+  type: toolchain
+  aliases:
+  - SpikingJelly
+  parent: null
+  vendor: null
+- id: snntorch
+  name: snnTorch
+  type: toolchain
+  aliases:
+  - snnTorch
+  parent: null
+  vendor: null
+- id: pynn
+  name: PyNN / sPyNNaker
+  type: toolchain
+  aliases:
+  - PyNN
+  - sPyNNaker
+  parent: null
+  vendor: null
+- id: ariel-ml
+  name: Ariel-ML
+  type: toolchain
+  aliases:
+  - Ariel-ML
+  - ArielML
+  parent: null
+  vendor: null
+- id: tinynn
+  name: TinyNN
+  type: toolchain
+  aliases:
+  - TinyNN
+  parent: null
+  vendor: null
+- id: minun
+  name: MinUn
+  type: toolchain
+  aliases:
+  - MinUn
+  parent: null
+  vendor: null
+- id: heepstor
+  name: HEEPstor
+  type: toolchain
+  aliases:
+  - HEEPstor
+  parent: null
+  vendor: null
+- id: nir
+  name: NIR
+  type: toolchain
+  aliases:
+  - NIR
+  - Neuromorphic Intermediate Representation
+  parent: null
+  vendor: null

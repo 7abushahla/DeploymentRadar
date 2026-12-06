@@ -1,0 +1,5 @@
+{"schema_version": 1, "records": [
+ {"id": "x1", "platform_id": "akida-1", "manufacturer": "BrainChip"},
+ {"id": "x2", "platform_id": "loihi-2", "manufacturer": "Intel"},
+ {"id": "x3", "platform_id": "speck-2f", "manufacturer": "SynSense"}
+]}
