@@ -1,0 +1,58 @@
+name: nightly
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 02:00 in the UAE
+  workflow_dispatch:
+    inputs:
+      cap:
+        description: "Most items to tag in this run"
+        default: "150"
+      days:
+        description: "Days of new papers to pull"
+        default: "2"
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    environment: tagging
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: uv pip install -e .
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: Ingest new papers
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: uv run python -m pipeline.ingest --days "${{ inputs.days || '2' }}"
+      - name: Tag within the nightly cap
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          RADAR_MODEL_BACKEND: cli
+        run: uv run python -m pipeline.tag_queue --cap "${{ inputs.cap || '150' }}"
+      - name: Commit the data
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data/items data/runs data/entities/_candidates.yaml
+          if git diff --cached --quiet; then echo "nothing new"; else
+            git commit -m "Nightly run $(date -u +%Y-%m-%d)" && git push; fi
+  pages:
+    needs: pipeline
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
