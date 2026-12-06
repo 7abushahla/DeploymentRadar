@@ -13,7 +13,7 @@ from pathlib import Path
 
 import httpx
 
-from pipeline.dedup import add_or_merge
+from pipeline.dedup import KeyMap, add_or_merge
 from pipeline.entities import Registry
 from pipeline.filter import load_terms, passes
 from pipeline.measure.common import ARXIV_CATEGORIES, S2_QUERY
@@ -22,7 +22,9 @@ from pipeline.store import load_all, save
 
 
 def ingest(client: httpx.Client | None, registry: Registry, terms: list[str], items_root: Path, now: datetime,
-           days: int = 2) -> dict:
+           days: int = 7, s2_days: int = 45) -> dict:
+    """arXiv exposes a paper a working day or more after submission and Semantic Scholar indexes journal papers weeks
+    after their publication date, so both windows overlap generously; merging makes the overlap harmless."""
     report = {"started": now.isoformat(), "pulled_arxiv": 0, "pulled_s2": 0, "passed_filter": 0, "new": 0,
               "merged": 0, "errors": []}
     incoming: list[dict] = []
@@ -33,13 +35,14 @@ def ingest(client: httpx.Client | None, registry: Registry, terms: list[str], it
     except Exception as exc:  # one failing source must not stop the other
         report["errors"].append(f"arxiv: {exc}")
     try:
-        since = (now - timedelta(days=days)).date().isoformat()
+        since = (now - timedelta(days=s2_days)).date().isoformat()
         got = [semanticscholar.to_item(p) for p in semanticscholar.recent(client, S2_QUERY, since=since)]
         report["pulled_s2"] = len(got)
         incoming += got
     except Exception as exc:
         report["errors"].append(f"semanticscholar: {exc}")
     index = load_all(items_root)
+    keymap = KeyMap(index)
     today = now.date().isoformat()
     for item in incoming:
         if item["date"] > today:  # journal issue dates can lie in the future; date = earliest of published, first seen
@@ -47,7 +50,7 @@ def ingest(client: httpx.Client | None, registry: Registry, terms: list[str], it
         if not passes(f"{item['title']} {item.get('abstract') or ''}", registry, terms).passed:
             continue
         report["passed_filter"] += 1
-        merged, is_new = add_or_merge(index, item)
+        merged, is_new = add_or_merge(index, item, keymap)
         if is_new:
             merged = abstracts.fill(merged, client) if client is not None else merged
             report["new"] += 1
@@ -63,7 +66,7 @@ def main() -> None:
     from pipeline.store import ITEMS_ROOT
 
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--days", type=int, default=2)
+    ap.add_argument("--days", type=int, default=7)
     args = ap.parse_args()
     now = datetime.now(timezone.utc)
     report = ingest(make_client(), Registry.load(REPO_ROOT / "data" / "entities"),

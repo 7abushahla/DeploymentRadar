@@ -53,3 +53,12 @@ def test_future_publication_date_is_clamped_to_first_seen(tmp_path, reg, monkeyp
     _patch(monkeypatch, s2_papers=[future])
     ing.ingest(None, reg, ["microcontroller"], tmp_path, NOW)
     assert load_all(tmp_path)["doi-10.1109-iotj.2026.1"]["date"] == "2026-12-06"
+
+
+def test_windows_cover_announcement_and_indexing_lag(tmp_path, reg, monkeypatch):
+    seen = {}
+    monkeypatch.setattr(ing.arxiv, "recent", lambda c, cats, days, now=None, **kw: seen.setdefault("arxiv_days", days) and [])
+    monkeypatch.setattr(ing.semanticscholar, "recent", lambda c, q, since, **kw: seen.setdefault("s2_since", since) and [])
+    ing.ingest(None, reg, ["microcontroller"], tmp_path, NOW)
+    assert seen["arxiv_days"] >= 7
+    assert seen["s2_since"] <= "2026-10-22"  # at least 45 days back

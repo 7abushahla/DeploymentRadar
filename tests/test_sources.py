@@ -218,3 +218,8 @@ def test_s2_to_item_without_abstract_or_date():
     validate("item", item)
     assert item["id"] == "arxiv-2612.01234" and item["abstract"] is None and item["abstract_source"] == "none"
     assert item["date"] == "2026-01-01" and item["venue"] is None
+
+
+def test_s2_item_without_doi_or_arxiv_gets_s2_id():
+    item = semanticscholar.to_item({"paperId": "abc123", "title": "T", "externalIds": {"CorpusId": 5}, "authors": []})
+    assert item["id"] == "s2-abc123"

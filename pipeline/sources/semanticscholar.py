@@ -65,7 +65,7 @@ def to_item(paper: dict) -> dict:
     abstract = (paper.get("abstract") or "").strip() or None
     date = paper.get("publicationDate") or f"{paper.get('year') or 1900}-01-01"
     return {
-        "id": item_id(doi, arxiv, None),
+        "id": item_id(doi, arxiv, None) if (doi or arxiv) else f"s2-{paper.get('paperId')}",
         "kind": "paper",
         "title": paper.get("title") or "(untitled)",
         "authors": [a.get("name") or "" for a in paper.get("authors") or []],

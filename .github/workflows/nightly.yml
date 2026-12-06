@@ -9,7 +9,7 @@ on:
         default: "150"
       days:
         description: "Days of new papers to pull"
-        default: "2"
+        default: "7"
 permissions:
   contents: write
   pages: write
@@ -36,7 +36,7 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
-        run: uv run python -m pipeline.ingest --days "${{ inputs.days || '2' }}"
+        run: uv run python -m pipeline.ingest --days "${{ inputs.days || '7' }}"
       - name: Tag within the nightly cap
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
