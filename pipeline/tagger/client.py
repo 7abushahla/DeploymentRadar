@@ -41,7 +41,7 @@ def _is_limit(text: str) -> bool:
 class ClaudeCLIClient:
     """Claude Code in print mode, authenticated by the subscription token. No tools, no MCP, no settings."""
 
-    def __init__(self, executable: str = "claude", timeout: float = 600.0):
+    def __init__(self, executable: str = "claude", timeout: float = 180.0):
         self.executable = executable
         self.timeout = timeout
 

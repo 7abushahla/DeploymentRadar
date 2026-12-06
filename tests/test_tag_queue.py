@@ -74,3 +74,31 @@ def test_tagged_item_has_provenance_and_is_valid(tmp_path, reg):
     tq.run_queue(tmp_path, FakeClient([REPLY]), reg, "m", cap=1)
     it = load_all(tmp_path)["arxiv-2612.00000"]
     assert it["tags"]["platforms"][0]["entity_id"] == "gap9" and it["provenance"]["model"] == "m"
+
+
+def test_time_budget_stops_cleanly(tmp_path, reg):
+    _seed(tmp_path, 4)
+    ticks = iter([0, 10, 100, 1000, 2000, 3000])
+    r = tq.run_queue(tmp_path, FakeClient([REPLY] * 4), reg, "m", cap=10, time_budget_s=500, clock=lambda: next(ticks))
+    assert r["stopped"] == "time" and r["tagged"] == 2
+
+
+class AlwaysError:
+    def complete(self, system, user, model):
+        raise ModelError("authentication failed")
+
+
+def test_consecutive_errors_abort_with_failure(tmp_path, reg):
+    _seed(tmp_path, 8)
+    r = tq.run_queue(tmp_path, AlwaysError(), reg, "m", cap=10)
+    assert r["stopped"] == "errors" and r["untagged"] == tq.MAX_CONSECUTIVE_ERRORS
+    assert tq.exit_code(r) == 1 and tq.exit_code({"stopped": "usage-limit"}) == 0
+
+
+def test_missing_token_in_ci_fails_fast(monkeypatch):
+    import pytest
+    monkeypatch.setenv("GITHUB_ACTIONS", "true")
+    monkeypatch.setenv("RADAR_MODEL_BACKEND", "cli")
+    monkeypatch.delenv("CLAUDE_CODE_OAUTH_TOKEN", raising=False)
+    with pytest.raises(SystemExit):
+        tq.check_credentials()
