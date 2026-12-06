@@ -46,3 +46,10 @@ def test_failing_source_is_reported_and_others_continue(tmp_path, reg, monkeypat
     _patch(monkeypatch, s2_papers=[S2_PAPER], arxiv_error=RuntimeError("arxiv down"))
     report = ing.ingest(None, reg, ["microcontroller"], tmp_path, NOW)
     assert report["new"] == 1 and "arxiv" in report["errors"][0]
+
+
+def test_future_publication_date_is_clamped_to_first_seen(tmp_path, reg, monkeypatch):
+    future = dict(S2_PAPER, publicationDate="2027-01-01")
+    _patch(monkeypatch, s2_papers=[future])
+    ing.ingest(None, reg, ["microcontroller"], tmp_path, NOW)
+    assert load_all(tmp_path)["doi-10.1109-iotj.2026.1"]["date"] == "2026-12-06"

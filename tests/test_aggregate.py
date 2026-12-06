@@ -99,3 +99,10 @@ def test_window_three_years(reg):
 def test_entities_listing(reg):
     ents = aggregate(ITEMS, {}, reg, TODAY)["entities"]
     assert ents["stm32n6"] == {"name": "STM32N6", "class": "mcu-npu", "parent": "stm32", "type": "platform"}
+
+
+def test_new_platforms_count_only_registry_entities(reg):
+    items = {"x": paper("x", "2026-11-20", [("gap9", "deployed-on")]), "y": paper("y", "2026-11-21")}
+    items["y"]["tags"]["platforms"] = [{"name": "FPGA", "entity_id": None, "role": "deployed-on", "evidence": "x"}]
+    kpi = aggregate(items, {}, reg, TODAY)["kpi"]
+    assert kpi["new_platforms"] == ["gap9"]

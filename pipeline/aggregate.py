@@ -139,8 +139,8 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
     first_seen: dict[str, date] = {}
     for e in sorted(tagged, key=lambda x: x["date"]):
         for p in (e["tags"].get("platforms") or []):
-            if p.get("role") == "deployed-on":
-                first_seen.setdefault(p.get("entity_id") or p["name"], _d(e["date"]))
+            if p.get("role") == "deployed-on" and p.get("entity_id"):
+                first_seen.setdefault(p["entity_id"], _d(e["date"]))
     new_platforms = sorted(k for k, d0 in first_seen.items() if d0 > today - timedelta(days=90))
     kpi = {"papers_this_week": len(week), "four_week_mean": len(month) / 4, "new_platforms_90d": len(new_platforms),
            "new_platforms": new_platforms, "active_groups_12m": None}

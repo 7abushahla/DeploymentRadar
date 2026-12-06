@@ -40,7 +40,10 @@ def ingest(client: httpx.Client | None, registry: Registry, terms: list[str], it
     except Exception as exc:
         report["errors"].append(f"semanticscholar: {exc}")
     index = load_all(items_root)
+    today = now.date().isoformat()
     for item in incoming:
+        if item["date"] > today:  # journal issue dates can lie in the future; date = earliest of published, first seen
+            item = dict(item, date=today)
         if not passes(f"{item['title']} {item.get('abstract') or ''}", registry, terms).passed:
             continue
         report["passed_filter"] += 1
