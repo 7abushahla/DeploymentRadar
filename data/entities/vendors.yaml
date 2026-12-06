@@ -122,10 +122,12 @@
   parent: null
   vendor: null
 - id: spinncloud
-  name: SpiNNcloud Systems
+  name: Sparxity (formerly SpiNNcloud Systems)
   type: vendor
   aliases:
   - SpiNNcloud
+  - SpiNNcloud Systems
+  - Sparxity
   parent: null
   vendor: null
 - id: brainchip

@@ -142,3 +142,15 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+def rescore(path: Path, gold_path: Path, registry: Registry) -> None:
+    """Re-resolve names in saved predictions against the current registry and recompute scores (no model calls)."""
+    path = Path(path)
+    data = json.loads(path.read_text())
+    types = {"platforms": "platform", "toolchains": "toolchain", "applications": "application"}
+    for pred in data["predictions"]:
+        for field, etype in types.items():
+            for entry in (pred.get("tags") or {}).get(field, []):
+                entry["entity_id"] = registry.resolve(entry["name"], type=etype)
+    _save(path, data, _load_jsonl(gold_path), registry)

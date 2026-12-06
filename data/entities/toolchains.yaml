@@ -291,3 +291,19 @@
   aliases: []
   parent: null
   vendor: null
+- id: onnx-runtime
+  name: ONNX Runtime
+  type: toolchain
+  aliases:
+  - ONNX Runtime
+  - ORT
+  parent: null
+  vendor: null
+- id: nest
+  name: NEST simulator
+  type: toolchain
+  aliases:
+  - NEST simulator
+  - NEST
+  parent: null
+  vendor: null

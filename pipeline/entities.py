@@ -70,14 +70,39 @@ class Registry:
         return {a: e for a, e in self._by_norm.items() if types is None or self._entities[e]["type"] in types}
 
     def resolve(self, name: str, type: str | None = None) -> str | None:
+        """Exact normalized alias, then the alias with spaces removed, then a single alias found inside the name
+        ("NXP MCXN947 microcontroller"). An inside match naming two different entities resolves to nothing."""
         eid = self._by_norm.get(normalize(name))
         if eid is None:
             eid = self._by_compact.get(compact(name))
-        if eid is None:
-            return None
-        if type is not None and self._entities[eid]["type"] != type:
-            return None
-        return eid
+        if eid is not None:
+            return eid if type is None or self._entities[eid]["type"] == type else None
+        found = self.find_within(name, (type,) if type else None)
+        return found[0] if len(found) == 1 else None
+
+    def find_within(self, text: str, types: tuple[str, ...] | None = None, max_ngram: int = 5) -> list[str]:
+        """Entities whose alias appears inside a text, dropping one whose every match sits inside another's
+        ("Loihi" inside "Loihi 2")."""
+        tokens = normalize(text).replace("(", " ").replace(")", " ").replace(",", " ").split()
+        spaced, packed = set(), set()
+        for n in range(1, max_ngram + 1):
+            for i in range(len(tokens) - n + 1):
+                spaced.add(" ".join(tokens[i : i + n]))
+                packed.add("".join(tokens[i : i + n]))
+        matched: dict[str, set[str]] = {}
+        for alias, eid in self.aliases(types).items():
+            if alias in spaced or alias.replace(" ", "") in packed:
+                matched.setdefault(eid, set()).add(alias)
+
+        def inside(a: str, b: str) -> bool:
+            return a != b and f" {a} " in f" {b} "
+
+        keep = []
+        for eid, aliases in matched.items():
+            others = [x for oid, xs in matched.items() if oid != eid for x in xs]
+            if not all(any(inside(a, o) for o in others) for a in aliases):
+                keep.append(eid)
+        return sorted(keep)
 
     def ancestors(self, entity_id: str) -> list[str]:
         chain: list[str] = []

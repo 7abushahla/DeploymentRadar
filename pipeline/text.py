@@ -7,7 +7,7 @@ import re
 
 _SEPARATORS = re.compile(r"[-_/.]+")
 _SPACES = re.compile(r"\s+")
-_BOARD_WORDS = ("ev kit", "eval board", "dev kit", "evkit", "devkit", "board", "kit")
+_BOARD_WORDS = ("ev kit", "eval board", "dev kit", "evkit", "devkit", "evk", "board", "kit")
 
 
 def normalize(name: str) -> str:

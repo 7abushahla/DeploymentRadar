@@ -53,3 +53,17 @@ def test_candidate_merges_item_ids(tmp_path):
     reg.add_candidate("quasar 9", "b")
     reg.add_candidate("Quasar-9", "a")
     assert load_candidates(d) == [{"name": "Quasar-9", "normalized": "quasar 9", "items": ["a", "b"]}]
+
+
+def test_resolve_finds_alias_inside_longer_name(reg):
+    assert reg.resolve("Greenwaves GAP9 processor") == "gap9"
+    assert reg.resolve("Intel Loihi 2 chip") == "loihi-2"
+    assert reg.resolve("STM32N657 discovery kit") == "stm32n6"
+
+
+def test_resolve_inside_is_none_when_ambiguous(reg):
+    assert reg.resolve("GAP9 and MAX78000 boards") is None
+
+
+def test_evk_suffix_is_dropped(reg):
+    assert reg.resolve("GAP9 EVK") == "gap9"

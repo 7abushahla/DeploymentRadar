@@ -51,6 +51,8 @@
   aliases:
   - Spresense
   - CXD5602
+  - Spresence
+  - Sony Spresence
   parent: null
   vendor: sony
   class: mcu
@@ -151,6 +153,7 @@
   - OpenMV H7
   - OpenMV Cam H7 Plus
   - H7 Plus
+  - OpenMV Cam
   parent: stm32h7
   vendor: openmv
   class: mcu
@@ -406,6 +409,8 @@
   - Coral Dev Board
   - Google Coral Edge TPU Dev Board
   - Coral USB Accelerator
+  - Google Coral
+  - Coral
   parent: null
   vendor: google
   class: edge-npu
@@ -450,7 +455,7 @@
   type: platform
   aliases:
   - Jetson Orin Nano
-  parent: null
+  parent: jetson-orin
   vendor: nvidia
   class: other-edge
 - id: jetson-xavier-nx
@@ -797,3 +802,29 @@
   parent: null
   vendor: arm
   class: mcu
+- id: jetson-orin
+  name: NVIDIA Jetson Orin (all)
+  type: platform
+  aliases:
+  - Jetson Orin
+  - NVIDIA Jetson Orin
+  parent: null
+  vendor: nvidia
+  class: other-edge
+- id: jetson-agx-orin
+  name: NVIDIA Jetson AGX Orin
+  type: platform
+  aliases:
+  - Jetson AGX Orin
+  - AGX Orin
+  parent: jetson-orin
+  vendor: nvidia
+  class: other-edge
+- id: seneca
+  name: imec SENECA
+  type: platform
+  aliases:
+  - SENECA
+  parent: null
+  vendor: null
+  class: neuromorphic

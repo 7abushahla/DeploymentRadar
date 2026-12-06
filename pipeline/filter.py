@@ -62,22 +62,7 @@ def passes(text: str, registry: Registry, terms: list[str]) -> FilterHit:
     return FilterHit(bool(hit_terms or hit_entities), hit_terms, hit_entities)
 
 
+
 def find_entities(text: str, registry: Registry, types: tuple[str, ...] = ("platform",)) -> list[str]:
-    """Entities named in a text, dropping an entity whose every matched alias sits inside another entity's match
-    ("Loihi" inside "Loihi 2")."""
-    spaced, compact = _ngrams(text)
-    matched: dict[str, set[str]] = {}
-    for alias, eid in registry.aliases(types).items():
-        if alias in spaced or alias.replace(" ", "") in compact:
-            matched.setdefault(eid, set()).add(alias)
-
-    def inside(a: str, b: str) -> bool:
-        return a != b and f" {a} " in f" {b} "
-
-    keep = []
-    for eid, aliases in matched.items():
-        others = [x for oid, xs in matched.items() if oid != eid for x in xs]
-        if all(any(inside(a, o) for o in others) for a in aliases):
-            continue
-        keep.append(eid)
-    return sorted(keep)
+    """Entities named in a text (see Registry.find_within)."""
+    return registry.find_within(text, types)
