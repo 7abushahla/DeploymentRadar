@@ -1,0 +1,51 @@
+name: corrections
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: corrections
+  cancel-in-progress: false
+jobs:
+  apply:
+    if: contains(github.event.issue.labels.*.name, 'correction')
+    runs-on: ubuntu-latest
+    outputs:
+      applied: ${{ steps.apply.outputs.applied }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.11"
+      - run: uv pip install -e .
+      - id: apply
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          result=$(uv run python -m pipeline.corrections)
+          if [ "$result" = "REJECTED" ]; then
+            gh issue comment "$ISSUE" --body "This correction was not applied: only reviewers listed in data/reviewers.yaml can correct tags, and the form needs an item id."
+            gh issue close "$ISSUE"
+            echo "applied=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add "$result"
+          git commit -m "Correction from issue #$ISSUE" && git push
+          gh issue comment "$ISSUE" --body "Applied as \`$result\` in $(git rev-parse --short HEAD). The site updates in a few minutes."
+          gh issue close "$ISSUE"
+          echo "applied=true" >> "$GITHUB_OUTPUT"
+  pages:
+    needs: apply
+    if: needs.apply.outputs.applied == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

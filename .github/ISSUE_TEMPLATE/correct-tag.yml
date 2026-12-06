@@ -1,0 +1,37 @@
+name: Correct a tag
+description: Fix the platforms or scope the radar gave a paper (accepted from listed lab reviewers only)
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: item_id
+    attributes:
+      label: Item id
+      description: Shown in the paper page's address after ?id=
+    validations:
+      required: true
+  - type: textarea
+    id: remove
+    attributes:
+      label: Remove platforms
+      description: One per line, "name or entity id, role" (role is deployed-on or compared-against)
+  - type: textarea
+    id: add
+    attributes:
+      label: Add platforms
+      description: One per line, "name or entity id, role"
+  - type: dropdown
+    id: out_of_scope
+    attributes:
+      label: Out of scope
+      options: ["No", "Yes"]
+  - type: dropdown
+    id: checked
+    attributes:
+      label: Mark as checked
+      description: "Yes means the remaining tags are right"
+      options: ["Yes", "No"]
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
