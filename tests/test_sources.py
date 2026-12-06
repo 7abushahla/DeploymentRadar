@@ -50,7 +50,7 @@ def test_api_key_sent_when_set(monkeypatch):
 
 def test_search_follows_cursor():
     seen = []
-    c = router({"cursor=CURSOR2": "openalex/page2.json", "search=MAX78000": "openalex/page1.json"}, seen)
+    c = router({"cursor=CURSOR2": "openalex/page2.json", "MAX78000": "openalex/page1.json"}, seen)
     works = list(openalex.search(c, "MAX78000", "2024-01-01", "2026-12-31"))
     assert [w["title"] for w in works] == ["TinyML Acceleration with MAX78000",
                                            "Embedded Artificial Intelligence for IoT Applications Using the MAX78000"]
@@ -58,7 +58,7 @@ def test_search_follows_cursor():
 
 
 def test_search_respects_max_items():
-    c = router({"cursor=CURSOR2": "openalex/page2.json", "search=MAX78000": "openalex/page1.json"})
+    c = router({"cursor=CURSOR2": "openalex/page2.json", "MAX78000": "openalex/page1.json"})
     assert len(list(openalex.search(c, "MAX78000", "2024-01-01", "2026-12-31", max_items=1))) == 1
 
 
@@ -154,3 +154,10 @@ def test_fill_falls_back_to_semanticscholar():
 def test_fill_marks_low_confidence_when_all_missing():
     item = abstracts.fill(_bare_item(doi="10.1000/none"), router({}))
     assert item["abstract"] is None and item["abstract_source"] == "none" and item["low_confidence"]
+
+
+def test_search_uses_title_and_abstract_filter():
+    seen = []
+    c = router({"cursor=CURSOR2": "openalex/page2.json", "MAX78000": "openalex/page1.json"}, seen)
+    list(openalex.search(c, "MAX78000", "2024-01-01", "2026-12-31"))
+    assert "title_and_abstract.search" in seen[0] and "&search=" not in seen[0]

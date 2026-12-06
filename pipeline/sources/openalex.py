@@ -24,8 +24,13 @@ def _params(**extra) -> dict:
     return params
 
 
+def _ta(query: str) -> str:
+    """Filter clause searching titles and abstracts only (plain `search` also matches full text)."""
+    return f"title_and_abstract.search:{query.replace(',', ' ')}"
+
+
 def count_by_year(client: httpx.Client, search: str, years: range) -> dict[int, int]:
-    params = _params(search=search, filter=f"publication_year:{years.start}-{years.stop - 1}",
+    params = _params(filter=f"{_ta(search)},publication_year:{years.start}-{years.stop - 1}",
                      group_by="publication_year")
     data = get_json(client, f"{BASE}/works", params, min_interval=MIN_INTERVAL)
     counts = {year: 0 for year in years}
@@ -38,13 +43,13 @@ def count_by_year(client: httpx.Client, search: str, years: range) -> dict[int, 
 
 def search(client: httpx.Client, search: str, from_date: str, to_date: str, per_page: int = 200,
            max_items: int | None = None, extra_filter: str | None = None) -> Iterator[dict]:
-    flt = f"from_publication_date:{from_date},to_publication_date:{to_date}"
+    flt = f"{_ta(search)},from_publication_date:{from_date},to_publication_date:{to_date}"
     if extra_filter:
         flt += "," + extra_filter
     cursor: str | None = "*"
     yielded = 0
     while cursor:
-        data = get_json(client, f"{BASE}/works", _params(search=search, filter=flt, per_page=per_page, cursor=cursor),
+        data = get_json(client, f"{BASE}/works", _params(filter=flt, per_page=per_page, cursor=cursor),
                         min_interval=MIN_INTERVAL)
         for work in data.get("results", []):
             yield work
@@ -153,6 +158,6 @@ ARXIV_SOURCE = "S4306400194"  # OpenAlex source id of arXiv
 
 
 def count(client: httpx.Client, search: str, from_date: str, to_date: str) -> int:
-    params = _params(search=search, filter=f"from_publication_date:{from_date},to_publication_date:{to_date}",
+    params = _params(filter=f"{_ta(search)},from_publication_date:{from_date},to_publication_date:{to_date}",
                      per_page=1)
     return int(get_json(client, f"{BASE}/works", params, min_interval=MIN_INTERVAL)["meta"]["count"])

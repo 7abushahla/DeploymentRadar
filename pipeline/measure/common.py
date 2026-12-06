@@ -10,8 +10,9 @@ from pipeline.config import REPO_ROOT
 RESULTS = REPO_ROOT / "eval" / "results"
 ARXIV_CATEGORIES = ["cs.LG", "cs.AR", "cs.NE", "cs.CV", "eess.SP", "eess.AS", "cs.ET"]
 # The deployment query used against OpenAlex (its search accepts OR between quoted phrases).
-DEPLOYMENT_QUERY = ('microcontroller OR neuromorphic OR "edge device" OR tinyml OR "on-device" OR '
-                    '"spiking neural network" OR "edge AI" OR "neural processing unit" OR "embedded inference"')
+DEPLOYMENT_QUERY = ('(microcontroller OR mcu OR tinyml OR neuromorphic OR "edge device" OR "edge AI" OR "on-device" '
+                    'OR "spiking neural network" OR "neural processing unit" OR fpga OR "embedded system") AND '
+                    '("neural network" OR "deep learning" OR "machine learning" OR CNN OR SNN OR DNN OR inference)')
 
 
 def write(name: str, data: dict, out_dir: Path = RESULTS) -> Path:

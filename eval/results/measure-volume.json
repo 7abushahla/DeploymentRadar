@@ -1,0 +1,31 @@
+{
+ "measured_at": "2026-12-06T09:47:52.285366+00:00",
+ "query": "(microcontroller OR mcu OR tinyml OR neuromorphic OR \"edge device\" OR \"edge AI\" OR \"on-device\" OR \"spiking neural network\" OR \"neural processing unit\" OR fpga OR \"embedded system\") AND (\"neural network\" OR \"deep learning\" OR \"machine learning\" OR CNN OR SNN OR DNN OR inference)",
+ "openalex_by_year": {
+  "2015": 757,
+  "2016": 992,
+  "2017": 1399,
+  "2018": 2214,
+  "2019": 3057,
+  "2020": 3917,
+  "2021": 4789,
+  "2022": 5984,
+  "2023": 7290,
+  "2024": 9348,
+  "2025": 16178,
+  "2026": 22830
+ },
+ "openalex_last_7_days": 316,
+ "arxiv_categories": [
+  "cs.LG",
+  "cs.AR",
+  "cs.NE",
+  "cs.CV",
+  "eess.SP",
+  "eess.AS",
+  "cs.ET"
+ ],
+ "arxiv_weekly_pre": 2367,
+ "arxiv_weekly_post": 91,
+ "backfill_items": 78755
+}
