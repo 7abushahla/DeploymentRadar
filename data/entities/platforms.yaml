@@ -711,3 +711,89 @@
   parent: null
   vendor: null
   class: neuromorphic
+- id: cortex-m0
+  name: Arm Cortex-M0 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M0
+  - Arm Cortex-M0
+  - ARM Cortex-M0
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m0plus
+  name: Arm Cortex-M0+ (generic core)
+  type: platform
+  aliases:
+  - Cortex-M0+
+  - Arm Cortex-M0+
+  - ARM Cortex-M0+
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m3
+  name: Arm Cortex-M3 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M3
+  - Arm Cortex-M3
+  - ARM Cortex-M3
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m4
+  name: Arm Cortex-M4 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M4
+  - Cortex-M4F
+  - Arm Cortex-M4
+  - ARM Cortex-M4
+  - Arm Cortex-M4F
+  - ARM Cortex-M4F
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m7
+  name: Arm Cortex-M7 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M7
+  - Cortex-M7F
+  - Arm Cortex-M7
+  - ARM Cortex-M7
+  - Arm Cortex-M7F
+  - ARM Cortex-M7F
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m33
+  name: Arm Cortex-M33 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M33
+  - Arm Cortex-M33
+  - ARM Cortex-M33
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m55
+  name: Arm Cortex-M55 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M55
+  - Arm Cortex-M55
+  - ARM Cortex-M55
+  parent: null
+  vendor: arm
+  class: mcu
+- id: cortex-m85
+  name: Arm Cortex-M85 (generic core)
+  type: platform
+  aliases:
+  - Cortex-M85
+  - Arm Cortex-M85
+  - ARM Cortex-M85
+  parent: null
+  vendor: arm
+  class: mcu
