@@ -1,0 +1,29 @@
+# Generic deployment terms. An item passes on any of these or on a platform or toolchain alias.
+# One term per line, matched on whole words after normalization (a trailing "s" is also accepted).
+microcontroller
+mcu
+on-device
+edge device
+edge ai
+edge inference
+embedded
+tinyml
+neuromorphic
+neuromorphic hardware
+neuromorphic chip
+spiking neural network
+snn
+npu
+neural processing unit
+accelerator
+fpga
+energy per inference
+inference latency
+low-power inference
+battery-powered
+wearable
+iot device
+cortex-m
+risc-v
+quantized inference
+int8 inference

@@ -678,32 +678,28 @@
   aliases:
   - Innatera SNP
   - Innatera Pulsar
-  - Pulsar
   - Innatera T1
   parent: null
   vendor: innatera
   class: neuromorphic
-- id: odin
-  name: ODIN
+- id: odin-asic
+  name: ODIN ASIC
   type: platform
-  aliases:
-  - ODIN ASIC
+  aliases: []
   parent: null
   vendor: null
   class: neuromorphic
-- id: reckon
-  name: ReckOn
+- id: reckon-asic
+  name: ReckOn ASIC
   type: platform
-  aliases:
-  - ReckOn ASIC
+  aliases: []
   parent: null
   vendor: null
   class: neuromorphic
-- id: morphic
-  name: MorphIC
+- id: morphic-asic
+  name: MorphIC ASIC
   type: platform
-  aliases:
-  - MorphIC ASIC
+  aliases: []
   parent: null
   vendor: null
   class: neuromorphic
@@ -711,7 +707,6 @@
   name: HiAER-Spike
   type: platform
   aliases:
-  - CRI
   - UCSD HiAER-Spike
   parent: null
   vendor: null

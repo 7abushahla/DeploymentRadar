@@ -103,7 +103,6 @@
   aliases:
   - PULP-NN
   - XpulpNN
-  - PULP
   parent: null
   vendor: null
 - id: gapflow
@@ -286,11 +285,9 @@
   - HEEPstor
   parent: null
   vendor: null
-- id: nir
-  name: NIR
+- id: neuromorphic-ir
+  name: Neuromorphic Intermediate Representation
   type: toolchain
-  aliases:
-  - NIR
-  - Neuromorphic Intermediate Representation
+  aliases: []
   parent: null
   vendor: null

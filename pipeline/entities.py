@@ -65,9 +65,9 @@ class Registry:
     def ids(self, type: str | None = None) -> list[str]:
         return [e for e, v in self._entities.items() if type is None or v["type"] == type]
 
-    def aliases(self) -> dict[str, str]:
-        """Normalized alias to entity id, for matching names inside text."""
-        return dict(self._by_norm)
+    def aliases(self, types: tuple[str, ...] | None = None) -> dict[str, str]:
+        """Normalized alias to entity id, optionally limited to entity types, for matching names inside text."""
+        return {a: e for a, e in self._by_norm.items() if types is None or self._entities[e]["type"] in types}
 
     def resolve(self, name: str, type: str | None = None) -> str | None:
         eid = self._by_norm.get(normalize(name))
