@@ -6,7 +6,11 @@ on-device
 edge device
 edge ai
 edge inference
-embedded
+embedded system
+embedded device
+embedded hardware
+embedded platform
+embedded inference
 tinyml
 neuromorphic
 neuromorphic hardware
@@ -15,7 +19,11 @@ spiking neural network
 snn
 npu
 neural processing unit
-accelerator
+hardware accelerator
+ai accelerator
+neural accelerator
+dnn accelerator
+cnn accelerator
 fpga
 energy per inference
 inference latency

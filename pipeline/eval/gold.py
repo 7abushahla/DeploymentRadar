@@ -206,15 +206,15 @@ STREAM_QUERY = ('microcontroller OR neuromorphic OR "edge device" OR tinyml OR "
 
 
 def sample_stream(client: httpx.Client, reg: Registry, terms: list[str], n: int = 100, seed: int = 42,
-                  pool: int = 400) -> list[dict]:
+                  pool: int = 1600) -> list[dict]:
     """A seeded random sample of 2024 to 2026 OpenAlex works that pass the filter, labels to be drafted."""
     from pipeline.http import get_json
 
     params = openalex._params(search=STREAM_QUERY, filter="from_publication_date:2024-01-01,"
-                              "to_publication_date:2026-12-31,type:article|preprint|proceedings-article",
+                              "to_publication_date:2026-12-31,type:article|preprint|conference-paper",
                               sample=pool, seed=seed, per_page=200)
     works = []
-    for page in (1, 2):
+    for page in range(1, pool // 200 + 1):
         data = get_json(client, f"{openalex.BASE}/works", {**params, "page": page}, min_interval=openalex.MIN_INTERVAL)
         works.extend(data.get("results", []))
     records = []
