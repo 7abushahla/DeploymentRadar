@@ -195,3 +195,26 @@ def test_semanticscholar_count_reads_total():
     c = router({"paper/search/bulk": "s2/bulk.json"}, seen)
     assert semanticscholar.count(c, '"neural network" + microcontroller', 2024) == 4321
     assert "year=2024" in seen[0]
+
+
+def test_s2_recent_follows_token():
+    seen = []
+    c = router({"token=T2": "s2/bulk_recent_2.json", "paper/search/bulk": "s2/bulk_recent_1.json"}, seen)
+    papers = semanticscholar.recent(c, "q", since="2026-12-01")
+    assert [p["paperId"] for p in papers] == ["p1", "p2"] and "publicationDateOrYear=2026-12-01%3A" in seen[0]
+
+
+def test_s2_to_item_maps_ids_and_abstract():
+    p = json.loads((FIX / "s2/bulk_recent_1.json").read_text())["data"][0]
+    item = semanticscholar.to_item(p)
+    validate("item", item)
+    assert item["id"] == "doi-10.1109-iotj.2026.1" and item["ids"]["doi"] == "10.1109/IOTJ.2026.1"
+    assert item["abstract_source"] == "semanticscholar" and item["venue"] == "IEEE Internet of Things Journal"
+
+
+def test_s2_to_item_without_abstract_or_date():
+    p = json.loads((FIX / "s2/bulk_recent_2.json").read_text())["data"][0]
+    item = semanticscholar.to_item(p)
+    validate("item", item)
+    assert item["id"] == "arxiv-2612.01234" and item["abstract"] is None and item["abstract_source"] == "none"
+    assert item["date"] == "2026-01-01" and item["venue"] is None

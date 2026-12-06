@@ -35,3 +35,47 @@ def count(client: httpx.Client, query: str, year: int) -> int:
                     {"query": query, "year": str(year), "fields": "title"}, min_interval=MIN_INTERVAL,
                     headers=_headers())
     return int(data.get("total") or 0)
+
+
+BULK = "https://api.semanticscholar.org/graph/v1/paper/search/bulk"
+RECENT_FIELDS = "title,abstract,externalIds,venue,publicationDate,year,authors"
+
+
+def recent(client: httpx.Client, query: str, since: str, max_items: int = 1000) -> list[dict]:
+    """Papers published on or after `since` (YYYY-MM-DD) matching a bulk-search query, following the paging token."""
+    papers: list[dict] = []
+    token = None
+    while len(papers) < max_items:
+        params = {"query": query, "fields": RECENT_FIELDS, "publicationDateOrYear": f"{since}:"}
+        if token:
+            params["token"] = token
+        data = get_json(client, BULK, params, min_interval=MIN_INTERVAL, headers=_headers())
+        papers.extend(data.get("data") or [])
+        token = data.get("token")
+        if not token:
+            break
+    return papers[:max_items]
+
+
+def to_item(paper: dict) -> dict:
+    from pipeline.sources.openalex import item_id
+
+    ext = paper.get("externalIds") or {}
+    doi, arxiv = ext.get("DOI"), ext.get("ArXiv")
+    abstract = (paper.get("abstract") or "").strip() or None
+    date = paper.get("publicationDate") or f"{paper.get('year') or 1900}-01-01"
+    return {
+        "id": item_id(doi, arxiv, None),
+        "kind": "paper",
+        "title": paper.get("title") or "(untitled)",
+        "authors": [a.get("name") or "" for a in paper.get("authors") or []],
+        "date": date,
+        "url": f"https://doi.org/{doi}" if doi else (f"https://arxiv.org/abs/{arxiv}" if arxiv else
+                                                      f"https://www.semanticscholar.org/paper/{paper.get('paperId')}"),
+        "venue": paper.get("venue") or None,
+        "ids": {"doi": doi, "arxiv": arxiv, "openalex": None},
+        "institutions": [],
+        "abstract": abstract,
+        "abstract_source": "semanticscholar" if abstract else "none",
+        "low_confidence": False,
+    }

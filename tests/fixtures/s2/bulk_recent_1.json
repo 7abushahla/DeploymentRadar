@@ -1,0 +1,1 @@
+{"total": 2, "token": "T2", "data": [{"paperId": "p1", "title": "TinyML keyword spotting on the nRF52840", "abstract": "We deploy a KWS model on the nRF52840.", "externalIds": {"DOI": "10.1109/IOTJ.2026.1", "CorpusId": 1}, "venue": "IEEE Internet of Things Journal", "publicationDate": "2026-12-03", "authors": [{"name": "Lina Haddad"}]}]}
