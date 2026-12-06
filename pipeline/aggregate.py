@@ -68,10 +68,11 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
     """Panels for one filter combination: a platform group (all, conventional, neuromorphic) and a time window
     (days, or None for all time) used by the leaderboard, heatmap and toolchains."""
     gc = GROUPS[group]
-    eff = {}
+    eff, warnings = {}, []
     for iid, it in items.items():
-        e, _ = effective(it, overrides.get(iid), registry)
+        e, w = effective(it, overrides.get(iid), registry)
         eff[iid] = e
+        warnings += w
     tagged = [e for e in eff.values() if e.get("tags")]
     pop = [e for e in tagged if _in_population(e) and (gc is None or _classes(e, registry, gc))]
     ids = set(registry.ids())
@@ -165,7 +166,7 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
             "items": len(items), "tagged": len(tagged), "in_scope": sum(1 for e in tagged if e["tags"].get("in_scope")),
             "population": len(pop), "checked": sum(1 for e in eff.values() if e["review"] == "checked"),
             "prompt_versions": dict(Counter((e.get("provenance") or {}).get("prompt_version") for e in tagged)),
-            "publish_trends": config.PUBLISH_TRENDS}
+            "publish_trends": config.PUBLISH_TRENDS, "override_warnings": warnings}
     return {"kpi": kpi, "per_year_class": per_year_class, "leaderboard": leaderboard, "heatmap": heatmap,
             "precision_by_year": precision_by_year, "toolchains": toolchains, "new_papers": new_papers,
             "feed_index": feed_index, "entities": entities, "meta": meta}

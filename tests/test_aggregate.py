@@ -106,3 +106,9 @@ def test_new_platforms_count_only_registry_entities(reg):
     items["y"]["tags"]["platforms"] = [{"name": "FPGA", "entity_id": None, "role": "deployed-on", "evidence": "x"}]
     kpi = aggregate(items, {}, reg, TODAY)["kpi"]
     assert kpi["new_platforms"] == ["gap9"]
+
+
+def test_override_warnings_reach_meta(reg):
+    ov = {"a": {"item_id": "a", "reviewer": "r", "add_platforms": [{"entity_id": "quasar-9", "role": "deployed-on"}]}}
+    meta = aggregate(ITEMS, ov, reg, TODAY)["meta"]
+    assert any("quasar-9" in w for w in meta["override_warnings"])

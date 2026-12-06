@@ -21,16 +21,21 @@ body:
       label: Add platforms
       description: One per line, "name or entity id, role"
   - type: dropdown
-    id: out_of_scope
+    id: scope
     attributes:
-      label: Out of scope
-      options: ["No", "Yes"]
+      label: Scope
+      options: ["Unchanged", "In scope", "Out of scope"]
+  - type: dropdown
+    id: level
+    attributes:
+      label: Execution level
+      options: ["Unchanged", "measured-on-device", "ran-on-device-unmeasured", "vendor-simulator", "synthesis-only", "estimated", "none"]
   - type: dropdown
     id: checked
     attributes:
       label: Mark as checked
       description: "Yes means the remaining tags are right"
-      options: ["Yes", "No"]
+      options: ["Unchanged", "Yes", "No"]
   - type: textarea
     id: note
     attributes:

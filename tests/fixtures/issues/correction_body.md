@@ -11,9 +11,13 @@ Cortex-M4, deployed-on
 max78000, compared-against
 Quasar-9, deployed-on
 
-### Out of scope
+### Scope
 
-No
+Unchanged
+
+### Execution level
+
+Unchanged
 
 ### Mark as checked
 

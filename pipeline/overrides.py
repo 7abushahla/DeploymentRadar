@@ -30,11 +30,16 @@ def load_overrides(root: Path = OVERRIDES_ROOT) -> dict[str, dict]:
     return out
 
 
-def _same(entry: dict, target: dict) -> bool:
+def _same(entry: dict, target: dict, registry: Registry | None = None) -> bool:
+    """Same platform and role. An entry left unresolved by a re-tag still matches when its name resolves to the
+    target's entity (a removal of gap9 keeps removing "GAP 9 module")."""
     if entry.get("role") != target.get("role"):
         return False
     if target.get("entity_id"):
-        return entry.get("entity_id") == target["entity_id"]
+        if entry.get("entity_id") == target["entity_id"]:
+            return True
+        return (entry.get("entity_id") is None and registry is not None
+                and registry.resolve(entry.get("name", ""), "platform") == target["entity_id"])
     return compact(entry.get("name", "")) == compact(target.get("name", ""))
 
 
@@ -50,7 +55,7 @@ def effective(item: dict, override: dict | None, registry: Registry) -> tuple[di
     if override.get("out_of_scope"):
         tags["in_scope"] = False
     tags["platforms"] = [p for p in tags.get("platforms", [])
-                         if not any(_same(p, r) for r in override.get("remove_platforms") or [])]
+                         if not any(_same(p, r, registry) for r in override.get("remove_platforms") or [])]
     known = set(registry.ids())
     for add in override.get("add_platforms") or []:
         eid = add.get("entity_id")
@@ -58,7 +63,7 @@ def effective(item: dict, override: dict | None, registry: Registry) -> tuple[di
             warnings.append(f"{item['id']}: unknown entity id {eid!r} in override")
         name = add.get("name") or (registry.get(eid)["name"] if eid in known else eid or "")
         entry = {"name": name, "entity_id": eid, "role": add["role"], "evidence": "added by reviewer"}
-        if not any(_same(p, entry) for p in tags["platforms"]):
+        if not any(_same(p, entry, registry) for p in tags["platforms"]):
             tags["platforms"].append(entry)
     eff["tags"] = tags
     if override.get("checked"):

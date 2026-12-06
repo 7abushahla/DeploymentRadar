@@ -65,3 +65,11 @@ def test_unknown_entity_warns_not_drops(reg):
 def test_untagged_item_with_override(reg):
     eff, _ = effective(item(), {"item_id": "x", "reviewer": "r", "out_of_scope": True, "checked": True}, reg)
     assert eff["tags"]["in_scope"] is False and eff["review"] == "checked"
+
+
+def test_removal_matches_unresolved_retag_by_name(reg):
+    ov = {"item_id": "x", "reviewer": "r", "remove_platforms": [{"entity_id": "gap9", "role": "deployed-on"}]}
+    it = tagged()
+    it["tags"]["platforms"][0].update(name="GAP 9 module", entity_id=None)
+    eff, _ = effective(it, ov, reg)
+    assert all(p["name"] != "GAP 9 module" for p in eff["tags"]["platforms"])
