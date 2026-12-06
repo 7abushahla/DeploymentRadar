@@ -18,6 +18,9 @@ from pipeline.entities import Registry
 from pipeline.overrides import effective
 
 AGG_ROOT = config.REPO_ROOT / "data" / "aggregates"
+GROUPS = {"all": None, "conventional": {"mcu", "mcu-npu", "edge-npu", "fpga", "other-edge"},
+          "neuromorphic": {"neuromorphic"}}
+WINDOWS = {"12m": 365, "3y": 3 * 365, "all": None}
 
 
 def _d(s: str) -> date:
@@ -29,27 +32,29 @@ def _in_population(item: dict) -> bool:
     return bool(t.get("in_scope")) and t.get("execution_level") in config.SHARE_LEVELS
 
 
-def _platforms(item: dict, registry: Registry) -> set[str]:
+def _platforms(item: dict, registry: Registry, classes: set[str] | None = None) -> set[str]:
     out: set[str] = set()
+    known = registry._entities  # noqa: SLF001
     for p in (item.get("tags") or {}).get("platforms", []):
         eid = p.get("entity_id")
-        if p.get("role") == "deployed-on" and eid:
-            out.add(eid)
-            try:
-                out.update(registry.ancestors(eid))
-            except KeyError:
-                pass
+        if p.get("role") != "deployed-on" or not eid:
+            continue
+        if classes is not None and (eid not in known or known[eid].get("class") not in classes):
+            continue
+        out.add(eid)
+        if eid in known:
+            out.update(registry.ancestors(eid))
     return out
 
 
-def _classes(item: dict, registry: Registry) -> set[str]:
+def _classes(item: dict, registry: Registry, classes: set[str] | None = None) -> set[str]:
     out = set()
     known = registry._entities  # noqa: SLF001 - membership test without rebuilding the id list
     for p in (item.get("tags") or {}).get("platforms", []):
         eid = p.get("entity_id")
         if p.get("role") == "deployed-on" and eid and eid in known:
             cls = registry.get(eid).get("class")
-            if cls:
+            if cls and (classes is None or cls in classes):
                 out.add(cls)
     return out
 
@@ -58,13 +63,17 @@ def _share(n: int, pop: int) -> float | None:
     return n / pop if pop else None
 
 
-def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Registry, today: date) -> dict[str, dict]:
+def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Registry, today: date,
+              group: str = "all", window_days: int | None = 365) -> dict[str, dict]:
+    """Panels for one filter combination: a platform group (all, conventional, neuromorphic) and a time window
+    (days, or None for all time) used by the leaderboard, heatmap and toolchains."""
+    gc = GROUPS[group]
     eff = {}
     for iid, it in items.items():
         e, _ = effective(it, overrides.get(iid), registry)
         eff[iid] = e
     tagged = [e for e in eff.values() if e.get("tags")]
-    pop = [e for e in tagged if _in_population(e)]
+    pop = [e for e in tagged if _in_population(e) and (gc is None or _classes(e, registry, gc))]
     ids = set(registry.ids())
     parents = {registry.get(c).get("parent") for c in ids} - {None}
 
@@ -74,21 +83,25 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
     for e in pop:
         y = e["date"][:4]
         population[y] += 1
-        for cls in _classes(e, registry):
+        for cls in _classes(e, registry, gc):
             per_year[y][cls] += 1
     per_year_class = {"population": dict(population), "counts": {y: dict(c) for y, c in per_year.items()},
                       "shares": {y: {k: _share(v, population[y]) for k, v in c.items()} for y, c in per_year.items()},
                       "year_to_date": str(today.year)}
 
     # leaderboard: last 12 months against the 12 before
-    cur_start, prev_start = today - timedelta(days=365), today - timedelta(days=730)
-    cur = [e for e in pop if cur_start < _d(e["date"]) <= today]
-    prev = [e for e in pop if prev_start < _d(e["date"]) <= cur_start]
-    cur_c = Counter(p for e in cur for p in _platforms(e, registry))
-    prev_c = Counter(p for e in prev for p in _platforms(e, registry))
+    if window_days is None:
+        cur, prev = [e for e in pop if _d(e["date"]) <= today], []
+    else:
+        cur_start, prev_start = today - timedelta(days=window_days), today - timedelta(days=2 * window_days)
+        cur = [e for e in pop if cur_start < _d(e["date"]) <= today]
+        prev = [e for e in pop if prev_start < _d(e["date"]) <= cur_start]
+    cur_c = Counter(p for e in cur for p in _platforms(e, registry, gc))
+    prev_c = Counter(p for e in prev for p in _platforms(e, registry, gc))
     rows = []
     for eid, n in cur_c.most_common():
-        share, prev_share = _share(n, len(cur)), _share(prev_c.get(eid, 0), len(prev))
+        share = _share(n, len(cur))
+        prev_share = _share(prev_c.get(eid, 0), len(prev)) if window_days is not None else None
         ent = registry.get(eid) if eid in ids else {"name": eid, "class": None}
         rows.append({"entity_id": eid, "name": ent["name"], "class": ent.get("class"), "count": n, "share": share,
                      "prev_share": prev_share,
@@ -99,10 +112,10 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
 
     # application by class
     heat: dict[str, Counter] = defaultdict(Counter)
-    for e in pop:
+    for e in cur:
         for a in (e["tags"].get("applications") or []):
             key = a.get("entity_id") or a.get("name")
-            for cls in _classes(e, registry):
+            for cls in _classes(e, registry, gc):
                 heat[key][cls] += 1
     heatmap = {"counts": {k: dict(v) for k, v in heat.items()}}
 
@@ -145,14 +158,23 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
     newest = sorted(eff.values(), key=lambda x: (x["date"], x["id"]), reverse=True)
     new_papers = {"items": [brief(e) for e in newest if (e.get("tags") or {}).get("in_scope")][:50]}
     feed_index = {"items": [brief(e) for e in newest]}
-    meta = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "today": today.isoformat(),
+    entities = {eid: {"name": registry.get(eid)["name"], "class": registry.get(eid).get("class"),
+                      "parent": registry.get(eid).get("parent"), "type": registry.get(eid)["type"]}
+                for eid in ids if registry.get(eid)["type"] in ("platform", "toolchain", "application")}
+    meta = {"group": group, "window_days": window_days, "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "today": today.isoformat(),
             "items": len(items), "tagged": len(tagged), "in_scope": sum(1 for e in tagged if e["tags"].get("in_scope")),
             "population": len(pop), "checked": sum(1 for e in eff.values() if e["review"] == "checked"),
             "prompt_versions": dict(Counter((e.get("provenance") or {}).get("prompt_version") for e in tagged)),
             "publish_trends": config.PUBLISH_TRENDS}
     return {"kpi": kpi, "per_year_class": per_year_class, "leaderboard": leaderboard, "heatmap": heatmap,
             "precision_by_year": precision_by_year, "toolchains": toolchains, "new_papers": new_papers,
-            "feed_index": feed_index, "meta": meta}
+            "feed_index": feed_index, "entities": entities, "meta": meta}
+
+
+def variants(items, overrides, registry, today) -> dict[str, dict[str, dict]]:
+    """Every filter combination of the home page, keyed "<group>-<window>"."""
+    return {f"{g}-{w}": aggregate(items, overrides, registry, today, g, days)
+            for g in GROUPS for w, days in WINDOWS.items()}
 
 
 def write(aggregates: dict[str, dict], root: Path = AGG_ROOT) -> None:
@@ -166,8 +188,12 @@ def main() -> None:
     from pipeline.store import load_all
 
     reg = Registry.load(config.REPO_ROOT / "data" / "entities")
-    agg = aggregate(load_all(), load_overrides(), reg, datetime.now(timezone.utc).date())
-    write(agg)
+    today = datetime.now(timezone.utc).date()
+    items, overrides = load_all(), load_overrides()
+    for key, agg in variants(items, overrides, reg, today).items():
+        shared = {k: agg.pop(k) for k in ("feed_index", "entities")}
+        write(agg, AGG_ROOT / key)
+    write(shared, AGG_ROOT)
     print(json.dumps(agg["meta"], indent=1))
 
 

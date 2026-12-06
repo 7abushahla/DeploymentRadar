@@ -77,3 +77,25 @@ def test_heatmap_and_precision(reg):
 def test_feed_index_lists_every_item_with_review(reg):
     feed = aggregate(ITEMS, {}, reg, TODAY)["feed_index"]["items"]
     assert len(feed) == 8 and feed[0]["id"] == "a" and feed[0]["review"] == "machine"
+
+
+def test_neuromorphic_variant_restricts_population(reg):
+    agg = aggregate(ITEMS, {}, reg, TODAY, group="neuromorphic")
+    assert agg["per_year_class"]["population"]["2026"] == 1  # c only (d is simulator)
+    assert {r["entity_id"] for r in agg["leaderboard"]["rows"]} == {"loihi-2"}
+
+
+def test_conventional_variant(reg):
+    agg = aggregate(ITEMS, {}, reg, TODAY, group="conventional")
+    assert agg["per_year_class"]["population"]["2026"] == 3  # a, b, f
+
+
+def test_window_three_years(reg):
+    agg = aggregate(ITEMS, {}, reg, TODAY, window_days=3 * 365)
+    rows = {r["entity_id"]: r for r in agg["leaderboard"]["rows"]}
+    assert rows["max78000"]["count"] == 1 and agg["leaderboard"]["population"] == 6
+
+
+def test_entities_listing(reg):
+    ents = aggregate(ITEMS, {}, reg, TODAY)["entities"]
+    assert ents["stm32n6"] == {"name": "STM32N6", "class": "mcu-npu", "parent": "stm32", "type": "platform"}
