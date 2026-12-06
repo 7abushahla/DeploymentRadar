@@ -44,3 +44,6 @@ ol.papers { list-style:none; margin:0; padding:0; } ol.papers li { padding:5px 0
 .review { font-size:11px; color:var(--muted); } .review.checked { color:var(--up); }
 details.numbers { margin-top:6px; font-size:12px; } details.numbers table { border-collapse:collapse; } details.numbers td, details.numbers th { padding:1px 8px 1px 0; text-align:right; }
 .foot { margin-top:18px; }
+input[type=search], select { font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:8px; padding:5px 8px; }
+input[type=search] { min-width:220px; }
+#paper h2 { margin-top:16px; }

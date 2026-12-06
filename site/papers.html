@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papers · Deployment Radar</title>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><a href="index.html">Deployment Radar</a></div>
+  <nav><a href="index.html">Home</a><a href="papers.html" aria-current="page">Papers</a><a href="https://github.com/7abushahla/DeploymentRadar">Source</a></nav>
+</header>
+<main>
+  <section class="filters" aria-label="Filters">
+    <input id="q" type="search" placeholder="Search titles" aria-label="Search titles">
+    <select id="f-group" aria-label="Platform group"><option value="">All platforms</option><option value="conventional">Conventional</option><option value="neuromorphic">Neuromorphic</option></select>
+    <select id="f-level" aria-label="Execution level"><option value="">Any execution</option><option value="device">Ran on a device</option><option value="measured-on-device">Measured on a device</option><option value="vendor-simulator">Simulator only</option><option value="synthesis-only">Synthesis only</option></select>
+    <select id="f-scope" aria-label="Scope"><option value="in">In scope</option><option value="">All items</option><option value="untagged">Not tagged yet</option></select>
+    <select id="f-review" aria-label="Review"><option value="">Machine or checked</option><option value="checked">Checked by the lab</option><option value="machine">Machine only</option></select>
+    <span id="active" class="muted small"></span>
+  </section>
+  <p id="count" class="muted small" role="status"></p>
+  <ol id="feed" class="papers"></ol>
+  <p><button id="more" class="chips" hidden>Show more</button></p>
+</main>
+<script src="assets/charts.js"></script>
+<script src="assets/papers.js"></script>
+</body>
+</html>

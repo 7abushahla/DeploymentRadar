@@ -40,3 +40,14 @@ def test_scripts_never_use_innerhtml_with_data():
     for js in (SITE / "assets").glob("*.js"):
         for line in js.read_text().splitlines():
             assert "innerHTML" not in line or re.search(r"innerHTML\s*=\s*(''|\"\")", line), (js.name, line)
+
+
+def test_feed_and_paper_pages_exist():
+    for name in ("papers.html", "paper.html"):
+        assert (SITE / name).exists()
+    assert "feed" in _parse("papers.html").ids and "paper" in _parse("paper.html").ids
+
+
+def test_correct_link_targets_issue_form():
+    js = (SITE / "assets" / "paper.js").read_text()
+    assert "issues/new?template=correct-tag.yml" in js
