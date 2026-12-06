@@ -64,7 +64,7 @@ def _share(n: int, pop: int) -> float | None:
 
 
 def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Registry, today: date,
-              group: str = "all", window_days: int | None = 365) -> dict[str, dict]:
+              group: str = "all", window_days: int | None = 365, coverage_start: date | None = None) -> dict[str, dict]:
     """Panels for one filter combination: a platform group (all, conventional, neuromorphic) and a time window
     (days, or None for all time) used by the leaderboard, heatmap and toolchains."""
     gc = GROUPS[group]
@@ -138,13 +138,15 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
     week = [e for e in tagged if e["tags"].get("in_scope") and today - timedelta(days=7) < _d(e["date"]) <= today]
     month = [e for e in tagged if e["tags"].get("in_scope") and today - timedelta(days=28) < _d(e["date"]) <= today]
     first_seen: dict[str, date] = {}
-    for e in sorted(tagged, key=lambda x: x["date"]):
+    for e in sorted((x for x in tagged if x["tags"].get("in_scope")), key=lambda x: x["date"]):
         for p in (e["tags"].get("platforms") or []):
             if p.get("role") == "deployed-on" and p.get("entity_id"):
                 first_seen.setdefault(p["entity_id"], _d(e["date"]))
-    new_platforms = sorted(k for k, d0 in first_seen.items() if d0 > today - timedelta(days=90))
-    kpi = {"papers_this_week": len(week), "four_week_mean": len(month) / 4, "new_platforms_90d": len(new_platforms),
-           "new_platforms": new_platforms, "active_groups_12m": None}
+    covered = lambda days: coverage_start is None or coverage_start <= today - timedelta(days=days)  # noqa: E731
+    new_platforms = sorted(k for k, d0 in first_seen.items() if d0 > today - timedelta(days=90)) if covered(90) else []
+    kpi = {"papers_this_week": len(week), "four_week_mean": len(month) / 4 if covered(28) else None,
+           "new_platforms_90d": len(new_platforms) if covered(90) else None, "new_platforms": new_platforms,
+           "active_groups_12m": None, "coverage_start": coverage_start.isoformat() if coverage_start else None}
 
     def brief(e: dict) -> dict:
         t = e.get("tags") or {}
@@ -158,7 +160,8 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
 
     newest = sorted(eff.values(), key=lambda x: (x["date"], x["id"]), reverse=True)
     new_papers = {"items": [brief(e) for e in newest if (e.get("tags") or {}).get("in_scope")][:50]}
-    feed_index = {"items": [brief(e) for e in newest]}
+    feed_index = {"items": [brief(e) for e in newest if (e.get("tags") or {}).get("in_scope")]}
+    feed_all = {"items": [brief(e) for e in newest]}
     entities = {eid: {"name": registry.get(eid)["name"], "class": registry.get(eid).get("class"),
                       "parent": registry.get(eid).get("parent"), "type": registry.get(eid)["type"]}
                 for eid in ids if registry.get(eid)["type"] in ("platform", "toolchain", "application")}
@@ -169,19 +172,19 @@ def aggregate(items: dict[str, dict], overrides: dict[str, dict], registry: Regi
             "publish_trends": config.PUBLISH_TRENDS, "override_warnings": warnings}
     return {"kpi": kpi, "per_year_class": per_year_class, "leaderboard": leaderboard, "heatmap": heatmap,
             "precision_by_year": precision_by_year, "toolchains": toolchains, "new_papers": new_papers,
-            "feed_index": feed_index, "entities": entities, "meta": meta}
+            "feed_index": feed_index, "feed_all": feed_all, "entities": entities, "meta": meta}
 
 
-def variants(items, overrides, registry, today) -> dict[str, dict[str, dict]]:
+def variants(items, overrides, registry, today, coverage_start: date | None = None) -> dict[str, dict[str, dict]]:
     """Every filter combination of the home page, keyed "<group>-<window>"."""
-    return {f"{g}-{w}": aggregate(items, overrides, registry, today, g, days)
+    return {f"{g}-{w}": aggregate(items, overrides, registry, today, g, days, coverage_start)
             for g in GROUPS for w, days in WINDOWS.items()}
 
 
 def write(aggregates: dict[str, dict], root: Path = AGG_ROOT) -> None:
     root.mkdir(parents=True, exist_ok=True)
     for name, data in aggregates.items():
-        (root / f"{name}.json").write_text(json.dumps(data, indent=1, ensure_ascii=False))
+        (root / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 
 
 def main() -> None:
@@ -191,8 +194,10 @@ def main() -> None:
     reg = Registry.load(config.REPO_ROOT / "data" / "entities")
     today = datetime.now(timezone.utc).date()
     items, overrides = load_all(), load_overrides()
-    for key, agg in variants(items, overrides, reg, today).items():
-        shared = {k: agg.pop(k) for k in ("feed_index", "entities")}
+    cov = config.REPO_ROOT / "data" / "coverage.json"
+    coverage_start = date.fromisoformat(json.loads(cov.read_text())["start"]) if cov.exists() else today
+    for key, agg in variants(items, overrides, reg, today, coverage_start).items():
+        shared = {k: agg.pop(k) for k in ("feed_index", "feed_all", "entities")}
         write(agg, AGG_ROOT / key)
     write(shared, AGG_ROOT)
     print(json.dumps(agg["meta"], indent=1))

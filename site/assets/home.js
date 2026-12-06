@@ -31,9 +31,10 @@
       const [kpi, pyc, lb, heat, prec, tools, newp, meta] = await Promise.all(
         ["kpi", "per_year_class", "leaderboard", "heatmap", "precision_by_year", "toolchains", "new_papers", "meta"].map((n) => json(base + n + ".json")));
       setText("papers_this_week", kpi.papers_this_week);
-      setText("papers_sub", `four-week mean ${kpi.four_week_mean.toFixed(1)} a week`);
-      setText("new_platforms_90d", kpi.new_platforms_90d);
-      setText("new_platforms_sub", kpi.new_platforms.slice(0, 4).map((e) => (entities[e] || {}).name || e).join(", "));
+      setText("papers_sub", kpi.four_week_mean == null ? `collecting history since ${kpi.coverage_start}` : `four-week mean ${kpi.four_week_mean.toFixed(1)} a week`);
+      setText("new_platforms_90d", kpi.new_platforms_90d == null ? "–" : kpi.new_platforms_90d);
+      if (kpi.new_platforms_90d == null) setText("new_platforms_sub", `needs 90 days of history (since ${kpi.coverage_start})`);
+      if (kpi.new_platforms_90d != null) setText("new_platforms_sub", kpi.new_platforms.slice(0, 4).map((e) => (entities[e] || {}).name || e).join(", "));
       renderPapers(newp.items);
       const trends = meta.publish_trends;
       document.querySelectorAll(".trend .chart").forEach((c) => { if (!trends) C.empty(c, "Trends unlock when the tagger passes its accuracy gate."); });

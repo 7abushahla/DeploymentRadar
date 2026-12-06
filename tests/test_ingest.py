@@ -62,3 +62,10 @@ def test_windows_cover_announcement_and_indexing_lag(tmp_path, reg, monkeypatch)
     ing.ingest(None, reg, ["microcontroller"], tmp_path, NOW)
     assert seen["arxiv_days"] >= 7
     assert seen["s2_since"] <= "2026-10-22"  # at least 45 days back
+
+
+def test_ingest_records_coverage_start(tmp_path, reg, monkeypatch):
+    _patch(monkeypatch)
+    ing.ingest(None, reg, ["microcontroller"], tmp_path, NOW, days=7)
+    import json
+    assert json.loads((tmp_path.parent / "coverage.json").read_text())["start"] == "2026-11-29"

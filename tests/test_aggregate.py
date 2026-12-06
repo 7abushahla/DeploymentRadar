@@ -75,8 +75,9 @@ def test_heatmap_and_precision(reg):
 
 
 def test_feed_index_lists_every_item_with_review(reg):
-    feed = aggregate(ITEMS, {}, reg, TODAY)["feed_index"]["items"]
-    assert len(feed) == 8 and feed[0]["id"] == "a" and feed[0]["review"] == "machine"
+    agg = aggregate(ITEMS, {}, reg, TODAY)
+    assert len(agg["feed_all"]["items"]) == 8 and agg["feed_all"]["items"][0]["review"] == "machine"
+    assert {i["id"] for i in agg["feed_index"]["items"]} == {"a", "b", "c", "d", "f", "g", "h"}  # in scope only
 
 
 def test_neuromorphic_variant_restricts_population(reg):
@@ -112,3 +113,21 @@ def test_override_warnings_reach_meta(reg):
     ov = {"a": {"item_id": "a", "reviewer": "r", "add_platforms": [{"entity_id": "quasar-9", "role": "deployed-on"}]}}
     meta = aggregate(ITEMS, ov, reg, TODAY)["meta"]
     assert any("quasar-9" in w for w in meta["override_warnings"])
+
+
+def test_lookbacks_before_coverage_are_null(reg):
+    kpi = aggregate(ITEMS, {}, reg, TODAY, coverage_start=date(2026, 11, 29))["kpi"]
+    assert kpi["four_week_mean"] is None and kpi["new_platforms_90d"] is None and kpi["papers_this_week"] is not None
+    kpi = aggregate(ITEMS, {}, reg, TODAY, coverage_start=date(2025, 1, 1))["kpi"]
+    assert kpi["four_week_mean"] is not None and kpi["new_platforms_90d"] is not None
+
+
+def test_new_platforms_ignore_out_of_scope_items(reg):
+    items = {"e": paper("e", "2026-11-20", [("max78000", "deployed-on")], in_scope=False)}
+    assert aggregate(items, {}, reg, TODAY, coverage_start=date(2025, 1, 1))["kpi"]["new_platforms"] == []
+
+
+def test_written_aggregates_are_compact(tmp_path, reg):
+    from pipeline.aggregate import write
+    write({"kpi": {"a": 1, "b": [1, 2]}}, tmp_path)
+    assert (tmp_path / "kpi.json").read_text() == '{"a":1,"b":[1,2]}'

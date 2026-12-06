@@ -41,6 +41,11 @@ def ingest(client: httpx.Client | None, registry: Registry, terms: list[str], it
         incoming += got
     except Exception as exc:
         report["errors"].append(f"semanticscholar: {exc}")
+    cov_path = Path(items_root).parent / "coverage.json"  # earliest day the store is complete from
+    window_start = (now - timedelta(days=days)).date().isoformat()
+    old = json.loads(cov_path.read_text()).get("start") if cov_path.exists() else None
+    cov_path.parent.mkdir(parents=True, exist_ok=True)
+    cov_path.write_text(json.dumps({"start": min(filter(None, [old, window_start]))}))
     index = load_all(items_root)
     keymap = KeyMap(index)
     today = now.date().isoformat()

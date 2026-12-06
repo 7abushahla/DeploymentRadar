@@ -52,7 +52,13 @@
     $("#active").textContent = plat ? `Platform: ${(entities[plat] || {}).name || plat}` : "";
   }
 
-  ["#q", "#f-group", "#f-level", "#f-scope", "#f-review"].forEach((s) => $(s).addEventListener("input", () => { shown = PAGE; render(); }));
+  let allLoaded = false;
+  function ensureAll() {  /* in-scope papers load by default; everything else only when asked for */
+    if (allLoaded || $("#f-scope").value === "in") return Promise.resolve();
+    $("#count").textContent = "Loading all items…";
+    return fetch("data/feed_all.json").then((r) => r.json()).then((f) => { items = f.items; allLoaded = true; });
+  }
+  ["#q", "#f-group", "#f-level", "#f-scope", "#f-review"].forEach((s) => $(s).addEventListener("input", () => { shown = PAGE; ensureAll().then(render); }));
   $("#more").addEventListener("click", () => { shown += PAGE; render(); });
   Promise.all([fetch("data/feed_index.json").then((r) => r.json()), fetch("data/entities.json").then((r) => r.json())])
     .then(([f, e]) => { items = f.items; entities = e; render(); })
