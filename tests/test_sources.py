@@ -181,3 +181,10 @@ def test_semanticscholar_sends_key(monkeypatch):
     c = http.make_client(transport=httpx.MockTransport(handler))
     semanticscholar.abstract(c, "10.1000/x")
     assert seen_headers == ["s2k"]
+
+
+def test_arxiv_count_asks_for_one_result():
+    seen = []
+    c = router({"export.arxiv.org/api/query": "arxiv/query.xml"}, seen)
+    arxiv.count(c, "abs:mcu", 2024)
+    assert "max_results=1" in seen[0]

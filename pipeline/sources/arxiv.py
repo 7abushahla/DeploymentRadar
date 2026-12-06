@@ -133,6 +133,6 @@ def find_by_title(client: httpx.Client, title: str, min_ratio: float = 0.9) -> d
 def count(client: httpx.Client, query: str, year: int) -> int:
     """Total arXiv submissions in a calendar year matching an arXiv search query."""
     q = f"({query}) AND submittedDate:[{year}01010000 TO {year}12312359]"
-    xml = get_text(client, API, {"search_query": q, "max_results": 0}, min_interval=MIN_INTERVAL)
+    xml = get_text(client, API, {"search_query": q, "max_results": 1}, min_interval=MIN_INTERVAL)
     total = ET.fromstring(xml).find("{http://a9.com/-/spec/opensearch/1.1/}totalResults")
     return int(total.text) if total is not None and total.text else 0
