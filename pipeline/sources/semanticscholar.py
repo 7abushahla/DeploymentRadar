@@ -27,3 +27,11 @@ def abstract(client: httpx.Client, doi: str) -> str | None:
         raise
     value = (data.get("abstract") or "").strip()
     return value or None
+
+
+def count(client: httpx.Client, query: str, year: int) -> int:
+    """Total papers in a year matching a bulk-search query (syntax: + AND, | OR, quoted phrases)."""
+    data = get_json(client, "https://api.semanticscholar.org/graph/v1/paper/search/bulk",
+                    {"query": query, "year": str(year), "fields": "title"}, min_interval=MIN_INTERVAL,
+                    headers=_headers())
+    return int(data.get("total") or 0)

@@ -24,3 +24,7 @@ def write(name: str, data: dict, out_dir: Path = RESULTS) -> Path:
 ARXIV_QUERY = ('(abs:microcontroller OR abs:tinyml OR abs:neuromorphic OR abs:"edge device" OR abs:"edge AI" OR '
                'abs:"on-device" OR abs:"spiking neural network" OR abs:FPGA) AND (abs:"neural network" OR '
                'abs:"deep learning" OR abs:CNN OR abs:SNN OR abs:inference)')
+# The same query in Semantic Scholar's bulk-search syntax (+ is AND, | is OR).
+S2_QUERY = ('(microcontroller | mcu | tinyml | neuromorphic | "edge device" | "edge AI" | "on-device" | '
+            '"spiking neural network" | "neural processing unit" | fpga | "embedded system") + '
+            '("neural network" | "deep learning" | "machine learning" | cnn | snn | dnn | inference)')

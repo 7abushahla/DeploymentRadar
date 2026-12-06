@@ -44,6 +44,10 @@ def _volume(v: dict | None) -> list[str]:
         out += ["", f"arXiv query: `{v['arxiv_query']}`", "", "| Year | arXiv submissions |", "|---|---|"]
         out += [f"| {y} | {n} |" for y, n in sorted(v["arxiv_by_year"].items(), key=lambda kv: int(kv[0]))]
         out += ["", f"- arXiv backfill candidates, 2015 to 2026: {v['arxiv_backfill_items']}"]
+    if v.get("s2_by_year"):
+        out += ["", f"Semantic Scholar query: `{v['s2_query']}`", "", "| Year | Semantic Scholar papers |", "|---|---|"]
+        out += [f"| {y} | {n} |" for y, n in sorted(v["s2_by_year"].items(), key=lambda kv: int(kv[0]))]
+        out += ["", f"- Semantic Scholar backfill candidates, 2015 to 2026: {v['s2_backfill_items']}"]
     out += ["", f"- All-venue backfill candidates (OpenAlex titles and abstracts), 2015 to 2026: {v['backfill_items']}",
             f"- OpenAlex works in the last 7 days: {v['openalex_last_7_days']}",
             f"- arXiv submissions in the last 7 days ({', '.join(v['arxiv_categories'])}): {v['arxiv_weekly_pre']}, "

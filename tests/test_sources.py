@@ -188,3 +188,10 @@ def test_arxiv_count_asks_for_one_result():
     c = router({"export.arxiv.org/api/query": "arxiv/query.xml"}, seen)
     arxiv.count(c, "abs:mcu", 2024)
     assert "max_results=1" in seen[0]
+
+
+def test_semanticscholar_count_reads_total():
+    seen = []
+    c = router({"paper/search/bulk": "s2/bulk.json"}, seen)
+    assert semanticscholar.count(c, '"neural network" + microcontroller', 2024) == 4321
+    assert "year=2024" in seen[0]
