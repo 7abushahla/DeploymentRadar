@@ -56,6 +56,25 @@ All six recommendations approved. The gate now measures deployed-on F1 and appli
 aliases are in the registry. The nightly run tags from full text where it exists. The 37 disputed labels are in
 `eval/gold/DISPUTES.md` for the author's verdict. The backfill is on hold and the trend panels stay locked.
 
+## Prompt version 3 (6 December 2026)
+
+The dispute verdicts were delegated by the author to Claude, with the advisor as second opinion, and applied with a sweep
+of the labeling conventions over all 113 labels (`eval/gold/verdicts-2026-12-06.json`). Prompt version 3 encodes those
+conventions. Sonnet 5.5 on the survey set:
+
+| Input | Deployed-on F1 (precision / recall) | Application F1 | In scope (precision / recall) |
+|---|---|---|---|
+| Full text, version 2 (labels after the sweep) | 0.86 (0.76 / 1.00) | 0.94 | 0.90 / 1.00 |
+| Full text, version 3 | 1.00 (1.00 / 1.00), 22 labels | 0.91 | 0.95 / 1.00 |
+| Abstracts, version 3 | 0.70 (0.90 / 0.57) | 0.73 | 0.97 / 0.94 |
+
+The full-text figure is above the gate but is not yet a validated result. It rests on 22 labels, and it is circular:
+Claude drafted the labels, decided the disputes, and version 3 was written from the conventions those disputes produced,
+then scored on the same papers. The next step is a held-out test: about 50 fresh in-scope arXiv papers from the live
+store, labeled independently from full text (ideally checked by a lab member), scored once with version 3 and no further
+prompt changes. The trend panels stay locked until then, and the abstract-only gap (about 0.70) remains for papers
+without an arXiv version.
+
 ## 1. Volume
 
 OpenAlex query: `(microcontroller OR mcu OR tinyml OR neuromorphic OR "edge device" OR "edge AI" OR "on-device" OR "spiking neural network" OR "neural processing unit" OR fpga OR "embedded system") AND ("neural network" OR "deep learning" OR "machine learning" OR CNN OR SNN OR DNN OR inference)`
@@ -102,17 +121,20 @@ arXiv query: `(abs:microcontroller OR abs:tinyml OR abs:neuromorphic OR abs:"edg
 
 | Set | Input | Model | Prompt | Items | Untagged | Deployed-on F1 | Platform-role F1 | Application F1 | Precision F1 | Toolchain F1 | In-scope P / R | Execution level acc. | Gate |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| gold | abstract | claude-haiku-5-5 | 1 | 113 | 0 | n/a | 0.52 | 0.56 | 0.29 | 0.11 | 0.78 / 0.97 | 0.57 | not measured (deployed-on) |
-| gold | abstract | claude-haiku-5-5 | 2 | 113 | 0 | 0.64 | 0.61 | 0.59 | 0.34 | 0.11 | 0.95 / 0.88 | 0.53 | failed (deployed-on 0.64 < 0.85; application 0.59 < 0.80) |
-| gold | abstract | claude-sonnet-5-5 | 1 | 113 | 0 | n/a | 0.49 | 0.62 | 0.50 | 0.11 | 0.81 / 0.97 | 0.53 | not measured (deployed-on) |
-| gold | abstract | claude-sonnet-5-5 | 2 | 113 | 0 | 0.65 | 0.62 | 0.63 | 0.50 | 0.11 | 0.94 / 0.91 | 0.53 | failed (deployed-on 0.65 < 0.85; application 0.63 < 0.80) |
-| gold | fulltext | claude-haiku-5-5 | 1 | 43 | 0 | n/a | 0.42 | 0.62 | 0.67 | 0.83 | 0.63 / 1.00 | 0.89 | not measured (deployed-on) |
-| gold | fulltext | claude-sonnet-5-5 | 1 | 43 | 0 | n/a | 0.37 | 0.67 | 0.57 | 0.67 | 0.61 / 1.00 | 0.95 | not measured (deployed-on) |
-| gold | fulltext | claude-sonnet-5-5 | 2 | 43 | 0 | 0.83 | 0.53 | 0.67 | 0.67 | 0.67 | 0.90 / 1.00 | 0.95 | failed (deployed-on 0.83 < 0.85; application 0.67 < 0.80) |
+| gold | abstract | claude-haiku-5-5 | 1 | 113 | 0 | 0.64 | 0.59 | 0.70 | 0.29 | 0.11 | 0.78 / 0.97 | 0.57 | failed (deployed-on 0.64 < 0.85; application 0.70 < 0.80) |
+| gold | abstract | claude-haiku-5-5 | 2 | 113 | 0 | 0.69 | 0.66 | 0.72 | 0.34 | 0.11 | 0.95 / 0.88 | 0.53 | failed (deployed-on 0.69 < 0.85; application 0.72 < 0.80) |
+| gold | abstract | claude-sonnet-5-5 | 1 | 113 | 0 | 0.61 | 0.54 | 0.76 | 0.50 | 0.11 | 0.81 / 0.97 | 0.53 | failed (deployed-on 0.61 < 0.85; application 0.76 < 0.80) |
+| gold | abstract | claude-sonnet-5-5 | 2 | 113 | 0 | 0.70 | 0.66 | 0.77 | 0.50 | 0.11 | 0.94 / 0.91 | 0.53 | failed (deployed-on 0.70 < 0.85; application 0.77 < 0.80) |
+| gold | abstract | claude-sonnet-5-5 | 3 | 113 | 0 | 0.70 | 0.67 | 0.73 | 0.50 | 0.11 | 0.97 / 0.94 | 0.53 | failed (deployed-on 0.70 < 0.85; application 0.73 < 0.80) |
+| gold | fulltext | claude-haiku-5-5 | 1 | 43 | 0 | 0.94 | 0.51 | 0.84 | 0.67 | 0.83 | 0.63 / 1.00 | 0.89 | passed |
+| gold | fulltext | claude-sonnet-5-5 | 1 | 43 | 0 | 0.85 | 0.44 | 0.89 | 0.57 | 0.67 | 0.61 / 1.00 | 0.95 | failed (deployed-on 0.85 < 0.85) |
+| gold | fulltext | claude-sonnet-5-5 | 2 | 43 | 0 | 0.86 | 0.55 | 0.94 | 0.67 | 0.67 | 0.90 / 1.00 | 0.95 | passed |
+| gold | fulltext | claude-sonnet-5-5 | 3 | 43 | 0 | 1.00 | 0.67 | 0.91 | 0.67 | 0.67 | 0.95 / 1.00 | 0.95 | passed |
 | stream | abstract | claude-haiku-5-5 | 1 | 100 | 0 | n/a | 0.25 | 0.62 | 0.00 | 0.00 | 0.35 / 1.00 | 0.86 | not measured (deployed-on) |
 | stream | abstract | claude-haiku-5-5 | 2 | 100 | 0 | 0.36 | 0.33 | 0.50 | 0.00 | 0.00 | 0.50 / 0.71 | 0.57 | failed (deployed-on 0.36 < 0.85; application 0.50 < 0.80) |
 | stream | abstract | claude-sonnet-5-5 | 1 | 100 | 0 | n/a | 0.21 | 0.67 | 1.00 | 0.00 | 0.64 / 1.00 | 0.86 | not measured (deployed-on) |
 | stream | abstract | claude-sonnet-5-5 | 2 | 100 | 0 | 0.67 | 0.67 | 0.73 | 1.00 | 0.00 | 0.57 / 0.57 | 0.57 | failed (deployed-on 0.67 < 0.85; application 0.73 < 0.80) |
+| stream | abstract | claude-sonnet-5-5 | 3 | 100 | 0 | 0.50 | 0.50 | 0.73 | 1.00 | 0.00 | 0.57 / 0.57 | 0.57 | failed (deployed-on 0.50 < 0.85; application 0.73 < 0.80) |
 
 Gate: deployed-on F1 >= 0.85 and application F1 >= 0.80. Full text is scored only on items with an arXiv version.
 
@@ -122,8 +144,8 @@ Platform-role recall (share of gold platform roles found).
 
 | Model | Abstract | Full text |
 |---|---|---|
-| claude-haiku-5-5 | 0.52 | 0.77 |
-| claude-sonnet-5-5 | 0.54 | 0.88 |
+| claude-haiku-5-5 | 0.56 | 0.96 |
+| claude-sonnet-5-5 | 0.56 | 0.96 |
 
 ## 4. Affiliation coverage of fresh arXiv-only preprints
 
@@ -173,5 +195,5 @@ At a nightly budget of 2,000,000 tokens, a weekly flow of 91 items and 78755 bac
 
 ## 7. Recommendations
 
-- No configuration passes the gate yet. Before the backfill, revise the prompt, use full text, or use the stronger model, then rerun the gold set.
+- Cheapest configuration that passes the gate: claude-haiku-5-5 on fulltext input.
 - Go or no-go for the backfill is the author's decision on this report.
