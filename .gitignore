@@ -6,3 +6,5 @@ __pycache__/
 eval/results/raw/
 eval/cache/
 .env
+_site/
+data/aggregates/
