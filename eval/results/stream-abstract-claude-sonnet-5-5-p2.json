@@ -1,0 +1,3216 @@
+{
+ "set": "stream",
+ "input": "abstract",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "2",
+ "started": "2026-12-06T11:00:02Z",
+ "predictions": [
+  {
+   "item_id": "doi-10.1007-978-981-97-9613-7-4",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3734,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.21203-rs.3.rs-3909867-v1",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3938,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.11113-ijic.v15n2.547",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4263,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "openalex-W7165254272",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4203,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-ted.2025.3556101",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4214,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.microc.2024.110624",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3782,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.56975-ijvra.v4i4.703912",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4232,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icrteect67512.2025.11448927",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "gate number recognition",
+      "evidence": "automatically recognize the number of the gate and taxi to it",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4094,
+    142
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3389-fped.2026.1900528",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4556,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icpads63350.2024.00050",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4279,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-ap-s-inc-usnc-ursi52054.2024.10685868",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4023,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2404.16208",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "512 neuromorphic core MNIST inference application",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4267,
+    143
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2402.13949",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4192,
+    107
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "openalex-W7221159134",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4080,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1186-s10033-024-01098-2",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4185,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.7600-jpfsm.2026.1517",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4184,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-ic-cgu67042.2025.11337995",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "machine learning algorithms such as Random Forest (RF) and Support Vector Machine (SVM) identify anomalous network behaviors indicative of potential attacks",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4096,
+    177
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2510.14054",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "natural language understanding",
+      "evidence": "personalized natural language understanding (NLU) applications on downstream tasks",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4115,
+    149
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-032-29699-3-22",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3809,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-031-89518-0-4",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3795,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1371-journal.pone.0343275",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4123,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.55248-gengpi.07.1126.36044",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4226,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-jiot.2026.3710270",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "multiagent consensus control",
+      "evidence": "Achieving consensus in nonlinear multiagent systems (MASs) under strict communication and resource constraints",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4229,
+    173
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.56741-jnest.v4i03.1272",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "human activity recognition",
+      "evidence": "gait phase classification was performed using the Hidden Markov Model (HMM)",
+      "entity_id": "har"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4390,
+    297
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icsccc69031.2026.11599972",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "intrusion detection a significant challenge",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4253,
+    138
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-ccic68129.2026.11486153",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "biomedical signals",
+      "evidence": "predict CKD progression",
+      "entity_id": "ecg-biomedical"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4465,
+    133
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icufn69619.2026.11628507",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3979,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.62517-jbdc.202601222",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4119,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-iscas56072.2025.11044102",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3992,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-mwscas53549.2025.11244581",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "nRF52832",
+      "role": "deployed-on",
+      "evidence": "we implemented it in the MCU (nRF52832) using the MIT-BIH ECG dataset as input",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "biomedical signals",
+      "evidence": "wearable devices for electrophysiological (ExG) processing",
+      "entity_id": "ecg-biomedical"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4196,
+    422
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-tce.2025.3571817",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4122,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1002-adfm.202515120",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4275,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1002-smll.202508255",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4234,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-islped65674.2025.11261705",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4172,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.isci.2024.111737",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4116,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.57033-mijournals-2026-10-0397",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4085,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-iros60139.2025.11247390",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "DVS128 Gesture, and CIFAR10-DVS datasets",
+      "entity_id": "gesture-dvs"
+     },
+     {
+      "name": "human activity recognition",
+      "evidence": "Event-based Action Recognition",
+      "entity_id": "har"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4198,
+    190
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3390-s25175594",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4035,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1002-adrr.202500052",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4360,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1117-12.3080829",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4317,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.55670-fpll.futech.5.3.4",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4128,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-isc266238.2025.11293319",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "real-time anomaly detection capabilities",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4161,
+    139
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2409.17029",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "downstream computer vision tasks, including object detection, panoramic segmentation, optical flow estimation, and monocular depth estimation",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4185,
+    163
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1038-s41598-026-65987-3",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "demonstrate device-assisted, STDP-inspired learning in a simple spike-based image-classification task",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4256,
+    471
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-drc66027.2025.11105763",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4031,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2304.09500",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Experimental results on CIFAR100, Tiny-imagenet and DVS-Gesture",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "Experimental results on CIFAR100, Tiny-imagenet and DVS-Gesture",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "distillation",
+     "pruning",
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4182,
+    223
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icftic64248.2024.10912869",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "human activity recognition",
+      "evidence": "Human activity recognition (HAR) tasks based on deep learning",
+      "entity_id": "har"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4031,
+    157
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.58721-rjetcs.v2i1.463",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4048,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1007-s10791-026-10259-x",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "AR fashion design interaction with smart wearables",
+      "evidence": "multimodal sensor data fusion and real-time AR (augmented reality) rendering method based on long short term memory (LSTM) network",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4147,
+    175
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2403.06670",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "significant improvements of 4.82% and 5.92% on TinyImageNet and ImageNet-Subset",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4231,
+    158
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.32628-ijsrset2613273",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4085,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-sceecs64059.2025.10941284",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Raspberry Pi 4",
+      "role": "deployed-on",
+      "evidence": "deployed on a low-resource device, the Raspberry Pi 4",
+      "entity_id": "raspberry-pi-4"
+     }
+    ],
+    "applications": [
+     {
+      "name": "retinal disease classification",
+      "evidence": "efficient approach for retinal disease classification using lightweight convolutional neural networks",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "pruning",
+     "ptq"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": true,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4085,
+    221
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-iscid63852.2024.00030",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4265,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-acp-ipoc63121.2024.10809547",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3830,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.14569-ijacsa.2026.0170521",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "environmental monitoring",
+      "evidence": "DeepEdgeNet, a distributed DL and Machine Learning (ML) framework for environmental monitoring systems",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4332,
+    166
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.5281-zenodo.23809963",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4482,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2512.15829",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "dynamic vision",
+      "evidence": "dynamic vision tasks",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "autonomous driving prediction",
+      "evidence": "In autonomous driving, IPNet reduces prediction errors by 12.4% versus recurrent networks.",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4101,
+    191
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1136-bmjopen-2026-121916",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4373,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-cvidl70130.2026.11637667",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "Fine-grained fire detection in highly complex environments",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4280,
+    140
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.sbsr.2026.100974",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "joint torque estimation",
+      "evidence": "noninvasive measurement of joint torque",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4429,
+    138
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-inecce64959.2025.11150902",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3975,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.63322-y3bfp253",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "This framework leverages anomaly detection, behavioral analytics, and predictive threat modeling",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4292,
+    154
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.5281-zenodo.22205641",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3760,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1109-icdcece65353.2025.11035202",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4191,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1038-s41563-026-02510-z",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4083,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.5281-zenodo.18151505",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "synthesis-only",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "weather prediction",
+      "evidence": "hardware accelerator for weather prediction based on linear regression",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [
+     {
+      "name": "Vitis HLS",
+      "evidence": "implemented using Vitis High-Level Synthesis (HLS)",
+      "entity_id": null
+     }
+    ],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4032,
+    435
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.55041-ijcope.v2i3.238",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4223,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.21203-rs.3.rs-10581534-v1",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "synthesis-only",
+    "platforms": [
+     {
+      "name": "Zynq-7020",
+      "role": "deployed-on",
+      "evidence": "a synthesized, resource-verified FPGA implementation (Zynq-7020) of the network's first block",
+      "entity_id": "xilinx-zynq"
+     }
+    ],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "Autonomous detection of Low-Slow-Small (LSS) UAVs on edge devices",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4380,
+    221
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.5281-zenodo.18905045",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4218,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1097-pxr.0000000000000379",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4260,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-access.2024.3409355",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4517,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icsit70359.2026.11765198",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "biomedical signals",
+      "evidence": "wearable sensors to perpetually monitor vital cardiac functions which include heart rate and electrocardiogram (ECG) measurements",
+      "entity_id": "ecg-biomedical"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4048,
+    168
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-jphotov.2024.3355406",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4156,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1145-3678015.3680487",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4058,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-wimob70978.2026.11777925",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4468,
+    336
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-dsd64264.2024.00088",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4131,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-tmc.2025.3567549",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4346,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2612.03410",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4166,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1177-15459683261454945",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4335,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.52058-2786-6025-2025-9-50-1539-1550",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4829,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.mejo.2025.106674",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3760,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-2611.14748",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "Ptychographic reconstruction",
+      "evidence": "We evaluate UniPipe on a real-world Ptychographic reconstruction workflow with sensor rates up to 5000 patterns/sec.",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4380,
+    183
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icn64251.2024.10865906",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "Xilinx's FPGA core board",
+      "role": "deployed-on",
+      "evidence": "based on Xilinx's FPGA core board, completes the control of the OV5640 camera",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "The YOLOv5 network, trained using the COCO dataset, is utilized as the core network",
+      "entity_id": "object-detection"
+     },
+     {
+      "name": "civil aircraft detection and tracking",
+      "evidence": "DeepSORT is employed to track and record the status of civil aircraft targets",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3934,
+    272
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1145-3827611",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4189,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.procs.2026.10.547",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "trains intrusion-detection models across Internet of Things (IoT) devices",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4160,
+    150
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.46632-jeae-5-1-7",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4095,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.51483-ijaiml.6.11s.2026.881-892",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4268,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icce67443.2026.11449817",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4132,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.56726-irjmets80051",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4107,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3390-computation13100227",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "employs the optimized ANN model to detect and classify anomalous traffic patterns",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4171,
+    150
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.47637-sienna.v5i2.1645",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4120,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.2139-ssrn.7306798",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "estimated",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "smart order routing",
+      "evidence": "Smart order routers (SORs) in fragmented equity markets face a latency-flexibility-compliance trilemma",
+      "entity_id": null
+     },
+     {
+      "name": "regime shift detection",
+      "evidence": "Regime shifts are detected at F1 = 0.86 within 94 ns",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4777,
+    212
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.26877-asset.v8i2.2164",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4185,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icce-asia67487.2025.11263708",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3983,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-aiea62095.2024.10692402",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4018,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1063-5.0243342",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "radar",
+      "evidence": "next-generation RADAR applications",
+      "entity_id": "radar"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4294,
+    130
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2607.21365",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4372,
+    105
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-noms59830.2024.10575442",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "IoT device identification",
+      "evidence": "we explore a machine learning (ML) based approach for identification of IoT devices",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4091,
+    148
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icsit65336.2025.11295213",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "proactive detection of unusual patterns in sensor energy values in any IoT network",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4168,
+    149
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1088-2631-7990-aea53e",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4229,
+    105
+   ],
+   "input_mode": "abstract"
+  }
+ ],
+ "skipped": [],
+ "scores": {
+  "items": 100,
+  "untagged": 0,
+  "platform_role": {
+   "tp": 2,
+   "fp": 2,
+   "fn": 0,
+   "p": 0.5,
+   "r": 1.0,
+   "f1": 0.6666666666666666,
+   "n": 100
+  },
+  "application": {
+   "tp": 4,
+   "fp": 2,
+   "fn": 1,
+   "p": 0.6666666666666666,
+   "r": 0.8,
+   "f1": 0.7272727272727272,
+   "n": 7
+  },
+  "precision": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "p": 1.0,
+   "r": 1.0,
+   "f1": 1.0,
+   "n": 1
+  },
+  "toolchain": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 1,
+   "p": null,
+   "r": 0.0,
+   "f1": 0.0,
+   "n": 1
+  },
+  "in_scope": {
+   "tp": 4,
+   "fp": 3,
+   "fn": 3,
+   "p": 0.5714285714285714,
+   "r": 0.5714285714285714,
+   "f1": 0.5714285714285714,
+   "n": 100
+  },
+  "execution_level_accuracy": 0.5714285714285714
+ },
+ "totals": {
+  "input_tokens": 417490,
+  "output_tokens": 13841,
+  "tagged": 100,
+  "untagged": 0
+ },
+ "unresolved": {
+  "platforms": {
+   "nRF52832": 1,
+   "Xilinx's FPGA core board": 1
+  },
+  "toolchains": {
+   "Vitis HLS": 1
+  },
+  "applications": {
+   "gate number recognition": 1,
+   "natural language understanding": 1,
+   "multiagent consensus control": 1,
+   "AR fashion design interaction with smart wearables": 1,
+   "retinal disease classification": 1,
+   "environmental monitoring": 1,
+   "autonomous driving prediction": 1,
+   "joint torque estimation": 1,
+   "weather prediction": 1,
+   "Ptychographic reconstruction": 1,
+   "civil aircraft detection and tracking": 1,
+   "smart order routing": 1,
+   "regime shift detection": 1,
+   "IoT device identification": 1
+  }
+ },
+ "updated": "2026-12-06T11:06:05Z"
+}

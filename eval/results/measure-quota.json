@@ -1,0 +1,39 @@
+{
+ "nightly_tokens": 2000000,
+ "weekly_post": 91,
+ "backfill_items": 78755,
+ "by_run": {
+  "claude-haiku-5-5/abstract": {
+   "items": 100,
+   "mean_input": 4195.41,
+   "mean_output": 375.64,
+   "items_per_night": 437,
+   "nights_weekly": 1,
+   "nights_backfill": 181
+  },
+  "claude-sonnet-5-5/abstract": {
+   "items": 100,
+   "mean_input": 4174.9,
+   "mean_output": 138.41,
+   "items_per_night": 463,
+   "nights_weekly": 1,
+   "nights_backfill": 171
+  },
+  "claude-haiku-5-5/fulltext": {
+   "items": 43,
+   "mean_input": 25699.302325581397,
+   "mean_output": 1304.2790697674418,
+   "items_per_night": 74,
+   "nights_weekly": 2,
+   "nights_backfill": 1065
+  },
+  "claude-sonnet-5-5/fulltext": {
+   "items": 43,
+   "mean_input": 26020.906976744187,
+   "mean_output": 394.09302325581393,
+   "items_per_night": 75,
+   "nights_weekly": 2,
+   "nights_backfill": 1051
+  }
+ }
+}
