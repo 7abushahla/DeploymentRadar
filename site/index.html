@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deployment Radar</title>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><a href="index.html">Deployment Radar</a></div>
+  <nav><a href="index.html" aria-current="page">Home</a><a href="papers.html">Papers</a><a href="https://github.com/7abushahla/DeploymentRadar">Source</a></nav>
+</header>
+<main>
+  <section id="filters" class="filters" aria-label="Filters">
+    <div class="chips" data-filter="group">
+      <button data-value="all" class="on">Conventional + neuromorphic</button>
+      <button data-value="conventional">Conventional</button>
+      <button data-value="neuromorphic">Neuromorphic</button>
+    </div>
+    <div class="chips" data-filter="window">
+      <button data-value="12m" class="on">Last 12 months</button>
+      <button data-value="3y">3 years</button>
+      <button data-value="all">All years</button>
+    </div>
+    <p id="status" class="muted small" role="status"></p>
+  </section>
+
+  <section class="grid">
+    <article id="panel-1" class="p span3"><h2>Deployment papers this week</h2><div class="big" data-k="papers_this_week">–</div><div class="sub" data-k="papers_sub"></div><a class="open" href="papers.html">New papers</a></article>
+    <article id="panel-2" class="p span3"><h2>Announcements this week</h2><div class="big">–</div><div class="sub">News arrives in Phase 3</div></article>
+    <article id="panel-3" class="p span3"><h2>New platforms, 90 days</h2><div class="big" data-k="new_platforms_90d">–</div><div class="sub" data-k="new_platforms_sub"></div></article>
+    <article id="panel-4" class="p span3"><h2>Active groups, 12 months</h2><div class="big">–</div><div class="sub">The map arrives in Phase 4</div></article>
+
+    <article id="panel-5" class="p span7"><h2>Who is publishing, and where</h2><div class="placeholder">The map of active groups arrives in Phase 4.</div></article>
+    <article id="panel-6" class="p span5 trend"><h2>Platform leaderboard</h2><p class="desc">Share of deployment papers; change against the previous window in points</p><div class="chart"></div></article>
+
+    <article id="panel-7" class="p span6 trend"><h2>Deployment papers per year, by platform class</h2><div class="toggle" data-toggle="counts"><button data-value="counts" class="on">Counts</button><button data-value="shares">Shares</button></div><div class="chart"></div></article>
+    <article id="panel-8" class="p span6 trend"><h2>What runs on what</h2><p class="desc">Application by platform class. Pale cells are candidate gaps.</p><div class="chart"></div></article>
+
+    <article id="panel-9" class="p span4 trend"><h2>Precision in deployments</h2><div class="chart"></div></article>
+    <article id="panel-10" class="p span4 trend"><h2>Toolchains and frameworks</h2><div class="chart"></div></article>
+    <article id="panel-13" class="p span4"><h2>Emerging</h2><div class="placeholder">The watch list arrives in Phase 5.</div></article>
+
+    <article id="panel-11" class="p span6"><h2>News</h2><div class="placeholder">Chips, kits, tools, funding and acquisitions arrive in Phase 3.</div></article>
+    <article id="panel-12" class="p span6"><h2>New papers</h2><ol class="papers"></ol><a class="open" href="papers.html">All papers</a></article>
+  </section>
+  <p class="muted small foot" id="foot"></p>
+</main>
+<script src="assets/charts.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>

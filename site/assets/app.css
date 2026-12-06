@@ -1,0 +1,46 @@
+:root { --surface:#ffffff; --card:#f6f7f8; --text:#191919; --muted:#666666; --grid:#e3e3e3; --line:#d0d0d0;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#6a4ce2; --neuro:#6a4ce2; --on:#257de0;
+  --up:#008a17; --down:#c0392b; }
+@media (prefers-color-scheme: dark) { :root { --surface:#191919; --card:#222324; --text:#efefef; --muted:#9c9c9c;
+  --grid:#333333; --line:#444444; --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#9887ef; --neuro:#9887ef;
+  --on:#338ced; --up:#0aac23; --down:#e5675a; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--surface); color:var(--text); font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+a { color:var(--on); text-decoration:none; } a:hover { text-decoration:underline; }
+.top { display:flex; justify-content:space-between; align-items:center; padding:12px 20px; border-bottom:1px solid var(--line); }
+.brand a { color:var(--text); font-weight:700; font-size:17px; } nav a { margin-left:16px; color:var(--muted); } nav a[aria-current] { color:var(--text); }
+main { max-width:1240px; margin:0 auto; padding:16px 20px 48px; }
+.filters { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px; }
+.chips, .toggle { display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; }
+.chips button, .toggle button { background:none; border:0; color:var(--text); padding:5px 12px; font:inherit; cursor:pointer; }
+.chips button.on, .toggle button.on { background:var(--on); color:#fff; }
+.toggle { float:right; margin-top:-30px; font-size:12px; }
+.grid { display:grid; grid-template-columns:repeat(12,1fr); gap:12px; }
+.p { background:var(--card); border-radius:10px; padding:12px 14px; min-width:0; position:relative; }
+.p h2 { font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 8px; font-weight:600; }
+.span3{grid-column:span 3}.span4{grid-column:span 4}.span5{grid-column:span 5}.span6{grid-column:span 6}.span7{grid-column:span 7}
+@media (max-width:900px){ .span3,.span4,.span5,.span6,.span7{grid-column:span 12} }
+.big { font-size:30px; font-weight:700; line-height:1.1; } .sub, .desc, .muted { color:var(--muted); } .small { font-size:12px; }
+.desc { margin:-4px 0 8px; font-size:12px; }
+.open { display:inline-block; margin-top:6px; font-size:12px; }
+.placeholder { color:var(--muted); border:1px dashed var(--line); border-radius:8px; padding:28px 12px; text-align:center; }
+.pending { color:var(--muted); font-size:13px; padding:20px 8px; text-align:center; }
+svg { width:100%; height:auto; display:block; overflow:visible; }
+.axis { fill:var(--muted); font-size:10px; } .gridline { stroke:var(--grid); stroke-width:1; }
+.mark:hover { opacity:.8; }
+table.lb { width:100%; border-collapse:collapse; font-size:13px; } table.lb td { padding:3px 4px; border-bottom:1px solid var(--grid); }
+table.lb td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.barcell { width:40%; } .barcell span { display:inline-block; height:8px; border-radius:2px; background:var(--s1); vertical-align:middle; }
+.barcell span.neuromorphic { background:var(--neuro); }
+.up { color:var(--up); } .down { color:var(--down); }
+table.heat { border-collapse:separate; border-spacing:2px; font-size:12px; width:100%; }
+table.heat td { text-align:center; padding:4px 2px; border-radius:3px; } table.heat th { font-weight:500; color:var(--muted); font-size:11px; text-align:center; }
+table.heat td.rowh { text-align:left; color:var(--text); }
+.legend { display:flex; flex-wrap:wrap; gap:10px; font-size:11px; color:var(--muted); margin-top:4px; }
+.legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; vertical-align:-1px; }
+ol.papers { list-style:none; margin:0; padding:0; } ol.papers li { padding:5px 0; border-bottom:1px dashed var(--grid); }
+.tag { display:inline-block; font-size:11px; border:1px solid var(--line); border-radius:9px; padding:0 6px; margin:2px 2px 0 0; color:var(--muted); }
+.tag.platform { color:var(--s1); border-color:var(--s1); } .tag.neuromorphic { color:var(--neuro); border-color:var(--neuro); }
+.review { font-size:11px; color:var(--muted); } .review.checked { color:var(--up); }
+details.numbers { margin-top:6px; font-size:12px; } details.numbers table { border-collapse:collapse; } details.numbers td, details.numbers th { padding:1px 8px 1px 0; text-align:right; }
+.foot { margin-top:18px; }
