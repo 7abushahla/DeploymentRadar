@@ -9,7 +9,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 from time import mktime
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 import feedparser
 import httpx
@@ -20,6 +20,8 @@ from pipeline.measure.common import write
 
 COMMON_PATHS = ("/feed", "/rss", "/rss.xml", "/news/rss", "/feed.xml")
 _LINK = re.compile(r"<link[^>]+>", re.IGNORECASE)
+_SCRIPT_URL = re.compile(r"https?://[^\s\"'<>\\]+?(?:rss|atom|feed)[^\s\"'<>\\]*", re.IGNORECASE)
+_CLIENT_MARKERS = ("__NEXT_DATA__", "id=\"__next\"", "ng-version", "data-reactroot", "id=\"app\"></div>")
 
 
 def _feed_links(html: str, base: str) -> list[str]:
@@ -48,7 +50,7 @@ def _parse(client: httpx.Client, url: str) -> dict | None:
 def probe_one(client: httpx.Client, vendor: dict) -> dict:
     url = vendor["newsroom_url"]
     row = {"id": vendor["id"], "name": vendor["name"], "newsroom_url": url, "page_status": None, "feed_url": None,
-           "method": None, "entries": None, "newest_entry": None}
+           "method": None, "entries": None, "newest_entry": None, "client_rendered": None}
     try:
         html = get_text(client, url, min_interval=0.5, retries=0)
         row["page_status"] = 200
@@ -56,7 +58,14 @@ def probe_one(client: httpx.Client, vendor: dict) -> dict:
         row["page_status"] = exc.status
         html = ""
     candidates = [(u, "link-tag") for u in _feed_links(html, url)]
+    candidates += [(u.rstrip("\\/"), "page-script") for u in dict.fromkeys(_SCRIPT_URL.findall(html))
+                   if not re.search(r"feedback|\.(js|css|png|svg|jpg)(\?|$)", u, re.I)][:8]
     candidates += [(url.rstrip("/") + p, "common-path") for p in COMMON_PATHS]
+    parts = urlsplit(url)
+    root = f"{parts.scheme}://{parts.netloc}"
+    if root.rstrip("/") != url.rstrip("/"):
+        candidates += [(root + p, "site-root") for p in COMMON_PATHS]
+    row["client_rendered"] = any(m in html for m in _CLIENT_MARKERS)
     for candidate, method in candidates:
         parsed = _parse(client, candidate)
         if parsed:
@@ -78,7 +87,9 @@ def main() -> None:
     from pipeline.config import REPO_ROOT
     from pipeline.http import make_client
 
-    print(write("feeds", probe(make_client(timeout=10.0), REPO_ROOT / "data" / "sources.yaml")))
+    client = make_client(timeout=10.0)
+    client.headers["User-Agent"] = "Mozilla/5.0 (compatible; DeploymentRadar/0.1; +https://github.com/7abushahla/DeploymentRadar)"
+    print(write("feeds", probe(client, REPO_ROOT / "data" / "sources.yaml")))
 
 
 if __name__ == "__main__":

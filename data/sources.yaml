@@ -1,17 +1,23 @@
 # Source registry. Vendors: newsroom pages probed for RSS or Atom feeds (pipeline.measure.feeds).
 # URLs are the vendors' public newsroom or press pages as of December 2026; the probe reports any that fail.
 vendors:
-  - {id: brainchip, name: BrainChip, newsroom_url: "https://brainchip.com/news/"}
+  # BrainChip: brainchip.com/feed/ carries blog posts only; press releases on /media/ have no feed (page reader).
+  - {id: brainchip, name: BrainChip, newsroom_url: "https://brainchip.com/media/"}
   - {id: greenwaves, name: GreenWaves Technologies, newsroom_url: "https://greenwaves-technologies.com/news/"}
-  - {id: texas-instruments, name: Texas Instruments, newsroom_url: "https://news.ti.com/"}
+  # TI: the old news.ti.com RSS feeds now redirect to an HTML page, and the release list is rendered by JavaScript.
+  # Phase 3 needs a headless page reader or news-search feeds for TI.
+  - {id: texas-instruments, name: Texas Instruments, newsroom_url: "https://www.ti.com/en-us/about-ti/newsroom/news-releases.html"}
+  # Analog Devices drops non-browser connections; headless Chrome reads the release list (checked 2026-12-06).
   - {id: analog-devices, name: Analog Devices, newsroom_url: "https://www.analog.com/en/newsroom.html"}
   - {id: st, name: STMicroelectronics, newsroom_url: "https://newsroom.st.com/"}
-  - {id: nxp, name: NXP, newsroom_url: "https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM"}
+  - {id: nxp, name: NXP, newsroom_url: "https://media.nxp.com/media-center/press-releases/"}
   - {id: renesas, name: Renesas, newsroom_url: "https://www.renesas.com/en/about/newsroom"}
   - {id: infineon, name: Infineon, newsroom_url: "https://www.infineon.com/cms/en/about-infineon/press/"}
   - {id: nordic, name: Nordic Semiconductor, newsroom_url: "https://www.nordicsemi.com/Nordic-news"}
-  - {id: espressif, name: Espressif, newsroom_url: "https://www.espressif.com/en/news"}
+  - {id: espressif, name: Espressif, newsroom_url: "https://www.espressif.com/en/company/newsroom/news"}
   - {id: silicon-labs, name: Silicon Labs, newsroom_url: "https://news.silabs.com/"}
+  # Microchip and Intel answer automated requests with 403; Analog Devices and GreenWaves do not answer them.
+  # These four need a headless browser or news-search feeds in Phase 3.
   - {id: microchip, name: Microchip, newsroom_url: "https://www.microchip.com/en-us/about/news-releases"}
   - {id: ambiq, name: Ambiq, newsroom_url: "https://ambiq.com/news/"}
   - {id: alif, name: Alif Semiconductor, newsroom_url: "https://alifsemi.com/news/"}
@@ -19,8 +25,9 @@ vendors:
   - {id: arm, name: Arm, newsroom_url: "https://newsroom.arm.com/"}
   - {id: intel, name: Intel (neuromorphic), newsroom_url: "https://newsroom.intel.com/"}
   - {id: synsense, name: SynSense, newsroom_url: "https://www.synsense.ai/news/"}
-  - {id: innatera, name: Innatera, newsroom_url: "https://innatera.com/news"}
-  - {id: spinncloud, name: SpiNNcloud Systems, newsroom_url: "https://spinncloud.com/news/"}
+  - {id: innatera, name: Innatera, newsroom_url: "https://www.innatera.com/newsroom/"}
+  # SpiNNcloud rebranded as Sparxity on 28 October 2026; spinncloud.com redirects to sparxity.ai.
+  - {id: sparxity, name: Sparxity (formerly SpiNNcloud), newsroom_url: "https://www.sparxity.ai/blog"}
   - {id: prophesee, name: Prophesee, newsroom_url: "https://www.prophesee.ai/news/"}
   - {id: hailo, name: Hailo, newsroom_url: "https://hailo.ai/company-overview/newsroom/"}
   - {id: axelera, name: Axelera AI, newsroom_url: "https://axelera.ai/news"}

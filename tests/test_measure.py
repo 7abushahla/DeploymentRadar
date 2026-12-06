@@ -105,3 +105,21 @@ def test_quota_nights_rounds_up(tmp_path):
     assert row["items_per_night"] == 1_000_000 // 3480
     assert row["nights_backfill"] == -(-10_001 // row["items_per_night"])
     assert row["nights_weekly"] == -(-700 // row["items_per_night"])
+
+
+def test_feed_found_inside_page_script(tmp_path):
+    c = _feed_client({"/newsroom": "page_script_feed.html", "/releases?pagetemplate=rss": "rss.xml"})
+    v = feeds.probe(c, _sources(tmp_path, "https://vendor.example/newsroom"))["vendors"][0]
+    assert v["feed_url"] == "https://news.vendor.example/releases?pagetemplate=rss" and v["method"] == "page-script"
+
+
+def test_feed_found_at_site_root(tmp_path):
+    c = _feed_client({"/en/newsroom": "page_plain.html", "vendor.example/feed": "rss.xml"})
+    v = feeds.probe(c, _sources(tmp_path, "https://vendor.example/en/newsroom"))["vendors"][0]
+    assert v["feed_url"] == "https://vendor.example/feed" and v["method"] == "site-root"
+
+
+def test_client_rendered_page_is_flagged(tmp_path):
+    c = _feed_client({"/newsroom": "page_script_feed.html"})
+    v = feeds.probe(c, _sources(tmp_path, "https://vendor.example/newsroom"))["vendors"][0]
+    assert v["feed_url"] is None and v["client_rendered"] is True
