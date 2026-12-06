@@ -188,7 +188,7 @@
       "name": "eIQ Neutron NPU",
       "role": "deployed-on",
       "evidence": "deployed on the MCXN947 microcontroller both using its eIQ Neutron NPU accelerator and the ARM Cortex-M33 CPU",
-      "entity_id": null
+      "entity_id": "nxp-mcxn94"
      },
      {
       "name": "ARM Cortex-M33",
@@ -330,7 +330,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "the Spikey system [ 20 ] supports the emulation of 384 neurons",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "BrainScaleS",
@@ -342,13 +342,13 @@
       "name": "SpiNN3",
       "role": "deployed-on",
       "evidence": "The smaller SpiNN3 system is composed of four chips",
-      "entity_id": null
+      "entity_id": "spinnaker"
      },
      {
       "name": "SpiNN5",
       "role": "deployed-on",
       "evidence": "the larger SpiNN5 board consists of 48 chips",
-      "entity_id": null
+      "entity_id": "spinnaker"
      },
      {
       "name": "SpiNNaker",
@@ -402,7 +402,7 @@
       "name": "DYNAPs",
       "role": "mentioned",
       "evidence": "DYNAPs [ 15 ]",
-      "entity_id": null
+      "entity_id": "dynap-se"
      }
     ],
     "applications": [
@@ -1067,7 +1067,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "We benchmark the converted network running on Loihi 2 against the original ANN network running on a Jetson Xavier edge AI accelerator",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      },
      {
       "name": "Jetson Nano",
@@ -2050,7 +2050,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "our method on Loihi consumed 75 times less energy per inference as compared to DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      },
      {
       "name": "E5-1660 CPU",
@@ -2139,7 +2139,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "Jetson TX2 ( [ 53 ] Alg. 1 + personal communication with author)",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -2226,7 +2226,7 @@
       "name": "MOVIDIUS",
       "role": "compared-against",
       "evidence": "MOVIDIUS [ 1 ] 210 647 437 1.5 2.2",
-      "entity_id": null
+      "entity_id": "intel-movidius"
      },
      {
       "name": "LOIHI",
@@ -2360,7 +2360,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "ODIN, a 0.086-mm 2 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS",
-      "entity_id": null
+      "entity_id": "odin-asic"
      },
      {
       "name": "TrueNorth",
@@ -2425,7 +2425,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "we demonstrate MorphIC, a quad-core binary-weight digital neuromorphic processor",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      },
      {
       "name": "TrueNorth",
@@ -2754,21 +2754,30 @@
   "items": 43,
   "untagged": 0,
   "platform_role": {
-   "tp": 20,
-   "fp": 50,
-   "fn": 6,
-   "p": 0.2857142857142857,
-   "r": 0.7692307692307693,
-   "f1": 0.41666666666666663,
+   "tp": 23,
+   "fp": 44,
+   "fn": 1,
+   "p": 0.34328358208955223,
+   "r": 0.9583333333333334,
+   "f1": 0.5054945054945055,
+   "n": 43
+  },
+  "deployed_on": {
+   "tp": 22,
+   "fp": 3,
+   "fn": 0,
+   "p": 0.88,
+   "r": 1.0,
+   "f1": 0.9361702127659575,
    "n": 43
   },
   "application": {
-   "tp": 10,
-   "fp": 10,
+   "tp": 16,
+   "fp": 4,
    "fn": 2,
-   "p": 0.5,
-   "r": 0.8333333333333334,
-   "f1": 0.625,
+   "p": 0.8,
+   "r": 0.8888888888888888,
+   "f1": 0.8421052631578948,
    "n": 12
   },
   "precision": {
@@ -2809,28 +2818,21 @@
  "unresolved": {
   "platforms": {
    "LoAS": 2,
-   "Jetson TX2": 2,
    "CPU": 2,
    "GPU": 2,
    "NDP100": 1,
    "VEGA": 1,
-   "eIQ Neutron NPU": 1,
    "Intel Core i5-10210U": 1,
-   "Spikey": 1,
-   "SpiNN3": 1,
-   "SpiNN5": 1,
    "NEST": 1,
    "GeNN": 1,
    "NVIDIA GeForce 1080 TI": 1,
    "Intel Core i7-4710MQ": 1,
    "Braindrop": 1,
-   "DYNAPs": 1,
    "NVIDIA-V100": 1,
    "NVIDIA Tesla V100": 1,
    "SparTen": 1,
    "Gamma": 1,
    "Prosperity": 1,
-   "Jetson Xavier": 1,
    "45nm hardware": 1,
    "Darwin": 1,
    "Nvidia RTX A2000": 1,
@@ -2842,9 +2844,6 @@
    "Tesla K40 GPU": 1,
    "KUKA IIWA": 1,
    "Jetson": 1,
-   "MOVIDIUS": 1,
-   "ODIN": 1,
-   "MorphIC": 1,
    "Seo et al. chip": 1,
    "Intel Core i3-10100F": 1,
    "Alveo U55C": 1
@@ -2882,5 +2881,5 @@
    "tactile digit classification": 1
   }
  },
- "updated": "2026-12-06T10:47:54Z"
+ "updated": "2026-12-06T12:01:52Z"
 }

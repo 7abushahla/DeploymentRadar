@@ -200,7 +200,7 @@
       "name": "eIQ Neutron NPU",
       "role": "deployed-on",
       "evidence": "deployed on the MCXN947 microcontroller both using its eIQ Neutron NPU accelerator",
-      "entity_id": null
+      "entity_id": "nxp-mcxn94"
      },
      {
       "name": "ARM Cortex-M33",
@@ -359,7 +359,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "SpiNNaker",
@@ -401,7 +401,7 @@
       "name": "DYNAPs",
       "role": "mentioned",
       "evidence": "The most prominent representatives of this class of hardware accelerators include the platforms Braindrop [ 16 ], BrainScaleS [ 22 ], DYNAPs [ 15 ], Loihi [ 5 ], SpiNNaker [ 8 ] and Truenorth [ 1 ]",
-      "entity_id": null
+      "entity_id": "dynap-se"
      },
      {
       "name": "Loihi",
@@ -1115,7 +1115,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "we ran the same network as an 16-bit floating point ANN on an NVIDIA Jetson Xavier edge AI board using the TensorRT library",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      },
      {
       "name": "Jetson Nano",
@@ -2193,7 +2193,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      },
      {
       "name": "E5-1660 CPU",
@@ -2282,7 +2282,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "NVIDIA® / Pascal 256 CUDA cores @ 1300 MHz / Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      },
      {
       "name": "11th Gen Intel® Core™ i7-1165G7",
@@ -2362,7 +2362,7 @@
       "name": "SYNS61210",
       "role": "deployed-on",
       "evidence": "Xylo Audio 2 (SYNS61210) Neuromorphic processor device",
-      "entity_id": null
+      "entity_id": "xylo"
      },
      {
       "name": "LOIHI",
@@ -2386,7 +2386,7 @@
       "name": "MOVIDIUS",
       "role": "compared-against",
       "evidence": "MOVIDIUS [ 1 ] 210 647 437 1.5 2.2",
-      "entity_id": null
+      "entity_id": "intel-movidius"
      },
      {
       "name": "CPU",
@@ -2538,7 +2538,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "we present ODIN, a 0.086-mm 2 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS",
-      "entity_id": null
+      "entity_id": "odin-asic"
      },
      {
       "name": "Loihi",
@@ -2568,13 +2568,13 @@
       "name": "ROLLS",
       "role": "compared-against",
       "evidence": "ROLLS [ 23 ] and DYNAPs [ 24 ]",
-      "entity_id": null
+      "entity_id": "rolls"
      },
      {
       "name": "DYNAPs",
       "role": "compared-against",
       "evidence": "ROLLS [ 23 ] and DYNAPs [ 24 ]",
-      "entity_id": null
+      "entity_id": "dynap-se"
      }
     ],
     "applications": [
@@ -2632,7 +2632,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "MorphIC was prototyped in the UMC 8-metal 65-nm low-power (LP) CMOS process.",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      },
      {
       "name": "TrueNorth",
@@ -2662,7 +2662,7 @@
       "name": "DYNAPs",
       "role": "mentioned",
       "evidence": "The same holds for DYNAPs [ 22 ], which also avoids external accesses",
-      "entity_id": null
+      "entity_id": "dynap-se"
      },
      {
       "name": "Neurogrid",
@@ -2674,7 +2674,7 @@
       "name": "ODIN",
       "role": "mentioned",
       "evidence": "based on the strategy we previously proposed for the ODIN SNN in [ 20 ]",
-      "entity_id": null
+      "entity_id": "odin-asic"
      }
     ],
     "applications": [
@@ -3003,21 +3003,30 @@
   "items": 43,
   "untagged": 0,
   "platform_role": {
-   "tp": 20,
-   "fp": 63,
-   "fn": 6,
-   "p": 0.24096385542168675,
-   "r": 0.7692307692307693,
-   "f1": 0.3669724770642202,
+   "tp": 23,
+   "fp": 58,
+   "fn": 1,
+   "p": 0.2839506172839506,
+   "r": 0.9583333333333334,
+   "f1": 0.43809523809523804,
+   "n": 43
+  },
+  "deployed_on": {
+   "tp": 22,
+   "fp": 8,
+   "fn": 0,
+   "p": 0.7333333333333333,
+   "r": 1.0,
+   "f1": 0.846153846153846,
    "n": 43
   },
   "application": {
-   "tp": 10,
-   "fp": 8,
+   "tp": 16,
+   "fp": 2,
    "fn": 2,
-   "p": 0.5555555555555556,
-   "r": 0.8333333333333334,
-   "f1": 0.6666666666666667,
+   "p": 0.8888888888888888,
+   "r": 0.8888888888888888,
+   "f1": 0.8888888888888888,
    "n": 12
   },
   "precision": {
@@ -3057,19 +3066,14 @@
  },
  "unresolved": {
   "platforms": {
-   "DYNAPs": 3,
    "neuromorphic hardware": 2,
    "LoAS": 2,
-   "Jetson TX2": 2,
    "GPU": 2,
-   "ODIN": 2,
    "NDP100": 1,
    "VEGA": 1,
    "Raspberry Pi Zero 2": 1,
-   "eIQ Neutron NPU": 1,
    "Intel Core i5-10210U": 1,
    "event-driven neuromorphic hardware": 1,
-   "Spikey": 1,
    "NEST": 1,
    "GeNN": 1,
    "NVIDIA GeForce 1080 TI GPU": 1,
@@ -3085,7 +3089,6 @@
    "C-DNN": 1,
    "NEBULA": 1,
    "EPHA": 1,
-   "Jetson Xavier": 1,
    "Darwin": 1,
    "Xpikeformer": 1,
    "Nvidia RTX A2000": 1,
@@ -3098,14 +3101,10 @@
    "Tesla K40 GPU": 1,
    "11th Gen Intel® Core™ i7-1165G7": 1,
    "GeForce MX550": 1,
-   "SYNS61210": 1,
    "Jetson": 1,
-   "MOVIDIUS": 1,
    "CPU": 1,
    "Lakemont x86 CPUs": 1,
    "FPGA": 1,
-   "ROLLS": 1,
-   "MorphIC": 1,
    "Seo et al.": 1,
    "Neurogrid": 1,
    "APEX": 1,
@@ -3145,5 +3144,5 @@
    "pattern classification": 1
   }
  },
- "updated": "2026-12-06T10:47:54Z"
+ "updated": "2026-12-06T12:01:52Z"
 }

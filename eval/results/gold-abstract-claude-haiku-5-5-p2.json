@@ -3549,7 +3549,7 @@
       "name": "μBrain",
       "role": "deployed-on",
       "evidence": "We present an instantiation of the μBrain architecture in a 40 nm CMOS digital chip",
-      "entity_id": null
+      "entity_id": "mubrain"
      }
     ],
     "applications": [
@@ -4560,30 +4560,30 @@
   "items": 113,
   "untagged": 0,
   "platform_role": {
-   "tp": 46,
-   "fp": 15,
-   "fn": 43,
-   "p": 0.7540983606557377,
-   "r": 0.5168539325842697,
-   "f1": 0.6133333333333334,
+   "tp": 48,
+   "fp": 13,
+   "fn": 37,
+   "p": 0.7868852459016393,
+   "r": 0.5647058823529412,
+   "f1": 0.6575342465753424,
    "n": 113
   },
   "deployed_on": {
-   "tp": 44,
-   "fp": 9,
-   "fn": 41,
-   "p": 0.8301886792452831,
-   "r": 0.5176470588235295,
-   "f1": 0.6376811594202898,
+   "tp": 46,
+   "fp": 7,
+   "fn": 35,
+   "p": 0.8679245283018868,
+   "r": 0.5679012345679012,
+   "f1": 0.6865671641791044,
    "n": 113
   },
   "application": {
-   "tp": 24,
-   "fp": 17,
-   "fn": 17,
-   "p": 0.5853658536585366,
-   "r": 0.5853658536585366,
-   "f1": 0.5853658536585366,
+   "tp": 34,
+   "fp": 7,
+   "fn": 19,
+   "p": 0.8292682926829268,
+   "r": 0.6415094339622641,
+   "f1": 0.723404255319149,
    "n": 35
   },
   "precision": {
@@ -4626,7 +4626,6 @@
    "MAX78000's CNN accelerator": 1,
    "microcontroller": 1,
    "Crazyflie": 1,
-   "μBrain": 1,
    "Arduino Due": 1,
    "Intel Compute Stick": 1
   },
@@ -4663,5 +4662,5 @@
    "object tracking and path prediction": 1
   }
  },
- "updated": "2026-12-06T11:35:33Z"
+ "updated": "2026-12-06T12:01:52Z"
 }

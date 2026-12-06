@@ -88,3 +88,12 @@ def test_deployed_on_field_ignores_baselines(reg):
     s = score([_pred("a", platforms=[("GAP9", "gap9", "deployed-on"), ("Loihi 2", "loihi-2", "compared-against")])],
               [_gold("a", platforms=[("GAP9", "gap9", "deployed-on")])], reg)
     assert s["deployed_on"]["f1"] == 1.0 and s["platform_role"]["fp"] == 1
+
+
+def test_unresolved_applications_compare_as_other(reg):
+    golds = [{"item": {"id": "a"}, "expected": {"in_scope": True, "execution_level": "measured-on-device", "platforms": [],
+              "applications": [{"name": "wireless symbol detection", "entity_id": None}], "precision": None, "toolchains": None}}]
+    preds = [{"item_id": "a", "status": "tagged", "tags": {"in_scope": True, "execution_level": "measured-on-device",
+              "platforms": [], "applications": [{"name": "wireless communication symbol detection", "entity_id": None,
+              "evidence": "x"}], "precision": [], "toolchains": []}}]
+    assert score(preds, golds, reg)["application"]["tp"] == 1

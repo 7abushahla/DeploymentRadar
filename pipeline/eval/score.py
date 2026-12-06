@@ -12,6 +12,11 @@ def _key(entry: dict) -> str:
     return entry.get("entity_id") or "name:" + compact(entry.get("name", ""))
 
 
+def _app_key(entry: dict) -> str:
+    """Applications outside the registry compare as one "other" bucket: free-text task names vary between runs."""
+    return entry.get("entity_id") or "other"
+
+
 def _prf(tp: int, fp: int, fn: int, n: int) -> dict:
     p = tp / (tp + fp) if tp + fp else None
     r = tp / (tp + fn) if tp + fn else None
@@ -84,7 +89,7 @@ def score(preds: list[dict], golds: list[dict], registry: Registry) -> dict:
         fields = {
             "platform_role": (exp.get("platforms"), None),
             "deployed_on": (exp.get("platforms"), None),
-            "application": (exp.get("applications"), {_key(a) for a in t.get("applications", [])}),
+            "application": (exp.get("applications"), {_app_key(a) for a in t.get("applications", [])}),
             "precision": (exp.get("precision"), set(t.get("precision", []))),
             "toolchain": (exp.get("toolchains"), {_key(a) for a in t.get("toolchains", [])}),
         }
@@ -97,6 +102,8 @@ def score(preds: list[dict], golds: list[dict], registry: Registry) -> dict:
                 tp, fp, fn = _match_platforms(t.get("platforms", []), gold_value, registry, ("deployed-on",))
             elif field == "precision":
                 tp, fp, fn = _match_set(pred_set, set(gold_value))
+            elif field == "application":
+                tp, fp, fn = _match_set(pred_set, {_app_key(a) for a in gold_value})
             else:
                 tp, fp, fn = _match_set(pred_set, {_key(a) for a in gold_value})
             acc = totals[field]

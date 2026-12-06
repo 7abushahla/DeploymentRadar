@@ -524,8 +524,6 @@
   parent: null
   vendor: intel
   class: neuromorphic
-  match_aliases:
-  - Lakemont
 - id: loihi-2
   name: Intel Loihi 2
   type: platform
@@ -898,3 +896,15 @@
   parent: null
   vendor: intel
   class: edge-npu
+- id: mubrain
+  name: μBrain
+  type: platform
+  aliases:
+  - μBrain
+  - mu-Brain
+  - muBrain
+  - uBrain
+  - mu-Brain ASIC
+  parent: null
+  vendor: null
+  class: neuromorphic

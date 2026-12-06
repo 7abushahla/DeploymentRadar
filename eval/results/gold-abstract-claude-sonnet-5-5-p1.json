@@ -1554,7 +1554,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "SpiNNaker",
@@ -2291,7 +2291,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "compared it to NVIDIA's Jetson Xavier edge AI platform",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [],
@@ -3310,7 +3310,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "consumed 75 times less energy per inference as compared to DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -3623,7 +3623,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "we present ODIN, a 0.086-mm$^2$ 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS",
-      "entity_id": null
+      "entity_id": "odin-asic"
      }
     ],
     "applications": [
@@ -3762,7 +3762,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "we demonstrate MorphIC, a quad-core binary-weight digital neuromorphic processor",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      }
     ],
     "applications": [
@@ -3809,7 +3809,7 @@
       "name": "μBrain",
       "role": "deployed-on",
       "evidence": "We present an instantiation of the μBrain architecture in a 40 nm CMOS digital chip and demonstrate its efficiency in a radar-based gesture classification with a power consumption of 70 μW",
-      "entity_id": null
+      "entity_id": "mubrain"
      }
     ],
     "applications": [
@@ -4327,7 +4327,7 @@
       "name": "NVIDIA Jetson Xavier",
       "role": "compared-against",
       "evidence": "the original CNNs deployed on an NVIDIA Jetson Xavier",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [
@@ -5006,21 +5006,30 @@
   "items": 113,
   "untagged": 0,
   "platform_role": {
-   "tp": 45,
-   "fp": 50,
-   "fn": 44,
-   "p": 0.47368421052631576,
-   "r": 0.5056179775280899,
-   "f1": 0.48913043478260865,
+   "tp": 49,
+   "fp": 46,
+   "fn": 36,
+   "p": 0.5157894736842106,
+   "r": 0.5764705882352941,
+   "f1": 0.5444444444444444,
+   "n": 113
+  },
+  "deployed_on": {
+   "tp": 47,
+   "fp": 26,
+   "fn": 34,
+   "p": 0.6438356164383562,
+   "r": 0.5802469135802469,
+   "f1": 0.6103896103896104,
    "n": 113
   },
   "application": {
-   "tp": 25,
-   "fp": 14,
-   "fn": 16,
-   "p": 0.6410256410256411,
-   "r": 0.6097560975609756,
-   "f1": 0.625,
+   "tp": 35,
+   "fp": 4,
+   "fn": 18,
+   "p": 0.8974358974358975,
+   "r": 0.660377358490566,
+   "f1": 0.7608695652173912,
    "n": 35
   },
   "precision": {
@@ -5071,21 +5080,15 @@
    "nano-UAV": 1,
    "Crazyflie nano-UAV": 1,
    "neuromorphic spiking neuron chips": 1,
-   "Spikey": 1,
    "GeNN": 1,
-   "Jetson Xavier": 1,
    "mainstream neuromorphic hardware": 1,
    "GPU": 1,
    "analog in-memory computing (AIMC)": 1,
    "CPU": 1,
-   "Jetson TX2": 1,
    "CPU/GPU architectures": 1,
    "state-of-the-art low-energy edge-hardware": 1,
    "graphics processing unit (GPU)": 1,
-   "ODIN": 1,
    "0.45-mm$^2$ spiking RNN processor": 1,
-   "MorphIC": 1,
-   "μBrain": 1,
    "Xilinx ARM-FPGA SoC boards": 1,
    "Vitis AI": 1,
    "Field Programmable Gate Arrays": 1,
@@ -5096,7 +5099,6 @@
    "neuromorphic chip": 1,
    "Arduino Due": 1,
    "DVS": 1,
-   "NVIDIA Jetson Xavier": 1,
    "GTX 1650 GPU": 1,
    "desktop CPU": 1,
    "FPGAs": 1,
@@ -5147,5 +5149,5 @@
    "object tracking and path prediction": 1
   }
  },
- "updated": "2026-12-06T10:39:00Z"
+ "updated": "2026-12-06T12:01:52Z"
 }

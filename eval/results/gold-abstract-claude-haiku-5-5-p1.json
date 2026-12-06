@@ -1502,7 +1502,7 @@
       "name": "Spikey",
       "role": "deployed-on",
       "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
-      "entity_id": null
+      "entity_id": "spikey"
      },
      {
       "name": "SpiNNaker",
@@ -2218,7 +2218,7 @@
       "name": "Jetson Xavier",
       "role": "compared-against",
       "evidence": "compared it to NVIDIA's Jetson Xavier edge AI platform",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [],
@@ -3195,7 +3195,7 @@
       "name": "Jetson TX2",
       "role": "compared-against",
       "evidence": "our method on Loihi consumed 75 times less energy per inference as compared to DDPG on Jetson TX2",
-      "entity_id": null
+      "entity_id": "jetson-tx2"
      }
     ],
     "applications": [
@@ -3494,7 +3494,7 @@
       "name": "ODIN",
       "role": "deployed-on",
       "evidence": "we present ODIN, a 0.086-mm$^2$ 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS achieving a minimum energy per synaptic operation (SOP) of 12.7pJ",
-      "entity_id": null
+      "entity_id": "odin-asic"
      }
     ],
     "applications": [
@@ -3540,7 +3540,7 @@
       "name": "ReckOn",
       "role": "deployed-on",
       "evidence": "ReckOn: A 28nm Sub-mm2 Task-Agnostic Spiking Recurrent Neural Network Processor",
-      "entity_id": null
+      "entity_id": "reckon-asic"
      }
     ],
     "applications": [
@@ -3621,7 +3621,7 @@
       "name": "MorphIC",
       "role": "deployed-on",
       "evidence": "we demonstrate MorphIC, a quad-core binary-weight digital neuromorphic processor",
-      "entity_id": null
+      "entity_id": "morphic-asic"
      }
     ],
     "applications": [
@@ -4146,7 +4146,7 @@
       "name": "NVIDIA Jetson Xavier",
       "role": "deployed-on",
       "evidence": "the original CNNs deployed on an NVIDIA Jetson Xavier",
-      "entity_id": null
+      "entity_id": "jetson-xavier"
      }
     ],
     "applications": [
@@ -4801,21 +4801,30 @@
   "items": 113,
   "untagged": 0,
   "platform_role": {
-   "tp": 44,
-   "fp": 35,
-   "fn": 45,
-   "p": 0.5569620253164557,
-   "r": 0.4943820224719101,
-   "f1": 0.5238095238095238,
+   "tp": 48,
+   "fp": 31,
+   "fn": 37,
+   "p": 0.6075949367088608,
+   "r": 0.5647058823529412,
+   "f1": 0.5853658536585367,
+   "n": 113
+  },
+  "deployed_on": {
+   "tp": 46,
+   "fp": 17,
+   "fn": 35,
+   "p": 0.7301587301587301,
+   "r": 0.5679012345679012,
+   "f1": 0.6388888888888888,
    "n": 113
   },
   "application": {
-   "tp": 23,
-   "fp": 18,
-   "fn": 18,
-   "p": 0.5609756097560976,
-   "r": 0.5609756097560976,
-   "f1": 0.5609756097560976,
+   "tp": 33,
+   "fp": 8,
+   "fn": 20,
+   "p": 0.8048780487804879,
+   "r": 0.6226415094339622,
+   "f1": 0.7021276595744681,
    "n": 35
   },
   "precision": {
@@ -4858,20 +4867,14 @@
    "nano-UAV": 1,
    "Crazyflie nano-UAV": 1,
    "neuromorphic hardware": 1,
-   "Spikey": 1,
    "NEST": 1,
    "GeNN": 1,
-   "Jetson Xavier": 1,
    "mainstream neuromorphic hardware": 1,
    "GPU": 1,
    "smart vision sensor System on Chip (SoC)": 1,
    "CPU": 1,
-   "Jetson TX2": 1,
    "KUKA robotic arm": 1,
    "graphics processing unit (GPU)": 1,
-   "ODIN": 1,
-   "ReckOn": 1,
-   "MorphIC": 1,
    "40 nm CMOS digital chip": 1,
    "Xilinx ARM-FPGA SoC boards": 1,
    "Field Programmable Gate Arrays": 1,
@@ -4879,7 +4882,6 @@
    "neuromorphic chip": 1,
    "Arduino Due": 1,
    "DVS": 1,
-   "NVIDIA Jetson Xavier": 1,
    "GTX 1650": 1,
    "high-performance cluster": 1,
    "NPU-equipped Microcontroller": 1,
@@ -4932,5 +4934,5 @@
    "TinyML inference": 1
   }
  },
- "updated": "2026-12-06T10:39:00Z"
+ "updated": "2026-12-06T12:01:52Z"
 }

@@ -3636,7 +3636,7 @@
       "name": "μBrain",
       "role": "deployed-on",
       "evidence": "We present an instantiation of the μBrain architecture in a 40 nm CMOS digital chip",
-      "entity_id": null
+      "entity_id": "mubrain"
      }
     ],
     "applications": [
@@ -4674,30 +4674,30 @@
   "items": 113,
   "untagged": 0,
   "platform_role": {
-   "tp": 48,
-   "fp": 18,
-   "fn": 41,
-   "p": 0.7272727272727273,
-   "r": 0.5393258426966292,
-   "f1": 0.6193548387096774,
+   "tp": 50,
+   "fp": 16,
+   "fn": 35,
+   "p": 0.7575757575757576,
+   "r": 0.5882352941176471,
+   "f1": 0.6622516556291391,
    "n": 113
   },
   "deployed_on": {
-   "tp": 46,
-   "fp": 11,
-   "fn": 39,
-   "p": 0.8070175438596491,
-   "r": 0.5411764705882353,
-   "f1": 0.6478873239436619,
+   "tp": 48,
+   "fp": 9,
+   "fn": 33,
+   "p": 0.8421052631578947,
+   "r": 0.5925925925925926,
+   "f1": 0.6956521739130435,
    "n": 113
   },
   "application": {
-   "tp": 25,
-   "fp": 13,
-   "fn": 16,
-   "p": 0.6578947368421053,
-   "r": 0.6097560975609756,
-   "f1": 0.6329113924050632,
+   "tp": 35,
+   "fp": 3,
+   "fn": 18,
+   "p": 0.9210526315789473,
+   "r": 0.660377358490566,
+   "f1": 0.769230769230769,
    "n": 35
   },
   "precision": {
@@ -4738,7 +4738,6 @@
  "unresolved": {
   "platforms": {
    "Crazyflie": 1,
-   "μBrain": 1,
    "Xilinx ARM-FPGA SoC": 1,
    "Arduino Due": 1,
    "GTX 1650": 1,
@@ -4775,5 +4774,5 @@
    "object tracking and path prediction": 1
   }
  },
- "updated": "2026-12-06T11:35:33Z"
+ "updated": "2026-12-06T12:01:52Z"
 }
