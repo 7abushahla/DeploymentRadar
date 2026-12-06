@@ -1,0 +1,75 @@
+"""Nightly ingest: pull new papers from arXiv and Semantic Scholar, keep those that pass the filter, merge
+duplicates and store them (untagged).
+
+python -m pipeline.ingest [--days N]
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import httpx
+
+from pipeline.dedup import add_or_merge
+from pipeline.entities import Registry
+from pipeline.filter import load_terms, passes
+from pipeline.measure.common import ARXIV_CATEGORIES, S2_QUERY
+from pipeline.sources import abstracts, arxiv, semanticscholar
+from pipeline.store import load_all, save
+
+
+def ingest(client: httpx.Client | None, registry: Registry, terms: list[str], items_root: Path, now: datetime,
+           days: int = 2) -> dict:
+    report = {"started": now.isoformat(), "pulled_arxiv": 0, "pulled_s2": 0, "passed_filter": 0, "new": 0,
+              "merged": 0, "errors": []}
+    incoming: list[dict] = []
+    try:
+        got = arxiv.recent(client, ARXIV_CATEGORIES, days=days, now=now, max_results=8000)
+        report["pulled_arxiv"] = len(got)
+        incoming += got
+    except Exception as exc:  # one failing source must not stop the other
+        report["errors"].append(f"arxiv: {exc}")
+    try:
+        since = (now - timedelta(days=days)).date().isoformat()
+        got = [semanticscholar.to_item(p) for p in semanticscholar.recent(client, S2_QUERY, since=since)]
+        report["pulled_s2"] = len(got)
+        incoming += got
+    except Exception as exc:
+        report["errors"].append(f"semanticscholar: {exc}")
+    index = load_all(items_root)
+    for item in incoming:
+        if not passes(f"{item['title']} {item.get('abstract') or ''}", registry, terms).passed:
+            continue
+        report["passed_filter"] += 1
+        merged, is_new = add_or_merge(index, item)
+        if is_new:
+            merged = abstracts.fill(merged, client) if client is not None else merged
+            report["new"] += 1
+        else:
+            report["merged"] += 1
+        save(items_root, merged)
+    return report
+
+
+def main() -> None:
+    from pipeline.config import REPO_ROOT
+    from pipeline.http import make_client
+    from pipeline.store import ITEMS_ROOT
+
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--days", type=int, default=2)
+    args = ap.parse_args()
+    now = datetime.now(timezone.utc)
+    report = ingest(make_client(), Registry.load(REPO_ROOT / "data" / "entities"),
+                    load_terms(REPO_ROOT / "data" / "filter_terms.txt"), ITEMS_ROOT, now, args.days)
+    out = REPO_ROOT / "data" / "runs" / f"{now.date().isoformat()}-ingest.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(report, indent=1))
+    print(json.dumps(report, indent=1))
+
+
+if __name__ == "__main__":
+    main()
