@@ -1,0 +1,246 @@
+{
+ "vendors": [
+  {
+   "id": "brainchip",
+   "name": "BrainChip",
+   "newsroom_url": "https://brainchip.com/news/",
+   "page_status": 200,
+   "feed_url": "https://brainchip.com/feed/",
+   "method": "link-tag",
+   "entries": 10,
+   "newest_entry": "2026-12-02"
+  },
+  {
+   "id": "greenwaves",
+   "name": "GreenWaves Technologies",
+   "newsroom_url": "https://greenwaves-technologies.com/news/",
+   "page_status": null,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "texas-instruments",
+   "name": "Texas Instruments",
+   "newsroom_url": "https://news.ti.com/",
+   "page_status": 200,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "analog-devices",
+   "name": "Analog Devices",
+   "newsroom_url": "https://www.analog.com/en/newsroom.html",
+   "page_status": null,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "st",
+   "name": "STMicroelectronics",
+   "newsroom_url": "https://newsroom.st.com/",
+   "page_status": 200,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "nxp",
+   "name": "NXP",
+   "newsroom_url": "https://www.nxp.com/company/about-nxp/newsroom:NEWSROOM",
+   "page_status": 404,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "renesas",
+   "name": "Renesas",
+   "newsroom_url": "https://www.renesas.com/en/about/newsroom",
+   "page_status": 200,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "infineon",
+   "name": "Infineon",
+   "newsroom_url": "https://www.infineon.com/cms/en/about-infineon/press/",
+   "page_status": 200,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "nordic",
+   "name": "Nordic Semiconductor",
+   "newsroom_url": "https://www.nordicsemi.com/Nordic-news",
+   "page_status": 200,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "espressif",
+   "name": "Espressif",
+   "newsroom_url": "https://www.espressif.com/en/news",
+   "page_status": 404,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "silicon-labs",
+   "name": "Silicon Labs",
+   "newsroom_url": "https://news.silabs.com/",
+   "page_status": 200,
+   "feed_url": "https://news.silabs.com/press-releases?pagetemplate=rss",
+   "method": "link-tag",
+   "entries": 5,
+   "newest_entry": "2026-11-10"
+  },
+  {
+   "id": "microchip",
+   "name": "Microchip",
+   "newsroom_url": "https://www.microchip.com/en-us/about/news-releases",
+   "page_status": 403,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "ambiq",
+   "name": "Ambiq",
+   "newsroom_url": "https://ambiq.com/news/",
+   "page_status": 200,
+   "feed_url": "https://ambiq.com/news/feed",
+   "method": "common-path",
+   "entries": 158,
+   "newest_entry": "2026-11-10"
+  },
+  {
+   "id": "alif",
+   "name": "Alif Semiconductor",
+   "newsroom_url": "https://alifsemi.com/news/",
+   "page_status": 200,
+   "feed_url": "https://alifsemi.com/feed/",
+   "method": "link-tag",
+   "entries": 10,
+   "newest_entry": "2026-10-14"
+  },
+  {
+   "id": "syntiant",
+   "name": "Syntiant",
+   "newsroom_url": "https://www.syntiant.com/news",
+   "page_status": 200,
+   "feed_url": "https://www.syntiant.com/feed/",
+   "method": "link-tag",
+   "entries": 10,
+   "newest_entry": "2026-10-27"
+  },
+  {
+   "id": "arm",
+   "name": "Arm",
+   "newsroom_url": "https://newsroom.arm.com/",
+   "page_status": 200,
+   "feed_url": "https://newsroom.arm.com/feed",
+   "method": "common-path",
+   "entries": 6,
+   "newest_entry": "2026-12-03"
+  },
+  {
+   "id": "intel",
+   "name": "Intel (neuromorphic)",
+   "newsroom_url": "https://newsroom.intel.com/",
+   "page_status": 403,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "synsense",
+   "name": "SynSense",
+   "newsroom_url": "https://www.synsense.ai/news/",
+   "page_status": 200,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "innatera",
+   "name": "Innatera",
+   "newsroom_url": "https://innatera.com/news",
+   "page_status": 404,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "spinncloud",
+   "name": "SpiNNcloud Systems",
+   "newsroom_url": "https://spinncloud.com/news/",
+   "page_status": 404,
+   "feed_url": null,
+   "method": null,
+   "entries": null,
+   "newest_entry": null
+  },
+  {
+   "id": "prophesee",
+   "name": "Prophesee",
+   "newsroom_url": "https://www.prophesee.ai/news/",
+   "page_status": 200,
+   "feed_url": "https://www.prophesee.ai/feed/",
+   "method": "link-tag",
+   "entries": 10,
+   "newest_entry": "2026-11-23"
+  },
+  {
+   "id": "hailo",
+   "name": "Hailo",
+   "newsroom_url": "https://hailo.ai/company-overview/newsroom/",
+   "page_status": 200,
+   "feed_url": "https://hailo.ai/feed/",
+   "method": "link-tag",
+   "entries": 10,
+   "newest_entry": "2026-03-24"
+  },
+  {
+   "id": "axelera",
+   "name": "Axelera AI",
+   "newsroom_url": "https://axelera.ai/news",
+   "page_status": 200,
+   "feed_url": "https://axelera.ai/news/rss.xml",
+   "method": "link-tag",
+   "entries": 10,
+   "newest_entry": "2026-11-17"
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA (Jetson)",
+   "newsroom_url": "https://nvidianews.nvidia.com/",
+   "page_status": 200,
+   "feed_url": "https://nvidianews.nvidia.com/rss.xml",
+   "method": "link-tag",
+   "entries": 20,
+   "newest_entry": "2026-12-03"
+  }
+ ],
+ "with_feed": 10,
+ "total": 24
+}
