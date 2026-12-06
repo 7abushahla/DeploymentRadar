@@ -34,7 +34,7 @@ def _feed_links(html: str, base: str) -> list[str]:
 
 def _parse(client: httpx.Client, url: str) -> dict | None:
     try:
-        body = get_text(client, url, min_interval=1.0, retries=1)
+        body = get_text(client, url, min_interval=0.5, retries=0)
     except FetchError:
         return None
     feed = feedparser.parse(body)
@@ -50,7 +50,7 @@ def probe_one(client: httpx.Client, vendor: dict) -> dict:
     row = {"id": vendor["id"], "name": vendor["name"], "newsroom_url": url, "page_status": None, "feed_url": None,
            "method": None, "entries": None, "newest_entry": None}
     try:
-        html = get_text(client, url, min_interval=1.0, retries=1)
+        html = get_text(client, url, min_interval=0.5, retries=0)
         row["page_status"] = 200
     except FetchError as exc:
         row["page_status"] = exc.status
@@ -67,7 +67,10 @@ def probe_one(client: httpx.Client, vendor: dict) -> dict:
 
 def probe(client: httpx.Client, sources_path: Path) -> dict:
     vendors = yaml.safe_load(Path(sources_path).read_text())["vendors"]
-    rows = [probe_one(client, v) for v in vendors]
+    rows = []
+    for v in vendors:
+        rows.append(probe_one(client, v))
+        print(f"{v['id']}: {rows[-1]['feed_url']}", flush=True)
     return {"vendors": rows, "with_feed": sum(r["feed_url"] is not None for r in rows), "total": len(rows)}
 
 
@@ -75,7 +78,7 @@ def main() -> None:
     from pipeline.config import REPO_ROOT
     from pipeline.http import make_client
 
-    print(write("feeds", probe(make_client(), REPO_ROOT / "data" / "sources.yaml")))
+    print(write("feeds", probe(make_client(timeout=10.0), REPO_ROOT / "data" / "sources.yaml")))
 
 
 if __name__ == "__main__":

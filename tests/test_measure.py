@@ -24,6 +24,7 @@ def client_for(handler):
 def test_volume_weekly_counts_filter_hits(reg, monkeypatch):
     monkeypatch.setattr(volume.openalex, "count_by_year", lambda c, q, years: {y: 10 for y in years})
     monkeypatch.setattr(volume.openalex, "count", lambda c, q, a, b: 55)
+    monkeypatch.setattr(volume.arxiv, "count", lambda c, q, y: 2)
     items = [{"title": "KWS on GAP9", "abstract": "We deploy on GAP9."},
              {"title": "Large language models", "abstract": "Scaling laws."},
              {"title": "Tiny models", "abstract": "Inference on a microcontroller."}]
@@ -33,6 +34,7 @@ def test_volume_weekly_counts_filter_hits(reg, monkeypatch):
     assert out["arxiv_weekly_pre"] == 3 and out["arxiv_weekly_post"] == 2
     assert out["openalex_by_year"][2015] == 10 and out["openalex_last_7_days"] == 55
     assert out["backfill_items"] == 10 * 12
+    assert out["arxiv_by_year"][2026] == 2 and out["arxiv_backfill_items"] == 24
 
 
 def _work(institutions, arxiv_only=True):

@@ -1,0 +1,1134 @@
+{
+  "doi-10.1007-978-981-97-9613-7-4": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Title only: no abstract, and the title gives no evidence that a neural network is involved."
+  },
+  "doi-10.21203-rs.3.rs-3909867-v1": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Arduino and LabVIEW sensor control system with no neural network."
+  },
+  "doi-10.11113-ijic.v15n2.547": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "EV IoT threat modeling, no neural network or NN hardware."
+  },
+  "openalex-W7165254272": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Event-log synchronization on STM32 microcontrollers, no neural network."
+  },
+  "doi-10.1109-ted.2025.3556101": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "RRAM physical unclonable function, security hardware unrelated to NN inference."
+  },
+  "doi-10.1016-j.microc.2024.110624": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "No abstract; a smartphone-read fluorescence sweat sensor, no neural network implied."
+  },
+  "doi-10.56975-ijvra.v4i4.703912": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Arduino-driven dental vibrator, plain embedded control with no neural network."
+  },
+  "doi-10.1109-icrteect67512.2025.11448927": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "ran-on-device-unmeasured",
+      "platforms": [],
+      "applications": [
+        "gate number recognition"
+      ],
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA+DL, execution site unstated: an FPGA-based deep learning system tested in varied conditions, but the abstract does not say the network executes on the FPGA and reports no measurement or part name."
+  },
+  "doi-10.3389-fped.2026.1900528": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Clinical case report on an ankle exoskeleton, no neural network."
+  },
+  "doi-10.1109-icpads63350.2024.00050": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Over-the-air federated learning power control, numerical results only, no edge hardware."
+  },
+  "doi-10.1109-ap-s-inc-usnc-ursi52054.2024.10685868": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Metasurface electromagnetics, unrelated to neural networks."
+  },
+  "arxiv-2404.16208": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "vendor-simulator",
+      "platforms": [],
+      "applications": [
+        "image classification"
+      ],
+      "precision": [
+        "spiking"
+      ],
+      "toolchains": [
+        "GPU-RANC"
+      ]
+    },
+    "note": "Simulator/proposed architecture: GPU-accelerated tick-accurate simulator of the RANC neuromorphic architecture (which also has FPGA emulation) running an SNN MNIST application; only simulation results reported."
+  },
+  "arxiv-2402.13949": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Reinforcement learning for musculoskeletal arm simulation, no edge hardware."
+  },
+  "openalex-W7221159134": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT RFID door lock with a microcontroller, no neural network."
+  },
+  "doi-10.1186-s10033-024-01098-2": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Mechanical variable stiffness mechanism, no neural network."
+  },
+  "doi-10.7600-jpfsm.2026.1517": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Sports medicine study using logistic regression on wearable data, no neural network hardware."
+  },
+  "doi-10.1109-ic-cgu67042.2025.11337995": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT security with Random Forest and SVM, classical ML and no named hardware."
+  },
+  "arxiv-2510.14054": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: federated LLM fine-tuning for heterogeneous edge clients with no hardware class named or measured."
+  },
+  "doi-10.1007-978-3-032-29699-3-22": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "No abstract; DVFS memory controller on FPGA, not neural network inference."
+  },
+  "doi-10.1007-978-3-031-89518-0-4": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "No abstract; TEE-based secure boot for edge devices, not neural network inference."
+  },
+  "doi-10.1371-journal.pone.0343275": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Green AI framework combining blockchain and IoT, no edge NN hardware."
+  },
+  "doi-10.55248-gengpi.07.1126.36044": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ESP32 battery monitoring and logging, no neural network."
+  },
+  "doi-10.1109-jiot.2026.3710270": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: SNN-based consensus control evaluated only in simulation, no hardware platform."
+  },
+  "doi-10.56741-jnest.v4i03.1272": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ESP32 data acquisition with HMM classification, a non-neural model."
+  },
+  "doi-10.1109-icsccc69031.2026.11599972": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: autoencoder and deep RL intrusion detection evaluated on a dataset, no hardware."
+  },
+  "doi-10.1109-ccic68129.2026.11486153": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: federated CKD prediction mentions edge AI but names and measures no hardware."
+  },
+  "doi-10.1109-icufn69619.2026.11628507": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Survey: on-device LLM inference techniques (KV cache, speculative decoding) aimed mainly at phones and generic embedded systems, no edge NN hardware class focus."
+  },
+  "doi-10.62517-jbdc.202601222": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Mega2560-controlled pipetting device, no neural network."
+  },
+  "doi-10.1109-iscas56072.2025.11044102": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ASCON cryptography ASIC, unrelated to NN inference."
+  },
+  "doi-10.1109-mwscas53549.2025.11244581": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Wavelet ECG compression on nRF52832, signal processing with no neural network."
+  },
+  "doi-10.1109-tce.2025.3571817": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Trust management for edge devices, no neural network."
+  },
+  "doi-10.1002-adfm.202515120": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Hydrogel strain sensor materials, no neural network."
+  },
+  "doi-10.1002-smll.202508255": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Luminescent textile materials, no neural network."
+  },
+  "doi-10.1109-islped65674.2025.11261705": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ORB feature extractor accelerator for SLAM, not neural network inference."
+  },
+  "doi-10.1016-j.isci.2024.111737": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Wearable glucose biosensor materials, no neural network."
+  },
+  "doi-10.57033-mijournals-2026-10-0397": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "General review of digital diagnostics, no edge NN hardware."
+  },
+  "doi-10.1109-iros60139.2025.11247390": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: SNN for event-based action recognition evaluated on datasets only, no hardware."
+  },
+  "doi-10.3390-s25175594": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Survey of IoT authentication schemes, no neural network."
+  },
+  "doi-10.1002-adrr.202500052": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Rehabilitation exoskeleton clinical study, no neural network."
+  },
+  "doi-10.1117-12.3080829": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Acoustofluidic particle sorting modeling, no neural network."
+  },
+  "doi-10.55670-fpll.futech.5.3.4": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT resource orchestration with game theory, no neural network."
+  },
+  "doi-10.1109-isc266238.2025.11293319": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: federated zero-trust framework simulated on IoT-23, no hardware platform."
+  },
+  "arxiv-2409.17029": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: event-camera HDR reconstruction CNN with no edge hardware target or execution."
+  },
+  "doi-10.1038-s41598-026-65987-3": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "ran-on-device-unmeasured",
+      "platforms": [],
+      "applications": [
+        "image classification"
+      ],
+      "precision": [
+        "spiking"
+      ],
+      "toolchains": null
+    },
+    "note": "Lab neuromorphic device: a 16-2 spiking classifier physically runs on optoelectronic synapse devices with LIF dynamics in microcontroller logic (hardware-in-the-loop); no device latency, power or on-device accuracy figure stated."
+  },
+  "doi-10.1109-drc66027.2025.11105763": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Ferroelectric device physics, no neural network."
+  },
+  "arxiv-2304.09500": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: SNN structure learning and distillation evaluated on datasets only, no hardware."
+  },
+  "doi-10.1109-icftic64248.2024.10912869": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: lightweight SNN for wearable HAR reports dataset accuracy only, no hardware platform."
+  },
+  "doi-10.58721-rjetcs.v2i1.463": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT security in higher education, no neural network."
+  },
+  "doi-10.1007-s10791-026-10259-x": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: LSTM-driven AR rendering for smart wearables reports latency but names no edge hardware the network runs on."
+  },
+  "arxiv-2403.06670": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: class-incremental vision transformer motivated by edge devices, no hardware."
+  },
+  "doi-10.32628-ijsrset2613273": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Arduino oil-skimming robot with UV and IR sensors, no neural network."
+  },
+  "doi-10.1109-sceecs64059.2025.10941284": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "measured-on-device",
+      "platforms": [
+        {
+          "name": "Raspberry Pi 4",
+          "role": "deployed-on"
+        }
+      ],
+      "applications": [
+        "image classification"
+      ],
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Pruned and quantized MobileNet and EfficientNetLite deployed on a Raspberry Pi 4 with inference time and memory reported; quantization bit-width not stated."
+  },
+  "doi-10.1109-iscid63852.2024.00030": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Infant monitoring product design, no neural network mentioned."
+  },
+  "doi-10.1109-acp-ipoc63121.2024.10809547": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA timing recovery for optical links, not neural network inference."
+  },
+  "doi-10.14569-ijacsa.2026.0170521": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: edge-cloud DL framework whose edge-cloud environment was simulated, no physical edge hardware."
+  },
+  "doi-10.5281-zenodo.23809963": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Broad computing-policy vision report, not about a specific edge NN hardware or tool."
+  },
+  "arxiv-2512.15829": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Lab neuromorphic device: magnetic tunnel junction neuron physics; the abstract does not clearly state a network physically ran on hardware."
+  },
+  "doi-10.1136-bmjopen-2026-121916": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Clinical cohort study protocol, no neural network."
+  },
+  "doi-10.1109-cvidl70130.2026.11637667": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: YOLOv11 fire detector motivated by edge devices, but no edge hardware named (900 FPS speed on unstated hardware)."
+  },
+  "doi-10.1016-j.sbsr.2026.100974": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "SAW force myography with polynomial mapping, no neural network."
+  },
+  "doi-10.1109-inecce64959.2025.11150902": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ESP32 lighting control, no neural network."
+  },
+  "doi-10.63322-y3bfp253": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ML cybersecurity risk framework, no edge NN hardware."
+  },
+  "doi-10.5281-zenodo.22205641": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "ran-on-device-unmeasured",
+      "platforms": [],
+      "applications": [],
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Title only: no abstract; the title states autoencoders (neural networks) implemented on embedded devices, so implementation is the strongest evidence, with no platform or task named."
+  },
+  "doi-10.1109-icdcece65353.2025.11035202": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "5G-IoT energy optimization algorithm, no neural network."
+  },
+  "doi-10.1038-s41563-026-02510-z": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Lab neuromorphic device: spintronics physics that only mentions neuromorphic hardware as a prospect."
+  },
+  "doi-10.5281-zenodo.18151505": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Linear regression accelerator on FPGA, classical non-neural ML."
+  },
+  "doi-10.55041-ijcope.v2i3.238": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Mobile health app, smartphone and backend services, no edge NN hardware."
+  },
+  "doi-10.21203-rs.3.rs-10581534-v1": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "synthesis-only",
+      "platforms": [
+        {
+          "name": "Zynq-7020",
+          "role": "deployed-on"
+        }
+      ],
+      "applications": [
+        "object detection"
+      ],
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Verification network for UAV detection with a static resource analysis and a synthesized FPGA implementation of its first block on Zynq-7020; no run on the device reported."
+  },
+  "doi-10.5281-zenodo.18905045": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Wearable sensor calibration notes, no neural network."
+  },
+  "doi-10.1097-pxr.0000000000000379": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Prosthetic socket design, no neural network."
+  },
+  "doi-10.1109-access.2024.3409355": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "5G antenna array design, no neural network."
+  },
+  "doi-10.1109-icsit70359.2026.11765198": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT-edge cardiac monitoring with no neural network or hardware named."
+  },
+  "doi-10.1109-jphotov.2024.3355406": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Solar-powered IoT tracking collar, no neural network."
+  },
+  "doi-10.1145-3678015.3680487": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA SmartNIC for VM live migration, not neural network inference."
+  },
+  "doi-10.1109-wimob70978.2026.11777925": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "SRAM PUF attestation on ESP32-S3 with logistic regression, classical ML and security hardware."
+  },
+  "doi-10.1109-dsd64264.2024.00088": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT security project description, no edge NN hardware."
+  },
+  "doi-10.1109-tmc.2025.3567549": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "DQN-based offloading in MEC evaluated by simulation, no edge NN hardware."
+  },
+  "arxiv-2612.03410": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "LLM agent for RTL verification, not edge NN deployment."
+  },
+  "doi-10.1177-15459683261454945": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "fNIRS clinical study, no neural network."
+  },
+  "doi-10.52058-2786-6025-2025-9-50-1539-1550": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Database API architecture on multicore systems, no neural network."
+  },
+  "doi-10.1016-j.mejo.2025.106674": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "No abstract; arbiter PUF for IoT security, unrelated to NN inference."
+  },
+  "arxiv-2611.14748": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Unnamed 'edge GPU' serving a DNN surrogate at a scientific facility; no embedded or single-board platform is named, so not counted as edge hardware."
+  },
+  "doi-10.1109-icn64251.2024.10865906": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "ran-on-device-unmeasured",
+      "platforms": [],
+      "applications": [
+        "object detection"
+      ],
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA+DL, execution site unstated: YOLOv5 and DeepSORT pipeline built on a Xilinx FPGA core board with camera and HDMI output; the abstract does not say the network executes on the FPGA, gives no part number and reports no measurement."
+  },
+  "doi-10.1145-3827611": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": [],
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Survey: edge AI deployment on constrained IoT and edge devices (compilation, hardware-aware optimization, benchmarking), squarely about NN deployment on edge hardware."
+  },
+  "doi-10.1016-j.procs.2026.10.547": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Federated intrusion detection studied on a dataset, no edge hardware."
+  },
+  "doi-10.46632-jeae-5-1-7": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "AMBA bus RTL design, not neural network inference."
+  },
+  "doi-10.51483-ijaiml.6.11s.2026.881-892": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "RPL radio scheduling in Cooja simulation, no neural network."
+  },
+  "doi-10.1109-icce67443.2026.11449817": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA quantum control resources, not neural network inference."
+  },
+  "doi-10.56726-irjmets80051": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "ESP8266 smart pet feeder, no neural network."
+  },
+  "doi-10.3390-computation13100227": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: ECC plus ANN for MQTT anomaly detection claims lightweight suitability for IoT but names and measures no hardware."
+  },
+  "doi-10.47637-sienna.v5i2.1645": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Arduino PIR air conditioning control, no neural network."
+  },
+  "doi-10.2139-ssrn.7306798": {
+    "expected": {
+      "in_scope": true,
+      "execution_level": "estimated",
+      "platforms": [],
+      "applications": [
+        "smart order routing"
+      ],
+      "precision": [
+        "spiking"
+      ],
+      "toolchains": null
+    },
+    "note": "Simulator/proposed architecture: a hypothetical neuromorphic SNN core for order routing; the abstract states nothing ran on hardware and all figures are calibrated-model projections, so in scope only as an SNN designed for neuromorphic hardware."
+  },
+  "doi-10.26877-asset.v8i2.2164": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Arduino ceramic drying control, no neural network."
+  },
+  "doi-10.1109-icce-asia67487.2025.11263708": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Body-channel communication matching networks, no neural network."
+  },
+  "doi-10.1109-aiea62095.2024.10692402": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA data acquisition with FIR filtering, no neural network."
+  },
+  "doi-10.1063-5.0243342": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "FPGA phase estimation for radar signals, no neural network."
+  },
+  "arxiv-2607.21365": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "X-ray astronomy workshop report, unrelated."
+  },
+  "doi-10.1109-noms59830.2024.10575442": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "IoT device identification with Random Forest on traffic, classical ML and no edge NN hardware."
+  },
+  "doi-10.1109-icsit65336.2025.11295213": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Cloud Random Cut Forest anomaly detection, classical ML on AWS."
+  },
+  "doi-10.1088-2631-7990-aea53e": {
+    "expected": {
+      "in_scope": false,
+      "execution_level": "none",
+      "platforms": [],
+      "applications": null,
+      "precision": null,
+      "toolchains": null
+    },
+    "note": "Edge-motivated, no hardware: deep-learning spectral inference for a wearable SERS patch with no edge hardware for the network."
+  }
+}

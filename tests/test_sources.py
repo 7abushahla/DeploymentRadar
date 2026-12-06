@@ -161,3 +161,23 @@ def test_search_uses_title_and_abstract_filter():
     c = router({"cursor=CURSOR2": "openalex/page2.json", "MAX78000": "openalex/page1.json"}, seen)
     list(openalex.search(c, "MAX78000", "2024-01-01", "2026-12-31"))
     assert "title_and_abstract.search" in seen[0] and "&search=" not in seen[0]
+
+
+def test_arxiv_count_reads_total_results():
+    seen = []
+    c = router({"export.arxiv.org/api/query": "arxiv/query.xml"}, seen)
+    assert arxiv.count(c, 'abs:microcontroller', 2024) == 9884
+    assert "submittedDate" in seen[0]
+
+
+def test_semanticscholar_sends_key(monkeypatch):
+    monkeypatch.setenv("S2_API_KEY", "s2k")
+    seen_headers = []
+
+    def handler(request):
+        seen_headers.append(request.headers.get("x-api-key"))
+        return httpx.Response(200, content=(FIX / "s2/paper.json").read_bytes())
+
+    c = http.make_client(transport=httpx.MockTransport(handler))
+    semanticscholar.abstract(c, "10.1000/x")
+    assert seen_headers == ["s2k"]

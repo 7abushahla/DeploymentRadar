@@ -12,7 +12,7 @@ import httpx
 
 from pipeline.entities import Registry
 from pipeline.filter import load_terms, passes
-from pipeline.measure.common import ARXIV_CATEGORIES, DEPLOYMENT_QUERY, write
+from pipeline.measure.common import ARXIV_CATEGORIES, ARXIV_QUERY, DEPLOYMENT_QUERY, write
 from pipeline.sources import arxiv, openalex
 
 YEARS = range(2015, 2027)
@@ -21,6 +21,7 @@ YEARS = range(2015, 2027)
 def run(client: httpx.Client, registry: Registry, terms: list[str], now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     by_year = openalex.count_by_year(client, DEPLOYMENT_QUERY, YEARS)
+    arxiv_by_year = {y: arxiv.count(client, ARXIV_QUERY, y) for y in YEARS}
     week_ago = (now - timedelta(days=7)).date().isoformat()
     last7 = openalex.count(client, DEPLOYMENT_QUERY, week_ago, now.date().isoformat())
     items = arxiv.recent(client, ARXIV_CATEGORIES, days=7, now=now, max_results=8000)
@@ -34,6 +35,9 @@ def run(client: httpx.Client, registry: Registry, terms: list[str], now: datetim
         "arxiv_weekly_pre": len(items),
         "arxiv_weekly_post": len(post),
         "backfill_items": sum(by_year.values()),
+        "arxiv_query": ARXIV_QUERY,
+        "arxiv_by_year": arxiv_by_year,
+        "arxiv_backfill_items": sum(arxiv_by_year.values()),
     }
 
 

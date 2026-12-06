@@ -40,7 +40,11 @@ def _volume(v: dict | None) -> list[str]:
         return out + ["Not measured yet.", ""]
     out += [f"OpenAlex query: `{v['query']}`", "", "| Year | Works |", "|---|---|"]
     out += [f"| {y} | {n} |" for y, n in sorted(v["openalex_by_year"].items(), key=lambda kv: int(kv[0]))]
-    out += ["", f"- Backfill candidates, 2015 to 2026: {v['backfill_items']}",
+    if v.get("arxiv_by_year"):
+        out += ["", f"arXiv query: `{v['arxiv_query']}`", "", "| Year | arXiv submissions |", "|---|---|"]
+        out += [f"| {y} | {n} |" for y, n in sorted(v["arxiv_by_year"].items(), key=lambda kv: int(kv[0]))]
+        out += ["", f"- arXiv backfill candidates, 2015 to 2026: {v['arxiv_backfill_items']}"]
+    out += ["", f"- All-venue backfill candidates (OpenAlex titles and abstracts), 2015 to 2026: {v['backfill_items']}",
             f"- OpenAlex works in the last 7 days: {v['openalex_last_7_days']}",
             f"- arXiv submissions in the last 7 days ({', '.join(v['arxiv_categories'])}): {v['arxiv_weekly_pre']}, "
             f"of which {v['arxiv_weekly_post']} pass the keyword filter", ""]

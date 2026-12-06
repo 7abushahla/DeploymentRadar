@@ -20,3 +20,7 @@ def write(name: str, data: dict, out_dir: Path = RESULTS) -> Path:
     path = out_dir / f"measure-{name}.json"
     path.write_text(json.dumps(data, indent=1, ensure_ascii=False, default=str))
     return path
+# The same query in arXiv's search syntax (abstract field), for per-year arXiv counts.
+ARXIV_QUERY = ('(abs:microcontroller OR abs:tinyml OR abs:neuromorphic OR abs:"edge device" OR abs:"edge AI" OR '
+               'abs:"on-device" OR abs:"spiking neural network" OR abs:FPGA) AND (abs:"neural network" OR '
+               'abs:"deep learning" OR abs:CNN OR abs:SNN OR abs:inference)')

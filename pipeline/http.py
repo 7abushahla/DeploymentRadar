@@ -20,12 +20,12 @@ class FetchError(RuntimeError):
         self.url = url
 
 
-def make_client(transport: httpx.BaseTransport | None = None) -> httpx.Client:
+def make_client(transport: httpx.BaseTransport | None = None, timeout: float = 30.0) -> httpx.Client:
     email = contact_email()
     ua = f"{USER_AGENT} (mailto:{email})" if email else USER_AGENT
     return httpx.Client(
         headers={"User-Agent": ua},
-        timeout=httpx.Timeout(30.0),
+        timeout=httpx.Timeout(timeout),
         follow_redirects=True,
         transport=transport,
     )
@@ -38,14 +38,15 @@ def _space(host: str, min_interval: float) -> None:
         time.sleep(min_interval - (now - last))
 
 
-def _request(client: httpx.Client, url: str, params: dict | None, min_interval: float, retries: int) -> httpx.Response:
+def _request(client: httpx.Client, url: str, params: dict | None, min_interval: float, retries: int,
+             headers: dict | None = None) -> httpx.Response:
     host = urlsplit(url).netloc
     delay = 1.0
     status: int | None = None
     for attempt in range(retries + 1):
         _space(host, min_interval)
         try:
-            response = client.get(url, params=params)
+            response = client.get(url, params=params, headers=headers)
             status = response.status_code
         except httpx.TransportError:
             response, status = None, None
@@ -65,10 +66,10 @@ def _request(client: httpx.Client, url: str, params: dict | None, min_interval: 
 
 
 def get_json(client: httpx.Client, url: str, params: dict | None = None, *, min_interval: float = 1.0,
-             retries: int = 4) -> dict:
-    return _request(client, url, params, min_interval, retries).json()
+             retries: int = 4, headers: dict | None = None) -> dict:
+    return _request(client, url, params, min_interval, retries, headers).json()
 
 
 def get_text(client: httpx.Client, url: str, params: dict | None = None, *, min_interval: float = 1.0,
-             retries: int = 4) -> str:
-    return _request(client, url, params, min_interval, retries).text
+             retries: int = 4, headers: dict | None = None) -> str:
+    return _request(client, url, params, min_interval, retries, headers).text
