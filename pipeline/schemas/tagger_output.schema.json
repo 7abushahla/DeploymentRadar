@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tagger_output",
+  "title": "Tagger output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["in_scope", "execution_level", "platforms", "applications", "precision", "toolchains",
+               "method_families", "training_on_device", "measurements", "news_type", "companies"],
+  "properties": {
+    "in_scope": {"type": "boolean"},
+    "execution_level": {"enum": ["measured-on-device", "ran-on-device-unmeasured", "vendor-simulator",
+                                 "synthesis-only", "estimated", "none"]},
+    "platforms": {"type": "array", "items": {"$ref": "#/$defs/platform"}},
+    "applications": {"type": "array", "items": {"$ref": "#/$defs/named"}},
+    "precision": {"type": "array", "uniqueItems": true,
+                  "items": {"enum": ["fp16-or-higher", "int8", "int4-or-mixed", "binary-ternary", "spiking"]}},
+    "toolchains": {"type": "array", "items": {"$ref": "#/$defs/named"}},
+    "method_families": {"type": "array", "uniqueItems": true,
+                        "items": {"enum": ["ptq", "qat", "mixed-precision", "pruning", "distillation", "nas",
+                                           "ann-to-snn-conversion", "direct-snn-training", "other"]}},
+    "training_on_device": {"type": "boolean"},
+    "measurements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["power", "energy", "latency", "memory"],
+      "properties": {
+        "power": {"type": "boolean"},
+        "energy": {"type": "boolean"},
+        "latency": {"type": "boolean"},
+        "memory": {"type": "boolean"}
+      }
+    },
+    "news_type": {"enum": [null, "chip", "kit", "tool", "funding", "acquisition", "partnership", "other"]},
+    "companies": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  },
+  "$defs": {
+    "named": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "evidence"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "evidence": {"type": "string", "minLength": 1},
+        "entity_id": {"type": ["string", "null"]}
+      }
+    },
+    "platform": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "role", "evidence"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "role": {"enum": ["deployed-on", "compared-against", "mentioned"]},
+        "evidence": {"type": "string", "minLength": 1},
+        "entity_id": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "item",
+  "title": "Item (paper, news or submission)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "authors", "date", "url", "ids", "institutions", "abstract",
+               "abstract_source", "low_confidence"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["paper", "news", "submission"]},
+    "title": {"type": "string", "minLength": 1},
+    "authors": {"type": "array", "items": {"type": "string"}},
+    "date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "url": {"type": ["string", "null"]},
+    "venue": {"type": ["string", "null"]},
+    "ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["doi", "arxiv", "openalex"],
+      "properties": {
+        "doi": {"type": ["string", "null"]},
+        "arxiv": {"type": ["string", "null"]},
+        "openalex": {"type": ["string", "null"]}
+      }
+    },
+    "institutions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "ror", "country", "lat", "lon"],
+        "properties": {
+          "name": {"type": "string"},
+          "ror": {"type": ["string", "null"]},
+          "country": {"type": ["string", "null"]},
+          "lat": {"type": ["number", "null"]},
+          "lon": {"type": ["number", "null"]}
+        }
+      }
+    },
+    "abstract": {"type": ["string", "null"]},
+    "abstract_source": {"enum": ["openalex", "crossref", "semanticscholar", "arxiv", "none"]},
+    "low_confidence": {"type": "boolean"},
+    "tags": {"$ref": "tagger_output"},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tagger_version", "prompt_version", "model", "input_mode", "tagged_at"],
+      "properties": {
+        "tagger_version": {"type": "string"},
+        "prompt_version": {"type": "string"},
+        "model": {"type": "string"},
+        "input_mode": {"enum": ["abstract", "fulltext", "title"]},
+        "tagged_at": {"type": "string"}
+      }
+    }
+  }
+}
