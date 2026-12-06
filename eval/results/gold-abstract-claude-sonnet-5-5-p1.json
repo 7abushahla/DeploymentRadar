@@ -1,0 +1,5151 @@
+{
+ "set": "gold",
+ "input": "abstract",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "1",
+ "started": "2026-12-06T09:59:45Z",
+ "predictions": [
+  {
+   "item_id": "arxiv-2111.04988",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "MAX78000",
+      "role": "deployed-on",
+      "evidence": "for the deployment at MAX78000, an ultra-low-power CNN accelerator",
+      "entity_id": "max78000"
+     },
+     {
+      "name": "ARM Cortex-M4F",
+      "role": "deployed-on",
+      "evidence": "we share the energy consumption of our model in power-optimized ARM Cortex-M4F",
+      "entity_id": "cortex-m4"
+     }
+    ],
+    "applications": [
+     {
+      "name": "keyword spotting",
+      "evidence": "Keyword spotting (KWS) has become an indispensable part of many intelligent devices",
+      "entity_id": "kws"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3786,
+    274
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-aicas57966.2023.10168657",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "MAX78000",
+      "role": "deployed-on",
+      "evidence": "the proposed network has been deployed on the MAX78000 microcontroller achieving high frame-rate of up to 180 fps",
+      "entity_id": "max78000"
+     },
+     {
+      "name": "STM32H7A3",
+      "role": "deployed-on",
+      "evidence": "deployed with 8-bit quantization on different microcontrollers, such as STM32H7A3, STM32L4R9, Apollo4b",
+      "entity_id": "stm32h7"
+     },
+     {
+      "name": "STM32L4R9",
+      "role": "deployed-on",
+      "evidence": "deployed with 8-bit quantization on different microcontrollers, such as STM32H7A3, STM32L4R9, Apollo4b",
+      "entity_id": "stm32l4"
+     },
+     {
+      "name": "Apollo4b",
+      "role": "deployed-on",
+      "evidence": "deployed with 8-bit quantization on different microcontrollers, such as STM32H7A3, STM32L4R9, Apollo4b",
+      "entity_id": "apollo4"
+     }
+    ],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "enable object detection on microcontrollers in the power domain of milliwatts",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3861,
+    443
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2407.03644",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "STM32F756ZG",
+      "role": "deployed-on",
+      "evidence": "two representative MCU-level edge computing platforms: STM32F756ZG and GAP9",
+      "entity_id": "stm32f7"
+     },
+     {
+      "name": "GAP9",
+      "role": "deployed-on",
+      "evidence": "two representative MCU-level edge computing platforms: STM32F756ZG and GAP9",
+      "entity_id": "gap9"
+     }
+    ],
+    "applications": [
+     {
+      "name": "human activity recognition",
+      "evidence": "Human Activity Recognition (HAR) is an attractive topic",
+      "entity_id": "har"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "QVAR- and ultrasonic-based hand gesture recognition",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3910,
+    308
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-iscc65549.2025.11326156",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "STM32F746G-DISCO",
+      "role": "deployed-on",
+      "evidence": "We evaluate real-world inference performance on two microcontrollers: the high-performance STM32F746G-DISCO",
+      "entity_id": "stm32f7"
+     },
+     {
+      "name": "Nucleo-F401RE",
+      "role": "deployed-on",
+      "evidence": "the cost-sensitive Nucleo-F401RE",
+      "entity_id": "stm32f4"
+     }
+    ],
+    "applications": [
+     {
+      "name": "traffic classification",
+      "evidence": "energy-efficient traffic classification (TC) on resource-limited microcontrollers",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "nas",
+     "ptq"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3935,
+    285
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-access.2025.3567816",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "ONNX Runtime",
+      "role": "compared-against",
+      "evidence": "compared to state-of-the-art frameworks such as ONNX Runtime",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "microplastic detection from scattered signals",
+      "evidence": "detection of microplastic in water from scattered signals",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [
+     {
+      "name": "custom TinyML compiler",
+      "evidence": "a specific custom-made compiler was designed and used",
+      "entity_id": null
+     }
+    ],
+    "method_families": [
+     "nas"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3701,
+    238
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-educon62633.2025.11016436",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Sony Spresence",
+      "role": "deployed-on",
+      "evidence": "low-power microcontrollers like the Sony Spresence and OpenMV cam",
+      "entity_id": "sony-spresense"
+     },
+     {
+      "name": "OpenMV cam",
+      "role": "deployed-on",
+      "evidence": "low-power microcontrollers like the Sony Spresence and OpenMV cam",
+      "entity_id": "openmv-h7"
+     },
+     {
+      "name": "NVIDIA Jetson Orin",
+      "role": "deployed-on",
+      "evidence": "more powerful GPU and TPU-based edge platforms such as NVIDIA Jetson Orin and Google Coral",
+      "entity_id": "jetson-orin"
+     },
+     {
+      "name": "Google Coral",
+      "role": "deployed-on",
+      "evidence": "more powerful GPU and TPU-based edge platforms such as NVIDIA Jetson Orin and Google Coral",
+      "entity_id": "coral-edge-tpu"
+     },
+     {
+      "name": "Raspberry Pi 5",
+      "role": "deployed-on",
+      "evidence": "We also established a baseline on the Raspberry Pi 5",
+      "entity_id": "raspberry-pi-5"
+     }
+    ],
+    "applications": [
+     {
+      "name": "student engagement monitoring",
+      "evidence": "infers student engagement in real time using Deep Learning techniques",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [
+     {
+      "name": "TensorFlow Lite (TFLite)",
+      "evidence": "the trained model was quantized using TensorFlow Lite (TFLite)",
+      "entity_id": "tflite-micro"
+     }
+    ],
+    "method_families": [
+     "ptq",
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4093,
+    513
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-lcomm.2025.3582680",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Sony Spresense",
+      "role": "deployed-on",
+      "evidence": "Real-time deployment on the Sony Spresense shows 72% model size reduction, 51% faster inference, and 7% lower power consumption",
+      "entity_id": "sony-spresense"
+     }
+    ],
+    "applications": [
+     {
+      "name": "wideband spectrum sensing",
+      "evidence": "Wideband spectrum sensing demands ultra-low latency and high accuracy to detect spectrum holes",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": true,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3658,
+    248
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1038-s41598-025-98571-2",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Arduino Nano 33 BLE Sense Rev2",
+      "role": "deployed-on",
+      "evidence": "successfully deployed on the Arduino Nano 33 BLE Sense Rev2 using the Edge Impulse platform",
+      "entity_id": "arduino-nano-33-ble"
+     }
+    ],
+    "applications": [
+     {
+      "name": "human activity recognition",
+      "evidence": "deploy lightweight deep learning models for human activity recognition (HAR) using TinyML on edge devices",
+      "entity_id": "har"
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [
+     {
+      "name": "Edge Impulse",
+      "evidence": "using the Edge Impulse platform",
+      "entity_id": "edge-impulse"
+     }
+    ],
+    "method_families": [
+     "ptq"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": true,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3895,
+    283
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-031-84100-2-28",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Ultra-Low Resolution Images Classification",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3422,
+    137
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1007-s13369-024-09095-2",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "biomedical signals",
+      "evidence": "Real-Time Stress Detection from Raw Noisy PPG Signals Using LSTM Model Leveraging TinyML",
+      "entity_id": "ecg-biomedical"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3447,
+    172
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.3390-bios15100662",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "microcontrollers",
+      "role": "deployed-on",
+      "evidence": "suitable for resource-constrained microcontrollers",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "fetal movement monitoring",
+      "evidence": "real-time FMM on edge devices",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "distillation",
+     "ptq"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3882,
+    198
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-iccece69715.2026.11492961",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "On-Device Low-Frequency Mechanical Fault Detection of Induction Motors using MEMS Sensors and Edge AI",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3475,
+    168
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1109-esai62891.2024.10913522",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "MAX78000",
+      "role": "deployed-on",
+      "evidence": "harness the capabilities of hardware accelerators such as the MAX78000",
+      "entity_id": "max78000"
+     }
+    ],
+    "applications": [
+     {
+      "name": "TSCH scheduling for IoT",
+      "evidence": "Deep Neural Networks (DNNs) for TSCH scheduling",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3818,
+    209
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2506.08911",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "NXP MCXN947 microcontroller",
+      "role": "deployed-on",
+      "evidence": "implemented on the NXP MCXN947 microcontroller with an integrated Neural Processing Unit (NPU)",
+      "entity_id": "nxp-mcxn94"
+     }
+    ],
+    "applications": [
+     {
+      "name": "keyword spotting",
+      "evidence": "This paper presents a keyword spotting (KWS) system",
+      "entity_id": "kws"
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": true,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3614,
+    227
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.52202-079017-1394",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3429,
+    107
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-031-91989-3-17",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "Ultra-Efficient On-Device Object Detection on AI-Integrated Smart Glasses with TinyissimoYOLO",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3450,
+    171
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1109-iwasi58316.2023.10164463",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "neonatal seizure detection EEG sonification",
+      "evidence": "A novel method of AI assisted EEG sonification was introduced to compensate for the lack of explainability in AI’s decisions.",
+      "entity_id": "ecg-biomedical"
+     },
+     {
+      "name": "biomedical signals",
+      "evidence": "Artificial Intelligence (AI) has emerged as a popular tool to assist medical professionals in interpreting EEG signals and detecting seizures.",
+      "entity_id": "ecg-biomedical"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3893,
+    245
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-031-87897-8-5",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "Microcontroller-Based Platforms",
+      "role": "mentioned",
+      "evidence": "CNNs on Microcontroller-Based Platforms",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "endoscopy image classification",
+      "evidence": "Endoscopy Image Classification for Wireless Capsules",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3442,
+    198
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1109-issc55427.2022.9826188",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "ultra-low-power microcontroller",
+      "role": "deployed-on",
+      "evidence": "The work in this paper is implemented at the edge, on an ultra-low-power microcontroller.",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "anomaly detection",
+      "evidence": "lightweight Convolutional Neural Network (CNN) based anomaly detection framework for Internet of Things (IoT) devices",
+      "entity_id": "anomaly-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3711,
+    240
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.5220-0012376700003636",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "microcontroller",
+      "role": "deployed-on",
+      "evidence": "embeds a deep neural network (DNN) in a microcontroller that accurately recognizes different animal species",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "we present an image classification system on a low power Edge-AI device",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3709,
+    204
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icemi59194.2023.10270310",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "nano-UAV",
+      "role": "deployed-on",
+      "evidence": "A high efficiency (computational efficiency reaches 4.8 MACs/Cycle, and energy efficiency reaches 4.7 mJ/frame) has been achieved on the nano-UAV",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "single pedestrian tracking",
+      "evidence": "we design a lightweight single pedestrian tracking algorithm that ensures its resource footprint meets the limitations of nano-UAVs",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3972,
+    275
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1145-3719210",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "GWT GAP9 System-on-Chip",
+      "role": "deployed-on",
+      "evidence": "requiring 33 mW on a GWT GAP9 System-on-Chip aboard a Crazyflie nano-UAV",
+      "entity_id": "gap9"
+     },
+     {
+      "name": "Crazyflie nano-UAV",
+      "role": "deployed-on",
+      "evidence": "aboard a Crazyflie nano-UAV",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "object detection",
+      "evidence": "tiny image-based convolutional neural network (CNN) for pest detection",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4016,
+    277
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-sustech63138.2025.11025634",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "estimated",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "semantic segmentation of crop and weed species",
+      "evidence": "semantic segmentation of crop and weed species using multimodal RGB-D imaging",
+      "entity_id": null
+     },
+     {
+      "name": "scene understanding from multimodal image and audio data",
+      "evidence": "scene understanding from multimodal image and audio data",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3852,
+    498
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1007-s11263-014-0788-3",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Object Recognition",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3430,
+    131
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1109-ijcnn.2015.7280696",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3437,
+    121
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2017.00682",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "estimated",
+    "platforms": [
+     {
+      "name": "neuromorphic spiking neuron chips",
+      "role": "mentioned",
+      "evidence": "deployed on power-efficient neuromorphic spiking neuron chips, for use in embedded applications",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Conversion of Continuous-Valued Deep Networks to Efficient Event-Driven Networks for Image Classification",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3839,
+    245
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2019.00095",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "estimated",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "complex visual recognition problems such as CIFAR-10 and ImageNet",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3633,
+    170
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-cvpr42600.2020.01357",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3494,
+    121
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-030-58607-2-23",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3422,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-2103.00476",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3821,
+    121
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2106.06984",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "produce SNN with state-of-the-art architecture on the large-scale ImageNet dataset, including MobileNet and RegNet",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3813,
+    179
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-dac18074.2021.9586266",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "enabling the accuracy of 73.87% (VGG-16) and 70.37% (ResNet-34) for ImageNet",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3646,
+    178
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1073-pnas.1604850113",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "neuromorphic hardware",
+      "role": "deployed-on",
+      "evidence": "to perform classification tasks on neuromorphic hardware",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "to perform classification tasks on neuromorphic hardware",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3611,
+    199
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-ijcnn.2015.7280625",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "SpiNNaker",
+      "role": "deployed-on",
+      "evidence": "implementations of trained spiking Deep Belief Networks on SpiNNaker",
+      "entity_id": "spinnaker"
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3453,
+    176
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1109-ijcnn48605.2020.9207109",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "Intel Loihi",
+      "role": "deployed-on",
+      "evidence": "convert it into the spike domain for its deployment on Intel Loihi, which enables real-time gesture recognition",
+      "entity_id": "loihi"
+     }
+    ],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "which enables real-time gesture recognition",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3935,
+    228
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1145-3501770",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Intel Loihi",
+      "role": "deployed-on",
+      "evidence": "a programming interface derived from Keras and compiler optimized for mapping deep convolutional SNNs to the multi-core Intel Loihi architecture",
+      "entity_id": "loihi"
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "we report the lowest error rate of 8.52% for the CIFAR-10 dataset on neuromorphic hardware",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "NxTF",
+      "evidence": "we developed NxTF: a programming interface derived from Keras and compiler optimized for mapping deep convolutional SNNs",
+      "entity_id": null
+     }
+    ],
+    "method_families": [
+     "direct-snn-training",
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3899,
+    322
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2004.01656",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "BrainScaleS",
+      "role": "deployed-on",
+      "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
+      "entity_id": "brainscales-2"
+     },
+     {
+      "name": "Spikey",
+      "role": "deployed-on",
+      "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
+      "entity_id": null
+     },
+     {
+      "name": "SpiNNaker",
+      "role": "deployed-on",
+      "evidence": "measure the energy-per-inference for three neuromorphic hardware systems (BrainScaleS, Spikey, SpiNNaker)",
+      "entity_id": "spinnaker"
+     },
+     {
+      "name": "NEST",
+      "role": "compared-against",
+      "evidence": "common simulation frameworks for CPU (NEST)",
+      "entity_id": null
+     },
+     {
+      "name": "GeNN",
+      "role": "compared-against",
+      "evidence": "CPU/GPU (GeNN)",
+      "entity_id": null
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "nas",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3690,
+    429
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2303.04347",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "neuromorphic hardware",
+      "role": "mentioned",
+      "evidence": "low power consumption and fast inference on neuromorphic hardware",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We evaluate our method on CIFAR-10/100 and ImageNet datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3868,
+    217
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2202.01440",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We evaluate our algorithm on the CIFAR-10, CIFAR-100 and ImageNet datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3923,
+    180
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2302.02091",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "achieves state-of-the-art performance on CIFAR-10, CIFAR-100, and ImageNet datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3848,
+    175
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2302.10685",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "neuromorphic chips",
+      "role": "mentioned",
+      "evidence": "hampers the practical applications of SNNs to neuromorphic chips",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "state-of-the-art performance on CIFAR-10, CIFAR-100, and ImageNet datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3904,
+    223
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-slip-relu",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3397,
+    117
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-2204.13271",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Experimental results on CIFAR and ImageNet demonstrate that our algorithm is efficient and accurate.",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3795,
+    173
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.24963-ijcai.2022-347",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We conduct experiments on challenging datasets including CIFAR10 (95.44% top-1), CIFAR100 (78.3% top-1) and ImageNet (73.16% top-1).",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3920,
+    199
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2305.19868",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "various computer vision tasks, including image classification, object detection, and semantic segmentation",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "object detection",
+      "evidence": "various computer vision tasks, including image classification, object detection, and semantic segmentation",
+      "entity_id": "object-detection"
+     },
+     {
+      "name": "semantic segmentation",
+      "evidence": "various computer vision tasks, including image classification, object detection, and semantic segmentation",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3831,
+    254
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2303.10276",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Our experiments on CIFAR-10 and ImageNet datasets have demonstrated an average 40% speedup",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3861,
+    164
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2022.918793",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "achieve an accuracy of 70.18% on ImageNet within 8 time steps",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3836,
+    269
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2304.01230",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "96.1% accuracy with an average of 1.08 timesteps on the CIFAR-10 test dataset",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training",
+     "ann-to-snn-conversion",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3881,
+    182
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.neunet.2024.107076",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "achieves state-of-the-art performance on CIFAR datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3824,
+    158
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2412.16219",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "energy savings of up to 70.1%, 60.3%, and 43.1% on CIFAR-10, CIFAR-100, and ImageNet datasets",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "object detection",
+      "evidence": "event-driven classification tasks, object detection, and segmentation tasks",
+      "entity_id": "object-detection"
+     },
+     {
+      "name": "segmentation",
+      "evidence": "event-driven classification tasks, object detection, and segmentation tasks",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3891,
+    585
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2505.01730",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "ResNet-34 SNN obtained using PASCAL achieves an accuracy of $\\approx$74\\% on ImageNet",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3879,
+    181
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2505.01730",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "the ResNet-34 SNN obtained using PASCAL achieves an accuracy of $\\approx$74\\% on ImageNet",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3881,
+    182
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2511.05215",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "estimated",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "across vision, language, and transformer workloads",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "int8",
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3759,
+    151
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-spikeconverter",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3425,
+    121
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-2505.06417",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Loihi 2",
+      "role": "deployed-on",
+      "evidence": "We evaluated the performance of this network on Loihi 2",
+      "entity_id": "loihi-2"
+     },
+     {
+      "name": "Jetson Xavier",
+      "role": "compared-against",
+      "evidence": "compared it to NVIDIA's Jetson Xavier edge AI platform",
+      "entity_id": null
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3743,
+    226
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-qac",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3419,
+    124
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "survey-mt-snn-withdrawn-iclr",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3437,
+    121
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2026.1783326",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Extensive experiments on CIFAR-10, CIFAR-100, ImageNet-1K, CIFAR10-DVS, and DVS-Gesture",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "CIFAR10-DVS, and DVS-Gesture",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking",
+     "int4-or-mixed"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "qat",
+     "mixed-precision"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4067,
+    261
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2503.17394",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "nearly lossless on N-MNIST and 10.1% higher than standard methods on CIFAR10-DVS",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3853,
+    707
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2102.04159",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We evaluate our SEW ResNet on ImageNet, DVS Gesture, and CIFAR10-DVS datasets",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "We evaluate our SEW ResNet on ImageNet, DVS Gesture, and CIFAR10-DVS datasets",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3834,
+    237
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2011.05280",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "93.15 % on CIFAR-10, 67.8 % on DVS-CIFAR10, and 67.05% on ImageNet",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3973,
+    177
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2007.05785",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We evaluate the proposed method for image classification tasks on both traditional static MNIST, Fashion-MNIST, CIFAR-10 datasets",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "neuromorphic N-MNIST, CIFAR10-DVS, DVS128 Gesture datasets",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3928,
+    238
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2202.11946",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "including CIFAR-10/100 and ImageNet",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "Remarkably on DVS-CIFAR10, we obtained 83$\\%$ top-1 accuracy",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3889,
+    207
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2209.15425",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "estimated",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Spikformer with SSA can outperform the state-of-the-art SNNs-like frameworks in image classification on both neuromorphic and static datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3792,
+    183
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2304.11954",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "mainstream neuromorphic hardware",
+      "role": "mentioned",
+      "evidence": "make them unsuitable for deployment on mainstream neuromorphic hardware",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "13 datasets spanning large static images, neuromorphic data, and natural language tasks",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3816,
+    219
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2404.03663",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "On ImageNet-1K, Meta-SpikeFormer achieves 80.0\\% top-1 accuracy (55M)",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "object detection",
+      "evidence": "simultaneously supports classification, detection, and segmentation",
+      "entity_id": "object-detection"
+     },
+     {
+      "name": "segmentation",
+      "evidence": "simultaneously supports classification, detection, and segmentation",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3993,
+    245
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2408.08794",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "estimated",
+    "platforms": [
+     {
+      "name": "GPU",
+      "role": "compared-against",
+      "evidence": "cannot be fully exploited on GPUs due to architectural incompatibility",
+      "entity_id": null
+     },
+     {
+      "name": "analog in-memory computing (AIMC)",
+      "role": "deployed-on",
+      "evidence": "The architecture integrates analog in-memory computing (AIMC) for feedforward and fully connected layers",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Through image classification tasks and wireless communication symbol detection tasks",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "wireless communication symbol detection",
+      "evidence": "Through image classification tasks and wireless communication symbol detection tasks",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3878,
+    313
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-1810.08646",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "state of the art performance for an SNN on the MNIST, NMNIST, DVS Gesture, and TIDIGITS datasets",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "MNIST, NMNIST, DVS Gesture, and TIDIGITS datasets",
+      "entity_id": "gesture-dvs"
+     },
+     {
+      "name": "speech and audio",
+      "evidence": "MNIST, NMNIST, DVS Gesture, and TIDIGITS datasets",
+      "entity_id": "speech"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3674,
+    292
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-slayer-nxtf-gesture",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "Loihi 1",
+      "role": "deployed-on",
+      "evidence": "SLAYER-trained CNN on Loihi 1 via NxTF",
+      "entity_id": "loihi"
+     }
+    ],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "DVS Gesture tutorial",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "NxTF",
+      "evidence": "SLAYER-trained CNN on Loihi 1 via NxTF",
+      "entity_id": null
+     },
+     {
+      "name": "SLAYER",
+      "evidence": "SLAYER-trained CNN on Loihi 1 via NxTF",
+      "entity_id": null
+     },
+     {
+      "name": "nxsdk_modules_ncl",
+      "evidence": "Intel nxsdk_modules_ncl DVS Gesture tutorial",
+      "entity_id": "nxsdk"
+     }
+    ],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3452,
+    358
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-2205.10242",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "Sinabs",
+      "evidence": "https://github.com/synsense/sinabs-exodus",
+      "entity_id": "sinabs"
+     }
+    ],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3833,
+    159
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2510.13757",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Loihi 2",
+      "role": "deployed-on",
+      "evidence": "deployment on Intel's Loihi 2 neuromorphic chip",
+      "entity_id": "loihi-2"
+     },
+     {
+      "name": "NVIDIA Jetson Orin Nano",
+      "role": "compared-against",
+      "evidence": "classification on Loihi 2 is up to 18x faster and uses 250x less energy than on an NVIDIA Jetson Orin Nano",
+      "entity_id": "jetson-orin-nano"
+     }
+    ],
+    "applications": [
+     {
+      "name": "keyword spotting",
+      "evidence": "We evaluate our approach on keyword recognition tasks using the Spiking Heidelberg Digits and Spiking Speech Commands datasets",
+      "entity_id": "kws"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3681,
+    322
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2511.01553",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Intel Loihi 2",
+      "role": "deployed-on",
+      "evidence": "Deployed on Intel Loihi 2 as the first online continual learner on that chip",
+      "entity_id": "loihi-2"
+     },
+     {
+      "name": "Jetson Orin Nano",
+      "role": "compared-against",
+      "evidence": "7.3x lower latency and 341x lower energy than Replay on a Jetson Orin Nano",
+      "entity_id": "jetson-orin-nano"
+     }
+    ],
+    "applications": [
+     {
+      "name": "online continual learning",
+      "evidence": "online continual learning (learning from each sample before the next arrives)",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3780,
+    274
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2304.06793",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "Speck",
+      "role": "deployed-on",
+      "evidence": "we present a smart vision sensor System on Chip (SoC), featuring an event-based camera and a low-power asynchronous spiking Convolutional Neural Network (sCNN) computing architecture embedded on a single chip",
+      "entity_id": "speck"
+     }
+    ],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "featuring an event-based camera and a low-power asynchronous spiking Convolutional Neural Network (sCNN)",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3808,
+    263
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1038-s41467-024-47811-6",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Speck",
+      "role": "deployed-on",
+      "evidence": "we design and fabricate an asynchronous chip called “Speck”, a sensing-computing neuromorphic system on chip",
+      "entity_id": "speck"
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3772,
+    188
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-hiaer-spike-cri",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "HiAER-Spike",
+      "role": "deployed-on",
+      "evidence": "DVS128 Gesture Inference on HiAER-Spike Hardware",
+      "entity_id": "hiaer-spike"
+     }
+    ],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "DVS128 Gesture Inference on HiAER-Spike Hardware",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3395,
+    209
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1038-s42256-020-0159-4",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "Intel Loihi",
+      "role": "deployed-on",
+      "evidence": "implemented on the Intel Loihi neuromorphic system",
+      "entity_id": "loihi"
+     }
+    ],
+    "applications": [
+     {
+      "name": "odourant identification",
+      "evidence": "rapid online learning and identification of odourant samples under noise",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3797,
+    206
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-1903.02504",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Intel's Loihi neuromorphic processor",
+      "role": "deployed-on",
+      "evidence": "We integrated our neuromorphic algorithm to Intel's Loihi neuromorphic processor",
+      "entity_id": "loihi"
+     },
+     {
+      "name": "CPU",
+      "role": "compared-against",
+      "evidence": "GMapping run on a CPU",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "simultaneous localization and mapping (SLAM)",
+      "evidence": "solves the unidimensional SLAM",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3769,
+    262
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2003.01157",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Loihi",
+      "role": "deployed-on",
+      "evidence": "we deployed the trained SAN on Intel's Loihi neuromorphic processor",
+      "entity_id": "loihi"
+     },
+     {
+      "name": "Jetson TX2",
+      "role": "compared-against",
+      "evidence": "consumed 75 times less energy per inference as compared to DDPG on Jetson TX2",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "mapless navigation",
+      "evidence": "benchmark it in learning control policies for mapless navigation",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3869,
+    269
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2403.08928",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Intel neuromorphic research chip Loihi",
+      "role": "deployed-on",
+      "evidence": "We then ported the SNN to the Intel neuromorphic research chip Loihi interfaced with a KUKA robotic arm.",
+      "entity_id": "loihi"
+     },
+     {
+      "name": "CPU/GPU architectures",
+      "role": "compared-against",
+      "evidence": "we show latency competitive with current CPU/GPU architectures",
+      "entity_id": null
+     },
+     {
+      "name": "state-of-the-art low-energy edge-hardware",
+      "role": "compared-against",
+      "evidence": "one order of magnitude less energy usage in comparison to state-of-the-art low-energy edge-hardware",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "force-torque feedback control for industrial object insertion",
+      "evidence": "real-world industrial task of object insertion",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3783,
+    366
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2406.15112",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Xylo Audio 2 (SYNS61210)",
+      "role": "deployed-on",
+      "evidence": "implementation of a spoken audio keyword-spotting (KWS) benchmark \"Aloha\" on the Xylo Audio 2 (SYNS61210) Neuromorphic processor device",
+      "entity_id": "xylo"
+     }
+    ],
+    "applications": [
+     {
+      "name": "keyword spotting",
+      "evidence": "spoken audio keyword-spotting (KWS) benchmark \"Aloha\"",
+      "entity_id": "kws"
+     }
+    ],
+    "precision": [
+     "spiking",
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3880,
+    270
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2309.16795",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "Loihi",
+      "role": "deployed-on",
+      "evidence": "follow up with an implementation on Loihi, a neuromorphic chip by Intel",
+      "entity_id": "loihi"
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We benchmark Quartz on MNIST, CIFAR10, and ImageNet in simulation",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3917,
+    233
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-adaptive-fission",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3366,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1126-science.adh1174",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "NorthPole",
+      "role": "deployed-on",
+      "evidence": "NorthPole is a neural inference architecture that blurs this boundary by eliminating off-chip memory",
+      "entity_id": "northpole"
+     },
+     {
+      "name": "graphics processing unit (GPU)",
+      "role": "compared-against",
+      "evidence": "relative to a graphics processing unit (GPU) that uses a comparable 12-nanometer technology process",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "On the ResNet50 benchmark image classification network",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "object detection",
+      "evidence": "Similar results are reported for the Yolo-v4 detection network",
+      "entity_id": "object-detection"
+     }
+    ],
+    "precision": [
+     "int4-or-mixed"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3711,
+    315
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1038-s41586-019-1424-8",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "Tianjic",
+      "role": "deployed-on",
+      "evidence": "Towards artificial general intelligence with hybrid Tianjic chip architecture",
+      "entity_id": "tianjic"
+     }
+    ],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3404,
+    158
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-1804.07858",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "ODIN",
+      "role": "deployed-on",
+      "evidence": "we present ODIN, a 0.086-mm$^2$ 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28nm FDSOI CMOS",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "ODIN achieves a classification accuracy of 84.5% while consuming only 15nJ/inference",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3976,
+    255
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2208.09759",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "0.45-mm$^2$ spiking RNN processor",
+      "role": "deployed-on",
+      "evidence": "We propose a 0.45-mm$^2$ spiking RNN processor enabling task-agnostic online learning over seconds",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "navigation",
+      "evidence": "which we demonstrate for navigation, gesture recognition, and keyword spotting",
+      "entity_id": null
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "which we demonstrate for navigation, gesture recognition, and keyword spotting",
+      "entity_id": "gesture-dvs"
+     },
+     {
+      "name": "keyword spotting",
+      "evidence": "which we demonstrate for navigation, gesture recognition, and keyword spotting",
+      "entity_id": "kws"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": false,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3593,
+    336
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2023.1187252",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "synthesis-only",
+    "platforms": [
+     {
+      "name": "SENECA",
+      "role": "deployed-on",
+      "evidence": "deploying various algorithms on the SENECA platform",
+      "entity_id": "seneca"
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3894,
+    158
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-1904.08513",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "MorphIC",
+      "role": "deployed-on",
+      "evidence": "we demonstrate MorphIC, a quad-core binary-weight digital neuromorphic processor",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "on the MNIST classification task",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "binary-ternary",
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "qat",
+     "other"
+    ],
+    "training_on_device": true,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3981,
+    205
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2021.664208",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "μBrain",
+      "role": "deployed-on",
+      "evidence": "We present an instantiation of the μBrain architecture in a 40 nm CMOS digital chip and demonstrate its efficiency in a radar-based gesture classification with a power consumption of 70 μW",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "radar",
+      "evidence": "radar-based gesture classification with a power consumption of 70 μW",
+      "entity_id": "radar"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": true,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3977,
+    241
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1145-3514253",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "Xilinx ARM-FPGA SoC boards",
+      "role": "deployed-on",
+      "evidence": "Our experimental results on multiple Xilinx ARM-FPGA SoC boards demonstrate that our SyncNN is scalable",
+      "entity_id": null
+     },
+     {
+      "name": "Vitis AI",
+      "role": "compared-against",
+      "evidence": "we compare the performance of SyncNN with conventional CNNs using the Vitis AI",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "better performance compared to Vitis AI for image classification using small networks",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "int8",
+     "int4-or-mixed",
+     "fp16-or-higher",
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "Vitis AI",
+      "evidence": "conventional CNNs using the Vitis AI",
+      "entity_id": "vitis-ai"
+     }
+    ],
+    "method_families": [
+     "ptq",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4141,
+    350
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-tetc.2024.3511676",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "synthesis-only",
+    "platforms": [
+     {
+      "name": "Field Programmable Gate Arrays",
+      "role": "deployed-on",
+      "evidence": "generating efficient, low-power, and low-area SNN accelerators on Field Programmable Gate Arrays for inference at the edge",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Spiker+ is tested on three benchmark datasets: MNIST",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "speech and audio",
+      "evidence": "Spiking Heidelberg Dataset (SHD), and AudioMNIST",
+      "entity_id": "speech"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4051,
+    277
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-tcad.2024.3380550",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "FireFly v2",
+      "role": "deployed-on",
+      "evidence": "we introduce FireFly v2, an field-programmable gate array (FPGA) SNN accelerator",
+      "entity_id": null
+     },
+     {
+      "name": "FPGA",
+      "role": "deployed-on",
+      "evidence": "an field-programmable gate array (FPGA) SNN accelerator",
+      "entity_id": null
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3991,
+    225
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-tvlsi.2022.3196839",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "field-programmable gate array (FPGA)-based accelerators",
+      "role": "compared-against",
+      "evidence": "compared with state-of-the-art field-programmable gate array (FPGA)-based accelerators",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image segmentation",
+      "evidence": "Cerebron is verified on image segmentation and classification tasks",
+      "entity_id": null
+     },
+     {
+      "name": "image classification",
+      "evidence": "Cerebron is verified on image segmentation and classification tasks",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4043,
+    256
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2608.19046",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "synthesis-only",
+    "platforms": [
+     {
+      "name": "LoAS",
+      "role": "deployed-on",
+      "evidence": "integrates the PASC-IF neuron into the LoAS hardware framework",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "requires a large number of inference timesteps to match the source ANN accuracy on real-world vision datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3978,
+    224
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-cvpr.2017.781",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "gesture and event vision",
+      "evidence": "Fully Event-Based Gesture Recognition System",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3426,
+    395
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "survey-gelneuro",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3361,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1038-s41467-026-68858-7",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "neuromorphic chip",
+      "role": "deployed-on",
+      "evidence": "when implemented on a neuromorphic chip, the SNN demonstrates robustness to the constrained resolution and mismatches of analog neurons",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "tactile sensing",
+      "evidence": "modular artificial tactile system combining a Fiber Bragg Grating-based e-skin with a spiking neural network (SNN)",
+      "entity_id": null
+     },
+     {
+      "name": "touch localization",
+      "evidence": "Our architecture achieves up to 10× localization super-resolution",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3894,
+    296
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.36227-techrxiv.11854254",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "SpiNNaker",
+      "role": "deployed-on",
+      "evidence": "A spiking neural network, which is running on SpiNNaker, predicts the location of arrival of the moving ball",
+      "entity_id": "spinnaker"
+     },
+     {
+      "name": "Arduino Due",
+      "role": "deployed-on",
+      "evidence": "At the backbone of the system is a microprocessor (Arduino Due) which facilitates the communication between different robot parts",
+      "entity_id": null
+     },
+     {
+      "name": "DVS",
+      "role": "deployed-on",
+      "evidence": "utilizes an Address Event Representation (AER) type of camera (DVS) to capture features of a moving ball",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "robotic goalkeeper ball interception",
+      "evidence": "its implementation on the goalkeeper task",
+      "entity_id": null
+     },
+     {
+      "name": "gesture and event vision",
+      "evidence": "utilizes an Address Event Representation (AER) type of camera (DVS) to capture features of a moving ball",
+      "entity_id": "gesture-dvs"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3830,
+    397
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1016-j.neunet.2019.09.008",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "SpiNNaker 103 machine",
+      "role": "deployed-on",
+      "evidence": "software simulations and implementations into a SpiNNaker 103 machine were performed",
+      "entity_id": "spinnaker"
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "implementation of state-of-the-art models on both the MNIST and the event-based NMNIST digit recognition datasets",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3895,
+    252
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-ieeeconf60004.2024.10942794",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "SpiNNaker2",
+      "role": "deployed-on",
+      "evidence": "the converted SNNs are mapped onto the SpiNNaker2 neuromorphic board",
+      "entity_id": "spinnaker-2"
+     },
+     {
+      "name": "NVIDIA Jetson Xavier",
+      "role": "compared-against",
+      "evidence": "the original CNNs deployed on an NVIDIA Jetson Xavier",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "multidimensional harmonic retrieval",
+      "evidence": "single-snapshot multidimensional harmonic retrieval (MHR)",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking",
+     "fp16-or-higher"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3863,
+    307
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icons69015.2025.00021",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "SpiNNaker2",
+      "role": "deployed-on",
+      "evidence": "embedded deployment on the SpiNNaker2 neuromorphic chip",
+      "entity_id": "spinnaker-2"
+     },
+     {
+      "name": "GTX 1650 GPU",
+      "role": "compared-against",
+      "evidence": "comparing performance against a GTX 1650 GPU baseline",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "reinforcement learning control",
+      "evidence": "solve two classical control tasks",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "int8",
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "qat"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3844,
+    256
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-datta2025-snn-meets-ann",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3429,
+    121
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "doi-10.1126-sciadv.adi1480",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "neuromorphic chips",
+      "role": "mentioned",
+      "evidence": "deploying SNNs on neuromorphic chips",
+      "entity_id": null
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "SpikingJelly",
+      "evidence": "we present the SpikingJelly framework",
+      "entity_id": "spikingjelly"
+     }
+    ],
+    "method_families": [
+     "direct-snn-training"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3763,
+    200
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1088-2634-4386-ac5ac5",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "We evaluate converted SNNs on CIFAR-10 and ImageNet classification tasks",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "GeNN",
+      "evidence": "SNNs are simulated using GeNN with extensions to efficiently support convolutional connectivity and batching",
+      "entity_id": null
+     },
+     {
+      "name": "mlGeNN",
+      "evidence": "In this paper we present mlGeNN—a Python library for the conversion of artificial neural networks (ANNs) specified in Keras to spiking neural networks (SNNs)",
+      "entity_id": null
+     }
+    ],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3646,
+    294
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.3389-fnins.2018.00291",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "SpiNNaker",
+      "role": "deployed-on",
+      "evidence": "We here describe the first full-scale simulations of a cortical microcircuit with biological time scales on SpiNNaker.",
+      "entity_id": "spinnaker"
+     },
+     {
+      "name": "NEST",
+      "role": "compared-against",
+      "evidence": "Comparison with simulations using the NEST software on a high-performance cluster shows that both simulators can reach a similar accuracy",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "cortical microcircuit simulation",
+      "evidence": "full-scale simulations of a cortical microcircuit with biological time scales on SpiNNaker",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": true,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4171,
+    301
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "survey-nest5g-k-computer",
+   "status": "tagged",
+   "tags": {
+    "in_scope": false,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3377,
+    105
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "survey-onoszko-stm32n6-npu",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [],
+    "applications": [],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3452,
+    109
+   ],
+   "input_mode": "title"
+  },
+  {
+   "item_id": "arxiv-2511.12136",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "Arduino Portenta H7",
+      "role": "deployed-on",
+      "evidence": "large memory reductions that enable microcontroller deployment (Arduino Portenta H7)",
+      "entity_id": "arduino-portenta-h7"
+     },
+     {
+      "name": "desktop CPU",
+      "role": "compared-against",
+      "evidence": "achieving ~10 speedups on desktop CPU",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Experiments on N-MNIST and ST-MNIST",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [
+     {
+      "name": "SNNTorch",
+      "evidence": "Trained models exported from SNNTorch are translated to a compact C representation",
+      "entity_id": "snntorch"
+     }
+    ],
+    "method_families": [
+     "pruning",
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3780,
+    332
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-icsp69961.2026.11540798",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "STM32H7",
+      "role": "deployed-on",
+      "evidence": "Physical benchmarks on the STM32H7 MCU across both static MNIST and continuous Speech wake-word tasks",
+      "entity_id": "stm32h7"
+     },
+     {
+      "name": "ARM Cortex-M7",
+      "role": "deployed-on",
+      "evidence": "hardware-software co-optimization architecture tailored for ARM Cortex-M7 processors",
+      "entity_id": "cortex-m7"
+     }
+    ],
+    "applications": [
+     {
+      "name": "image classification",
+      "evidence": "Evaluated on the MNIST task using a recurrent SNN (784-256-10)",
+      "entity_id": "image-classification"
+     },
+     {
+      "name": "keyword spotting",
+      "evidence": "continuous Speech wake-word tasks",
+      "entity_id": "kws"
+     }
+    ],
+    "precision": [
+     "spiking",
+     "int4-or-mixed"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": true
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    4092,
+    330
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "arxiv-2506.11760",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "FPGAs",
+      "role": "deployed-on",
+      "evidence": "a novel RISC-V-based soft vector processor (FeNN), tailored to simulating SNNs on FPGAs",
+      "entity_id": null
+     },
+     {
+      "name": "embedded GPU",
+      "role": "compared-against",
+      "evidence": "a single FeNN core can simulate an SNN classifier faster than both an embedded GPU and the Loihi neuromorphic system",
+      "entity_id": null
+     },
+     {
+      "name": "Loihi",
+      "role": "compared-against",
+      "evidence": "a single FeNN core can simulate an SNN classifier faster than both an embedded GPU and the Loihi neuromorphic system",
+      "entity_id": "loihi"
+     },
+     {
+      "name": "GPUs",
+      "role": "mentioned",
+      "evidence": "mainstream accelerators like GPUs and TPUs are designed for the high arithmetic intensity of standard ANNs",
+      "entity_id": null
+     },
+     {
+      "name": "TPUs",
+      "role": "mentioned",
+      "evidence": "mainstream accelerators like GPUs and TPUs are designed for the high arithmetic intensity of standard ANNs",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "SNN classifier",
+      "evidence": "a single FeNN core can simulate an SNN classifier faster than both an embedded GPU and the Loihi neuromorphic system",
+      "entity_id": null
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3716,
+    502
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1088-2634-4386-ae688e",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "none",
+    "platforms": [
+     {
+      "name": "UltraScale+ FPGAs",
+      "role": "deployed-on",
+      "evidence": "tailored to simulating SNNs on modern UltraScale+ FPGAs",
+      "entity_id": null
+     },
+     {
+      "name": "Graphical Processing Units",
+      "role": "mentioned",
+      "evidence": "not well-matched to standard accelerators like Graphical Processing Units and Tensor Processing Units (TPUs)",
+      "entity_id": null
+     },
+     {
+      "name": "Tensor Processing Units",
+      "role": "mentioned",
+      "evidence": "not well-matched to standard accelerators like Graphical Processing Units and Tensor Processing Units (TPUs)",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "keyword spotting",
+      "evidence": "particularly well-suited to spatio-temporal tasks such as keyword spotting and video classification",
+      "entity_id": "kws"
+     },
+     {
+      "name": "Braille tactile classification",
+      "evidence": "Spiking Heidelberg Digits, Neuromorphic MNIST and Braille tactile classification tasks",
+      "entity_id": null
+     },
+     {
+      "name": "image classification",
+      "evidence": "state-of-the-art classification accuracy on the Spiking Heidelberg Digits, Neuromorphic MNIST",
+      "entity_id": "image-classification"
+     }
+    ],
+    "precision": [
+     "spiking"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "other"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3799,
+    470
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1109-aicas48895.2020.9073867",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "ran-on-device-unmeasured",
+    "platforms": [
+     {
+      "name": "Coral Edge TPU Board",
+      "role": "deployed-on",
+      "evidence": "benchmark the Coral Edge TPU Board in a high-speed object tracking and prediction application",
+      "entity_id": "coral-edge-tpu"
+     },
+     {
+      "name": "Google Edge TPU",
+      "role": "deployed-on",
+      "evidence": "The Google Edge TPU, first used on a Cloud platform, is one such accelerator",
+      "entity_id": "coral-edge-tpu"
+     },
+     {
+      "name": "Intel Compute Stick",
+      "role": "compared-against",
+      "evidence": "In comparison to a floating point architecture of similar form factor, the Intel Compute Stick",
+      "entity_id": null
+     }
+    ],
+    "applications": [
+     {
+      "name": "object tracking and path prediction",
+      "evidence": "high-speed object tracking and prediction application",
+      "entity_id": null
+     }
+    ],
+    "precision": [],
+    "toolchains": [],
+    "method_families": [],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": false,
+     "latency": false,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3699,
+    332
+   ],
+   "input_mode": "abstract"
+  },
+  {
+   "item_id": "doi-10.1007-978-3-032-22911-3-9",
+   "status": "tagged",
+   "tags": {
+    "in_scope": true,
+    "execution_level": "measured-on-device",
+    "platforms": [
+     {
+      "name": "ARM Cortex-M4",
+      "role": "compared-against",
+      "evidence": "deployed on both ARM Cortex-M4 digital MCUs and commercial analog neuromorphic chips",
+      "entity_id": "cortex-m4"
+     },
+     {
+      "name": "commercial analog neuromorphic chips",
+      "role": "deployed-on",
+      "evidence": "deployed on both ARM Cortex-M4 digital MCUs and commercial analog neuromorphic chips",
+      "entity_id": null
+     }
+    ],
+    "applications": [],
+    "precision": [
+     "spiking",
+     "int8"
+    ],
+    "toolchains": [],
+    "method_families": [
+     "ann-to-snn-conversion"
+    ],
+    "training_on_device": false,
+    "measurements": {
+     "power": false,
+     "energy": true,
+     "latency": true,
+     "memory": false
+    },
+    "news_type": null,
+    "companies": []
+   },
+   "error": null,
+   "usage": [
+    3790,
+    267
+   ],
+   "input_mode": "abstract"
+  }
+ ],
+ "skipped": [],
+ "scores": {
+  "items": 113,
+  "untagged": 0,
+  "platform_role": {
+   "tp": 45,
+   "fp": 50,
+   "fn": 44,
+   "p": 0.47368421052631576,
+   "r": 0.5056179775280899,
+   "f1": 0.48913043478260865,
+   "n": 113
+  },
+  "application": {
+   "tp": 25,
+   "fp": 14,
+   "fn": 16,
+   "p": 0.6410256410256411,
+   "r": 0.6097560975609756,
+   "f1": 0.625,
+   "n": 35
+  },
+  "precision": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 16,
+   "p": 1.0,
+   "r": 0.3333333333333333,
+   "f1": 0.5,
+   "n": 23
+  },
+  "toolchain": {
+   "tp": 2,
+   "fp": 2,
+   "fn": 31,
+   "p": 0.5,
+   "r": 0.06060606060606061,
+   "f1": 0.10810810810810813,
+   "n": 27
+  },
+  "in_scope": {
+   "tp": 66,
+   "fp": 15,
+   "fn": 2,
+   "p": 0.8148148148148148,
+   "r": 0.9705882352941176,
+   "f1": 0.8859060402684563,
+   "n": 113
+  },
+  "execution_level_accuracy": 0.5294117647058824
+ },
+ "totals": {
+  "input_tokens": 424782,
+  "output_tokens": 27579,
+  "tagged": 113,
+  "untagged": 0
+ },
+ "unresolved": {
+  "platforms": {
+   "neuromorphic hardware": 2,
+   "NEST": 2,
+   "neuromorphic chips": 2,
+   "ONNX Runtime": 1,
+   "microcontrollers": 1,
+   "Microcontroller-Based Platforms": 1,
+   "ultra-low-power microcontroller": 1,
+   "microcontroller": 1,
+   "nano-UAV": 1,
+   "Crazyflie nano-UAV": 1,
+   "neuromorphic spiking neuron chips": 1,
+   "Spikey": 1,
+   "GeNN": 1,
+   "Jetson Xavier": 1,
+   "mainstream neuromorphic hardware": 1,
+   "GPU": 1,
+   "analog in-memory computing (AIMC)": 1,
+   "CPU": 1,
+   "Jetson TX2": 1,
+   "CPU/GPU architectures": 1,
+   "state-of-the-art low-energy edge-hardware": 1,
+   "graphics processing unit (GPU)": 1,
+   "ODIN": 1,
+   "0.45-mm$^2$ spiking RNN processor": 1,
+   "MorphIC": 1,
+   "μBrain": 1,
+   "Xilinx ARM-FPGA SoC boards": 1,
+   "Vitis AI": 1,
+   "Field Programmable Gate Arrays": 1,
+   "FireFly v2": 1,
+   "FPGA": 1,
+   "field-programmable gate array (FPGA)-based accelerators": 1,
+   "LoAS": 1,
+   "neuromorphic chip": 1,
+   "Arduino Due": 1,
+   "DVS": 1,
+   "NVIDIA Jetson Xavier": 1,
+   "GTX 1650 GPU": 1,
+   "desktop CPU": 1,
+   "FPGAs": 1,
+   "embedded GPU": 1,
+   "GPUs": 1,
+   "TPUs": 1,
+   "UltraScale+ FPGAs": 1,
+   "Graphical Processing Units": 1,
+   "Tensor Processing Units": 1,
+   "Intel Compute Stick": 1,
+   "commercial analog neuromorphic chips": 1
+  },
+  "toolchains": {
+   "NxTF": 2,
+   "custom TinyML compiler": 1,
+   "SLAYER": 1,
+   "GeNN": 1,
+   "mlGeNN": 1
+  },
+  "applications": {
+   "segmentation": 2,
+   "traffic classification": 1,
+   "microplastic detection from scattered signals": 1,
+   "student engagement monitoring": 1,
+   "wideband spectrum sensing": 1,
+   "fetal movement monitoring": 1,
+   "TSCH scheduling for IoT": 1,
+   "single pedestrian tracking": 1,
+   "semantic segmentation of crop and weed species": 1,
+   "scene understanding from multimodal image and audio data": 1,
+   "semantic segmentation": 1,
+   "wireless communication symbol detection": 1,
+   "online continual learning": 1,
+   "odourant identification": 1,
+   "simultaneous localization and mapping (SLAM)": 1,
+   "mapless navigation": 1,
+   "force-torque feedback control for industrial object insertion": 1,
+   "navigation": 1,
+   "image segmentation": 1,
+   "tactile sensing": 1,
+   "touch localization": 1,
+   "robotic goalkeeper ball interception": 1,
+   "multidimensional harmonic retrieval": 1,
+   "reinforcement learning control": 1,
+   "cortical microcircuit simulation": 1,
+   "SNN classifier": 1,
+   "Braille tactile classification": 1,
+   "object tracking and path prediction": 1
+  }
+ },
+ "updated": "2026-12-06T10:39:00Z"
+}
