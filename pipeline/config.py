@@ -50,3 +50,7 @@ def load_dotenv(path: Path | None = None) -> None:
 
 
 load_dotenv()
+
+# Nightly tagging cap and the trend switch (Phases 1 and 2 plan).
+TAG_CAP_PER_RUN = 150
+PUBLISH_TRENDS = False
