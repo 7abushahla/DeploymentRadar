@@ -147,3 +147,12 @@ def to_item(work: dict) -> dict:
         "abstract_source": "openalex" if abstract else "none",
         "low_confidence": False,
     }
+
+
+ARXIV_SOURCE = "S4306400194"  # OpenAlex source id of arXiv
+
+
+def count(client: httpx.Client, search: str, from_date: str, to_date: str) -> int:
+    params = _params(search=search, filter=f"from_publication_date:{from_date},to_publication_date:{to_date}",
+                     per_page=1)
+    return int(get_json(client, f"{BASE}/works", params, min_interval=MIN_INTERVAL)["meta"]["count"])

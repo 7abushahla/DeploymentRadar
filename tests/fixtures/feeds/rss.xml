@@ -1,0 +1,4 @@
+<?xml version="1.0"?><rss version="2.0"><channel><title>Vendor news</title>
+<item><title>New NPU MCU sampling</title><link>https://vendor.example/n1</link><pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate></item>
+<item><title>Older</title><link>https://vendor.example/n0</link><pubDate>Mon, 02 Nov 2026 09:00:00 GMT</pubDate></item>
+</channel></rss>

@@ -1,0 +1,50 @@
+"""How many items the pipeline sees: deployment works per year (OpenAlex) and per week (arXiv, before and after
+the keyword filter).
+
+python -m pipeline.measure.volume
+"""
+
+from __future__ import annotations
+
+from datetime import datetime, timedelta, timezone
+
+import httpx
+
+from pipeline.entities import Registry
+from pipeline.filter import load_terms, passes
+from pipeline.measure.common import ARXIV_CATEGORIES, DEPLOYMENT_QUERY, write
+from pipeline.sources import arxiv, openalex
+
+YEARS = range(2015, 2027)
+
+
+def run(client: httpx.Client, registry: Registry, terms: list[str], now: datetime | None = None) -> dict:
+    now = now or datetime.now(timezone.utc)
+    by_year = openalex.count_by_year(client, DEPLOYMENT_QUERY, YEARS)
+    week_ago = (now - timedelta(days=7)).date().isoformat()
+    last7 = openalex.count(client, DEPLOYMENT_QUERY, week_ago, now.date().isoformat())
+    items = arxiv.recent(client, ARXIV_CATEGORIES, days=7, now=now, max_results=8000)
+    post = [i for i in items if passes(f"{i['title']} {i.get('abstract') or ''}", registry, terms).passed]
+    return {
+        "measured_at": now.isoformat(),
+        "query": DEPLOYMENT_QUERY,
+        "openalex_by_year": by_year,
+        "openalex_last_7_days": last7,
+        "arxiv_categories": ARXIV_CATEGORIES,
+        "arxiv_weekly_pre": len(items),
+        "arxiv_weekly_post": len(post),
+        "backfill_items": sum(by_year.values()),
+    }
+
+
+def main() -> None:
+    from pipeline.config import REPO_ROOT
+    from pipeline.http import make_client
+
+    reg = Registry.load(REPO_ROOT / "data" / "entities")
+    data = run(make_client(), reg, load_terms(REPO_ROOT / "data" / "filter_terms.txt"))
+    print(write("volume", data))
+
+
+if __name__ == "__main__":
+    main()
