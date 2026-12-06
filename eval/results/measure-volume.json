@@ -1,5 +1,5 @@
 {
- "measured_at": "2026-12-06T09:47:52.285366+00:00",
+ "measured_at": "2026-12-06T09:53:18.281434+00:00",
  "query": "(microcontroller OR mcu OR tinyml OR neuromorphic OR \"edge device\" OR \"edge AI\" OR \"on-device\" OR \"spiking neural network\" OR \"neural processing unit\" OR fpga OR \"embedded system\") AND (\"neural network\" OR \"deep learning\" OR \"machine learning\" OR CNN OR SNN OR DNN OR inference)",
  "openalex_by_year": {
   "2015": 757,
@@ -25,7 +25,23 @@
   "eess.AS",
   "cs.ET"
  ],
- "arxiv_weekly_pre": 2367,
+ "arxiv_weekly_pre": 2366,
  "arxiv_weekly_post": 91,
- "backfill_items": 78755
+ "backfill_items": 78755,
+ "arxiv_query": "(abs:microcontroller OR abs:tinyml OR abs:neuromorphic OR abs:\"edge device\" OR abs:\"edge AI\" OR abs:\"on-device\" OR abs:\"spiking neural network\" OR abs:FPGA) AND (abs:\"neural network\" OR abs:\"deep learning\" OR abs:CNN OR abs:SNN OR abs:inference)",
+ "arxiv_by_year": {
+  "2015": 90,
+  "2016": 182,
+  "2017": 345,
+  "2018": 650,
+  "2019": 946,
+  "2020": 1401,
+  "2021": 1527,
+  "2022": 1680,
+  "2023": 1973,
+  "2024": 2259,
+  "2025": 2869,
+  "2026": 3114
+ },
+ "arxiv_backfill_items": 17036
 }

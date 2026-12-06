@@ -21,3 +21,18 @@ def test_contact_email_absent_is_none(monkeypatch):
 
 def test_gate_values():
     assert config.GATE == {"platform_role_f1": 0.85, "application_f1": 0.80}
+
+
+def test_dotenv_loads_without_overriding(tmp_path, monkeypatch):
+    env = tmp_path / ".env"
+    env.write_text("# comment\nOPENALEX_API_KEY=abc\nRADAR_CONTACT_EMAIL=\"x@example.org\"\n")
+    monkeypatch.delenv("OPENALEX_API_KEY", raising=False)
+    monkeypatch.setenv("RADAR_CONTACT_EMAIL", "kept@example.org")
+    config.load_dotenv(env)
+    import os
+    assert os.environ["OPENALEX_API_KEY"] == "abc"
+    assert os.environ["RADAR_CONTACT_EMAIL"] == "kept@example.org"
+
+
+def test_dotenv_missing_file_is_fine(tmp_path):
+    config.load_dotenv(tmp_path / "absent.env")

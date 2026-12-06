@@ -32,3 +32,21 @@ def model_backend() -> Literal["cli", "api"]:
     if value not in ("cli", "api"):
         raise ValueError(f"RADAR_MODEL_BACKEND must be 'cli' or 'api', got {value!r}")
     return value  # type: ignore[return-value]
+
+
+def load_dotenv(path: Path | None = None) -> None:
+    """Load KEY=VALUE lines from the repository's untracked .env into the environment, never overriding a set value."""
+    path = Path(path) if path else REPO_ROOT / ".env"
+    if not path.exists():
+        return
+    for line in path.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key, value = key.strip(), value.strip().strip("\"'")
+        if key and key not in os.environ:
+            os.environ[key] = value
+
+
+load_dotenv()
