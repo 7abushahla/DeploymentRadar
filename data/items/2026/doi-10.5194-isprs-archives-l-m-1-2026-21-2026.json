@@ -22,5 +22,55 @@
  "institutions": [],
  "abstract": "Vineyard management relies on fruit composition to time the harvest and on soil properties to manage the vines, two kinds of information that are usually measured separately and processed offline. This paper presents a framework in which one visible and near-infrared (VNIR) snapshot hyperspectral camera (Cubert FireflEYE V185, 450–998 nm, 138 bands) and an NVIDIA Jetson Orin Nano Super serve both targets on the device. A common calibration and capture stage feeds a grape branch and a soil branch, each in three steps: target isolation, spectrum extraction and estimation. In the grape branch, a YOLO11 detector trained on colour (RGB) imagery, applied without fine-tuning to the coregistered panchromatic frame, selects cluster pixels in the cube for °Brix regression; in the soil branch, vegetation and shadow masking selects bare-soil tiles, and a one-dimensional convolutional neural network (1D CNN), pretrained on spectra of the Land Use/Cover Area frame Survey (LUCAS) topsoil library at camera resolution, estimates soil organic carbon (SOC), clay and calcium carbonate (CaCO\n 3\n ) in a single pass. Every stage was profiled for latency, power, energy and memory. Processing took 42 ms per frame in the grape branch and 132 ms in the soil branch, under 6% of the 2.38 s capture, and added 0.24 and 0.14 J above idle, against 0.63 J for the capture. Acquisition settings, not model inference, therefore determine throughput and energy per frame. The profiling and the tested frames identify capture configuration, pixel selection within mixed cube pixels and model transfer to field spectra as the steps toward field deployment.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "measured-on-device",
+  "platforms": [
+   {
+    "name": "NVIDIA Jetson Orin Nano Super",
+    "role": "deployed-on",
+    "evidence": "an NVIDIA Jetson Orin Nano Super serve both targets on the device",
+    "entity_id": "jetson-orin-nano"
+   }
+  ],
+  "applications": [
+   {
+    "name": "hyperspectral grape quality (°Brix) estimation",
+    "evidence": "selects cluster pixels in the cube for °Brix regression",
+    "entity_id": null
+   },
+   {
+    "name": "soil property estimation (SOC, clay, CaCO3)",
+    "evidence": "estimates soil organic carbon (SOC), clay and calcium carbonate",
+    "entity_id": null
+   },
+   {
+    "name": "object detection",
+    "evidence": "a YOLO11 detector trained on colour (RGB) imagery",
+    "entity_id": "object-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": true,
+   "energy": true,
+   "latency": true,
+   "memory": true
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:51:18Z"
+ }
 }

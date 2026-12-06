@@ -1,17 +1,17 @@
 {
- "id": "doi-10.1016-j.est.2026.125229",
+ "id": "doi-10.1016-j.jpowsour.2026.241806",
  "kind": "paper",
- "title": "A robust and computationally efficient hybrid spiking Neural Network-Bidirectional Long Short-Term Memory architecture for State of Health prediction of Lithium Iron Phosphate batteries under fast charging and discharging",
+ "title": "Electrochemical spiking neural network for energy-efficient battery state of health estimation: Bridging neuromorphic computing and equivalent circuit models",
  "authors": [
-  "Shevil K. Mehta",
-  "H. Nygård",
-  "J. Senanayaka"
+  "Wei Zhang",
+  "Chen-Mu Li",
+  "Xiang Li"
  ],
- "date": "2027-01-01",
- "url": "https://doi.org/10.1016/j.est.2026.125229",
- "venue": "Journal of Energy Storage",
+ "date": "2026-12-06",
+ "url": "https://doi.org/10.1016/j.jpowsour.2026.241806",
+ "venue": "Journal of Power Sources",
  "ids": {
-  "doi": "10.1016/j.est.2026.125229",
+  "doi": "10.1016/j.jpowsour.2026.241806",
   "arxiv": null,
   "openalex": null
  },
@@ -25,8 +25,8 @@
   "platforms": [],
   "applications": [
    {
-    "name": "battery state of health prediction",
-    "evidence": "State of Health prediction of Lithium Iron Phosphate batteries under fast charging and discharging",
+    "name": "battery state of health estimation",
+    "evidence": "Electrochemical spiking neural network for energy-efficient battery state of health estimation",
     "entity_id": null
    }
   ],
@@ -50,6 +50,6 @@
   "prompt_version": "1",
   "model": "claude-sonnet-5-5",
   "input_mode": "title",
-  "tagged_at": "2026-12-06T10:48:27Z"
+  "tagged_at": "2026-12-06T10:48:20Z"
  }
 }

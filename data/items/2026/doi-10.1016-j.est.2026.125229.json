@@ -1,20 +1,17 @@
 {
- "id": "doi-10.1016-j.neucom.2026.135171",
+ "id": "doi-10.1016-j.est.2026.125229",
  "kind": "paper",
- "title": "Event-based image occlusion removal with spiking neural networks and diffusion models",
+ "title": "A robust and computationally efficient hybrid spiking Neural Network-Bidirectional Long Short-Term Memory architecture for State of Health prediction of Lithium Iron Phosphate batteries under fast charging and discharging",
  "authors": [
-  "Yu-Han Zhang",
-  "Yuan-Pei Chen",
-  "Jie Zhou",
-  "Wei-Hang Peng",
-  "Xiao-De Liu",
-  "Yu-Fei Guo"
+  "Shevil K. Mehta",
+  "H. Nygård",
+  "J. Senanayaka"
  ],
- "date": "2027-01-01",
- "url": "https://doi.org/10.1016/j.neucom.2026.135171",
- "venue": "Neurocomputing",
+ "date": "2026-12-06",
+ "url": "https://doi.org/10.1016/j.est.2026.125229",
+ "venue": "Journal of Energy Storage",
  "ids": {
-  "doi": "10.1016/j.neucom.2026.135171",
+  "doi": "10.1016/j.est.2026.125229",
   "arxiv": null,
   "openalex": null
  },
@@ -28,8 +25,8 @@
   "platforms": [],
   "applications": [
    {
-    "name": "image occlusion removal",
-    "evidence": "Event-based image occlusion removal with spiking neural networks and diffusion models",
+    "name": "battery state of health prediction",
+    "evidence": "State of Health prediction of Lithium Iron Phosphate batteries under fast charging and discharging",
     "entity_id": null
    }
   ],
@@ -53,6 +50,6 @@
   "prompt_version": "1",
   "model": "claude-sonnet-5-5",
   "input_mode": "title",
-  "tagged_at": "2026-12-06T10:48:17Z"
+  "tagged_at": "2026-12-06T10:48:27Z"
  }
 }

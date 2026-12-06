@@ -19,5 +19,47 @@
  "institutions": [],
  "abstract": "Reliable crop water stress assessment requires physiologically meaningful thermal imagery, yet low-cost UAV-mounted sensors often produce low-resolution thermal observations that limit accurate Crop Water Stress Index (CWSI) estimation. To address this issue, we propose AgriTATSR, an RGB-guided task-aware thermal image super-resolution framework for agricultural water stress monitoring. AgriTATSR consists of an Attentive Structural Guidance Stream (ASGS), which extracts hierarchical high-frequency structural priors from high-resolution RGB images, and a Selective Physiological Gating Stream (SPGS), which progressively integrates these priors through Efficient Spatial Processing Groups (ESPGs). By combining multi-scale feature extraction, spatial gating, and efficient channel attention, ESPG selectively enhances physiologically meaningful thermal structures while preserving computational efficiency. Under multi-objective supervision, AgriTATSR jointly optimizes reconstruction fidelity and downstream CWSI-based drought classification performance. Experiments on a multi-species greenhouse dataset show that the proposed method achieves an F1-score of 84.03%, while maintaining competitive reconstruction quality and edge-deployment efficiency on an NVIDIA Jetson Nano 4GB.",
  "abstract_source": "arxiv",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "measured-on-device",
+  "platforms": [
+   {
+    "name": "NVIDIA Jetson Nano 4GB",
+    "role": "deployed-on",
+    "evidence": "edge-deployment efficiency on an NVIDIA Jetson Nano 4GB",
+    "entity_id": "jetson-nano"
+   }
+  ],
+  "applications": [
+   {
+    "name": "thermal image super-resolution for crop water stress assessment",
+    "evidence": "RGB-guided task-aware thermal image super-resolution framework for agricultural water stress monitoring",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": [
+   "NVIDIA"
+  ]
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:51:08Z"
+ }
 }

@@ -7,6 +7,8 @@
   items:
   - doi-10.1016-j.neunet.2026.109690
   - doi-10.1016-j.chaos.2026.119456
+  - doi-10.1117-12.3120348
+  - arxiv-2612.05126
 - name: NVIDIA Jetsons
   normalized: nvidia jetsons
   items:
@@ -23,3 +25,83 @@
   normalized: edge boards
   items:
   - doi-10.1145-3801927.3810472
+- name: Raspberry Pi
+  normalized: raspberry pi
+  items:
+  - doi-10.5815-ijisa.2026.06.05
+- name: STM32F103C8T6
+  normalized: stm32f103c8t6
+  items:
+  - doi-10.48175-ijarsct-41348
+- name: NXP S12
+  normalized: nxp s12
+  items:
+  - doi-10.3390-s26237638
+- name: Infineon AURIX TC275
+  normalized: infineon aurix tc275
+  items:
+  - doi-10.3390-s26237638
+- name: FPGA-based System-on-Chip (SoC)
+  normalized: fpga based system on chip (soc)
+  items:
+  - doi-10.1371-journal.pone.0364096
+- name: Mach–Zehnder interferometer (MZI) chips
+  normalized: mach–zehnder interferometer (mzi) chips
+  items:
+  - doi-10.1117-12.3123975
+- name: PyTorch
+  normalized: pytorch
+  items:
+  - doi-10.1002-aelm.70658
+- name: Rockchip NPU
+  normalized: rockchip npu
+  items:
+  - arxiv-2612.05714
+- name: llama.cpp
+  normalized: llama cpp
+  items:
+  - arxiv-2612.05714
+- name: CGLA
+  normalized: cgla
+  items:
+  - arxiv-2612.05664
+- name: FPGA prototype of the CGLA
+  normalized: fpga prototype of the cgla
+  items:
+  - arxiv-2612.05664
+- name: RTX 4090
+  normalized: rtx 4090
+  items:
+  - arxiv-2612.05664
+- name: mobile NPUs
+  normalized: mobile npus
+  items:
+  - arxiv-2612.05572
+- name: commercial phones
+  normalized: commercial phones
+  items:
+  - arxiv-2612.05572
+- name: Prophesee GENX320
+  normalized: prophesee genx320
+  items:
+  - arxiv-2612.05193
+- name: analogue in-memory inference
+  normalized: analogue in memory inference
+  items:
+  - arxiv-2612.05118
+- name: floating-gate arrays
+  normalized: floating gate arrays
+  items:
+  - arxiv-2612.05118
+- name: tunnel-diode
+  normalized: tunnel diode
+  items:
+  - arxiv-2612.05118
+- name: V100
+  normalized: v100
+  items:
+  - doi-10.3390-rs18234181
+- name: ONNX
+  normalized: onnx
+  items:
+  - doi-10.3390-machines14121435

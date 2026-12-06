@@ -24,5 +24,30 @@
  "institutions": [],
  "abstract": "Motion-induced variations in electrode-skin impedance (ESI) introduce artifacts that overlap spectrally with physiological signals in wearable biosignal recordings. Adaptive filtering can suppress these artifacts using a suitable reference signal. This work presents a fully differential analog integrated circuit (IC) for continuous ESI mismatch extraction using a driven-right-leg (DRL) injected stimulus. The proposed signal path comprises a fully differential active-RC bandpass filter followed by two differential multiplier channels for analog I/Q demodulation. Implemented in the open-source SkyWater 130 nm CMOS process, the proposed circuits employ a fully differential operational amplifier as the core building block, achieving a simulated 100 dB DC gain, 2.3 MHz unity-gain bandwidth, 91 dB CMRR at 1 kHz, and 500 mW power consumption in post-layout simulation. The operational amplifier was submitted to the Tiny Tapeout ttsky25a shuttle, while the multiplier was separately designed using the IHP 130 nm BiCMOS process and submitted for fabrication through the UNIC-CASS 2026 program. The proposed low-power analog architecture enables continuous ESI monitoring and provides an artifact-correlated reference for wearable biosignal acquisition.",
  "abstract_source": "arxiv",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:50:13Z"
+ }
 }

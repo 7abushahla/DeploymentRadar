@@ -20,5 +20,30 @@
  "institutions": [],
  "abstract": "This study aims to develop and evaluate a machine learning-driven framework for identifying Internet of Things (IoT) device types and detecting device-specific actions through external network traffic analysis without requiring privileged access to internal network infrastructure. The proposed approach addresses limitations of existing local area networks (LAN)-based methods by enabling wide area network (WAN)-level monitoring and adversarial reconnaissance assessment in environments where network and port address translation (NPAT) and encrypted traffic reduce visibility.\n \n \n \n A real-world IoT testbed was constructed using a NPAT-enabled router and heterogeneous IoT devices spanning six functional categories. Network traffic was captured externally and analysed using intrusion detection system (IDS) signature analysis combined with supervised machine learning algorithms, including random forest, multilayer perceptron, K-nearest neighbours and a stacking classifier ensemble. Feature optimisation techniques were applied to evaluate classification performance using both full and reduced feature subsets.\n \n \n \n The results demonstrate that accurate IoT device and action recognition from external network traffic is feasible despite limited visibility caused by NPAT. The stacking classifier achieved 90.5% accuracy using an optimised 26-feature subset, while ensemble methods achieved 93.5% cross-validation accuracy on the University of New South Wales (UNSW) IoT traffic data set. The proposed framework substantially outperformed unsupervised clustering baselines, although encrypted surveillance traffic reduced action recognition accuracy for some device categories.\n \n \n \n The study was evaluated within a controlled testbed environment using a limited range of IoT devices and traffic scenarios. Performance may vary in larger-scale deployments with more diverse devices, evolving protocols and highly encrypted communications. Future research should investigate scalability, adaptive feature selection, deep learning approaches and real-time deployment in operational networks to improve robustness and generalisability.\n \n \n \n The proposed framework enables security analysts, internet service providers and network administrators to identify IoT devices and monitor suspicious activities without requiring internal network access. This capability supports external threat intelligence, adversarial reconnaissance assessment, anomaly detection and cross-network auditing in environments where administrative privileges are unavailable or restricted.\n \n \n \n Improved external monitoring of IoT ecosystems can strengthen cybersecurity resilience by enabling earlier detection of compromised devices and malicious behaviour. The framework contributes to protecting consumer networks, smart environments and critical infrastructure from cyberattacks such as distributed denial-of-service campaigns and unauthorised access facilitated through vulnerable IoT devices.\n \n \n \n This paper presents a novel WAN-based IoT device and action identification framework that operates without privileged access to internal network infrastructure. Unlike existing approaches focused primarily on LAN traffic analysis, the proposed method combines machine learning classification with IDS signature analysis to enable external IoT behaviour profiling under realistic NPAT conditions.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:07Z"
+ }
 }

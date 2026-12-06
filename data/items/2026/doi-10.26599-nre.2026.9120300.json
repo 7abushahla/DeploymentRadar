@@ -27,5 +27,38 @@
  "institutions": [],
  "abstract": "With the rapid advancement of wearable electronics, human motion-driven energy harvesting and smart sensing systems have emerged as a frontier research hotspot. Conventional wearable triboelectric nanogenerators are mostly limited to planar architectures, suffering from insufficient volumetric‑space utilization and severe interfacial sliding abrasion, which restrict their practical wearable deployment. In this work, we have designed inflatable rolling‑mode triboelectric nanogenerator (IR‑TENG) with distinctive structural novelty, utilizing triboelectric spheres and plastic film as the core friction layers. Based on this novel structure, we constructed a flexible, adaptable, and integrated platform for concurrent energy harvesting and smart sensing. By integrating 106 IR-TENG units, the system delivers a peak output power of 0.208 W under a matched load resistance of 9000 Ω. The assembled wearable vest can directly drive multiple commercial devices, including 720 LEDs, a portable calculator, a temperature-humidity sensor, and an electronic watch. This system also enables efficient smartphone charging through a commercial power management module. Furthermore, a self-powered pedometer system is demonstrated to accurately capture gait and stride signals. Combining with a lightweight pruned convolutional neural network, the system realizes intelligent recognition of three typical motion patterns (arm swinging, walking, and handbag swinging) with a high recognition accuracy of 98.33%. This work demonstrates that the proposed IR-TENG exhibits exceptional performance and broad application prospects in self-powered wearable energy harvesting, motion sensing, and intelligent motion recognition.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "human activity recognition",
+    "evidence": "the system realizes intelligent recognition of three typical motion patterns (arm swinging, walking, and handbag swinging)",
+    "entity_id": "har"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "pruning"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:38Z"
+ }
 }

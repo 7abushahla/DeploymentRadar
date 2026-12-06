@@ -20,5 +20,49 @@
  "institutions": [],
  "abstract": "We explore bridging an experimental setup, built with real-world in-vehicle components, with the powerful and widely used vehicle simulation environment CARLA. To this end, we design a system that enables the simulator to interact directly with the experimental platform, allowing us to leverage its rich ecosystem, including interactions with vehicles, pedestrians, and infrastructure, while preserving the real-world processing and communication constraints of automotive components. Within this setup, it becomes significantly easier and safer to experiment with in-vehicle attacks, as their effects can be investigated without endangering actual vehicles or participants, while attack impact can be analyzed in a broader driving context. We also experimentally compare a lightweight intrusion detection system based on plausibility checks with a more computationally demanding machine-learning-based approach. This allows us to assess detection performance and computational requirements under different driving conditions, while accounting for the communication and processing constraints of actual automotive hardware. We further assess the feasibility of embedded IDS deployment through an extensive computational evaluation across general-purpose and automotive-grade platforms, including the NXP S12 and Infineon AURIX TC275 as representative low-end and high-end automotive microcontrollers.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "estimated",
+  "platforms": [
+   {
+    "name": "NXP S12",
+    "role": "mentioned",
+    "evidence": "including the NXP S12 and Infineon AURIX TC275 as representative low-end and high-end automotive microcontrollers",
+    "entity_id": null
+   },
+   {
+    "name": "Infineon AURIX TC275",
+    "role": "mentioned",
+    "evidence": "including the NXP S12 and Infineon AURIX TC275 as representative low-end and high-end automotive microcontrollers",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "a lightweight intrusion detection system based on plausibility checks with a more computationally demanding machine-learning-based approach",
+    "entity_id": "anomaly-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:26Z"
+ }
 }

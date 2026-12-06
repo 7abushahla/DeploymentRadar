@@ -1,17 +1,17 @@
 {
- "id": "doi-10.1016-j.jpowsour.2026.241806",
+ "id": "doi-10.1016-j.bspc.2026.111327",
  "kind": "paper",
- "title": "Electrochemical spiking neural network for energy-efficient battery state of health estimation: Bridging neuromorphic computing and equivalent circuit models",
+ "title": "Energy-efficient spiking neural network-based ECG signal quality assessment framework through comparative spike encoding analysis",
  "authors": [
-  "Wei Zhang",
-  "Chen-Mu Li",
-  "Xiang Li"
+  "Soumen Maity",
+  "M. Rakshit",
+  "G. K. Gupta"
  ],
- "date": "2027-01-01",
- "url": "https://doi.org/10.1016/j.jpowsour.2026.241806",
- "venue": "Journal of Power Sources",
+ "date": "2026-12-06",
+ "url": "https://doi.org/10.1016/j.bspc.2026.111327",
+ "venue": "Biomedical Signal Processing and Control",
  "ids": {
-  "doi": "10.1016/j.jpowsour.2026.241806",
+  "doi": "10.1016/j.bspc.2026.111327",
   "arxiv": null,
   "openalex": null
  },
@@ -25,9 +25,9 @@
   "platforms": [],
   "applications": [
    {
-    "name": "battery state of health estimation",
-    "evidence": "Electrochemical spiking neural network for energy-efficient battery state of health estimation",
-    "entity_id": null
+    "name": "biomedical signals",
+    "evidence": "Energy-efficient spiking neural network-based ECG signal quality assessment framework",
+    "entity_id": "ecg-biomedical"
    }
   ],
   "precision": [
@@ -50,6 +50,6 @@
   "prompt_version": "1",
   "model": "claude-sonnet-5-5",
   "input_mode": "title",
-  "tagged_at": "2026-12-06T10:48:20Z"
+  "tagged_at": "2026-12-06T10:48:38Z"
  }
 }

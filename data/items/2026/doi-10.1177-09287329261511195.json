@@ -20,5 +20,38 @@
  "institutions": [],
  "abstract": "BackgroundAccurate arrhythmia diagnosis is critical for cardiovascular care, yet current deep learning methods are hindered by insufficient accuracy, poor generalization, high parameter counts, and inadequate capture of multi-scale temporal features in ECG signals.ObjectiveThis study develops a comprehensive solution that jointly addresses data imbalance, multi-scale feature learning, and model efficiency to achieve robust and lightweight arrhythmia classification.MethodsWe fuse four publicly available ECG datasets (MIT-BIH, AHA, QT, CSE) with a self-collected dataset into a unified set of 100,658 ten-second segments, and propose a Boundary-aware Adaptive Synthetic Oversampling (BPASO) method to augment minority classes. A multi-scale ResNet with dense connections and a feature pyramid network (DenseFPN-ResNet) is designed, using 1 × 3, 1 × 5, and 1 × 7 convolutional kernels to extract local morphology at different resolutions. We further introduce a Dynamic Spatial-Channel Attention (DySCA) module with a learnable temperature parameter and GRU-based dynamic gating to recalibrate both channel and spatial importance. Finally, depthwise separable convolutions replace standard convolutions to reduce model size.ResultsThe proposed Dce-MSResNet achieves 99.60% overall accuracy, maintaining 99.32-99.41% across varied datasets. Minority-class recall reaches 98.05% (S) and 96.50% (V), with F1-scores of 93.05% and 97.74%, respectively. Parameters are reduced by 30.38% compared to the baseline, demonstrating a superior accuracy-efficiency trade-off.ConclusionBy synergistically integrating data augmentation, multi-scale feature extraction, dynamic attention, and lightweight design, our framework offers a highly accurate, robust, and efficient solution for arrhythmia classification, well-suited for wearable devices and automated clinical diagnosis.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "biomedical signals",
+    "evidence": "Arrhythmia classification using an improved DySCA attention mechanism and multi-scale ResNet",
+    "entity_id": "ecg-biomedical"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:51:33Z"
+ }
 }

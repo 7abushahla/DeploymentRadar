@@ -23,5 +23,36 @@
  "institutions": [],
  "abstract": "Energy-constrained Internet of Things (IoT) sensor networks are vulnerable to malicious wake-up triggering, which increases microcontroller activation, accelerates battery depletion, and disrupts communication reliability. This study presents WAKE-TRAP, an energy-accounted simulation framework combining malicious wake-up detection and temporal energy-state analysis with separate battery-aware defensive-policy evaluation. A multihop network comprising 60 sensors, four relays, and four application sectors was simulated under six cyberattack mechanisms: flooding, spoofing, replay, low-rate exhaustion, coordinated triggering, and adaptive triggering. The generated dataset contains 160,000 balanced observations across eight classes from 113 independent simulation runs. Causal histories were constructed from the complete 806,820-window gateway-observable stream before class-balanced target selection. An Energy-State Sequence Learning (ESSL) model employing gated recurrent units processes 19 communication and energy-derived features to recognize attack patterns. Ten hyperparameter configurations were evaluated against conventional machine-learning classifiers. The selected ESSL model achieved 95.13% independent-test accuracy and 95.15% Macro-F1, outperforming histogram gradient boosting by 14.06 percentage points in Macro-F1. Eight-window sequence learning also exceeded single-window GRU classification by 17.25 percentage points. Feature ablations and wireless perturbations further examined detection robustness.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "malicious wake-up detection and temporal energy-state analysis",
+    "entity_id": "anomaly-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:51:30Z"
+ }
 }

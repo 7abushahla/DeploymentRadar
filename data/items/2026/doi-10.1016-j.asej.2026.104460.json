@@ -1,21 +1,18 @@
 {
- "id": "doi-10.1007-978-1-0716-5695-2-23",
+ "id": "doi-10.1016-j.asej.2026.104460",
  "kind": "paper",
- "title": "Advanced Flexible Wearables for Next-Generation Digital Healthcare.",
+ "title": "Scalable lightweight blockchain with anomaly detection using deep learning for IoT devices",
  "authors": [
-  "Ke Dong",
-  "Si-Yang Zheng",
-  "Qing-Yi Xian",
-  "Ting-Ting Xiao",
-  "Ying-Ying Zhou",
-  "Ji-Yu Li",
-  "Pu-Xiang Lai"
+  "S. A. Mohammed Uveise",
+  "S. Fathima",
+  "S. F. Mukthar Hussain",
+  "A. Ahilan"
  ],
- "date": "2027-01-01",
- "url": "https://doi.org/10.1007/978-1-0716-5695-2_23",
- "venue": "Methods in molecular biology",
+ "date": "2026-12-06",
+ "url": "https://doi.org/10.1016/j.asej.2026.104460",
+ "venue": "Ain Shams Engineering Journal",
  "ids": {
-  "doi": "10.1007/978-1-0716-5695-2_23",
+  "doi": "10.1016/j.asej.2026.104460",
   "arxiv": null,
   "openalex": null
  },
@@ -27,7 +24,13 @@
   "in_scope": false,
   "execution_level": "none",
   "platforms": [],
-  "applications": [],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "anomaly detection using deep learning for IoT devices",
+    "entity_id": "anomaly-detection"
+   }
+  ],
   "precision": [],
   "toolchains": [],
   "method_families": [],
@@ -46,6 +49,6 @@
   "prompt_version": "1",
   "model": "claude-sonnet-5-5",
   "input_mode": "title",
-  "tagged_at": "2026-12-06T10:48:48Z"
+  "tagged_at": "2026-12-06T10:48:42Z"
  }
 }

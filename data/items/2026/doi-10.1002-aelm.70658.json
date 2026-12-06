@@ -19,5 +19,38 @@
  "institutions": [],
  "abstract": "The rapid advancement of artificial intelligence has increased computational demand and energy consumption, much of which arises from frequent data movement between physically separated memory and processing units in conventional von Neumann architectures. In‐memory computing has emerged as a promising alternative by enabling data storage and neural‐network computation within the same hardware platform. Among emerging nonvolatile memory technologies, perovskite resistive memory has attracted increasing attention owing to its low fabrication cost, high ON/OFF ratio, and excellent conductance tunability. However, its ionic and structural flexibility can also lead to unstable conductance states, introducing stochastic noise that degrades network performance. In this work, we develop a PyTorch‐based simulation framework for neural‐network computing using perovskite resistive memory arrays, in which experimentally extracted device noise is incorporated to capture the impact of realistic hardware nonidealities on network performance. Building on this framework, we propose an adaptive noise‐aware training strategy that estimates gradient reliability through Monte Carlo forward passes and dynamically modulates the update magnitude. Compared with conventional noise‐aware training, the proposed method substantially improves training stability and prediction accuracy under high noise levels. These results demonstrate that hardware‐aware algorithm design can mitigate intrinsic device imperfections and provide a pathway toward reliable perovskite‐based neuromorphic computing.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [],
+  "precision": [],
+  "toolchains": [
+   {
+    "name": "PyTorch",
+    "evidence": "we develop a PyTorch‐based simulation framework for neural‐network computing using perovskite resistive memory arrays",
+    "entity_id": null
+   }
+  ],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:50:07Z"
+ }
 }

@@ -19,5 +19,62 @@
  "institutions": [],
  "abstract": "AI-assisted MZI optical computing aims to advance programmable silicon photonic meshes from ultrafast optical linear operators to deployable learning systems. We present an integrated framework for Mach–Zehnder interferometer (MZI) chips that integrates chip calibration, hardware-aware learning, and application mapping. At the hardware level, calibrated photonic operators provide reconfigurable optical matrix operations with low propagation latency and scalable parallelism. At the algorithmic level, external AI methods compensate phase drift, device mismatch, constrained photonic matrix parameterization, and photodetector-only readout. Distillation, pruning, compression, meta-reinforcement learning, and programmable silicon photonic all-optical GNNs enable compact optical models that conform to chip-level constraints, while reinforcement-learning-based calibration maintains stable training and inference when reconfigurable optical matrices are used in the computing process. The platform is validated on image classification, wearable optical gesture recognition, reinforcement-learning control, and graph-learning tasks, pointing toward scalable silicon photonic computing platforms for edge AI, near-sensor intelligence, and efficient optical inference.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "ran-on-device-unmeasured",
+  "platforms": [
+   {
+    "name": "Mach–Zehnder interferometer (MZI) chips",
+    "role": "deployed-on",
+    "evidence": "integrated framework for Mach–Zehnder interferometer (MZI) chips that integrates chip calibration, hardware-aware learning, and application mapping",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "image classification",
+    "evidence": "validated on image classification, wearable optical gesture recognition",
+    "entity_id": "image-classification"
+   },
+   {
+    "name": "gesture and event vision",
+    "evidence": "wearable optical gesture recognition",
+    "entity_id": "gesture-dvs"
+   },
+   {
+    "name": "reinforcement-learning control",
+    "evidence": "reinforcement-learning control, and graph-learning tasks",
+    "entity_id": null
+   },
+   {
+    "name": "graph learning",
+    "evidence": "reinforcement-learning control, and graph-learning tasks",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "distillation",
+   "pruning",
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:49Z"
+ }
 }

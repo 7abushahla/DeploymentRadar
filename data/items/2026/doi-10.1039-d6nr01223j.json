@@ -22,5 +22,36 @@
  "institutions": [],
  "abstract": "Light-induced valence change is one of the primary mechanisms for simulating biological synaptic plasticity in artificial optoelectronic synapses. Phase change materials such as VO2, with their significant conductivity jumps under light/electricity regulation, increase the possibility of achieving optoelectronic synaptic devices with high responsivity and fast erasure. However, the volatility of VO2 phase transitions cannot meet the requirements of neuromorphic devices for simulating various biological synaptic plasticity. In this paper, we propose an artificial synapse based on VO2 quantum dots, utilizing heterojunctions formed by quantum dots and graphene and increasing the contact area between them to enhance the interfacial electron exchange between VO2 and graphene. Graphene can recombine with the photogenerated electrons of VO2 and regulate its own conductivity, achieving a highly non-volatile VO2 quantum dot-graphene neuromorphic device. This optoelectronic synapse can realize bidirectional continuous tunability and long-term memory characteristics under both optical and electrical signals, ensuring rapid synaptic weight enhancement and inhibition while maintaining high optical response amplitude. By utilizing the synaptic weight adjustment property to train artificial neural networks, it maintains high recognition accuracy even under high noise, indicating that the VO2 quantum dot-graphene synaptic device provides a unique solution for building artificial visual systems with high response speed and high responsivity.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "image classification",
+    "evidence": "it maintains high recognition accuracy even under high noise",
+    "entity_id": "image-classification"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:11Z"
+ }
 }

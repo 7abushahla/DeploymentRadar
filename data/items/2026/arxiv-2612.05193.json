@@ -23,5 +23,51 @@
  "institutions": [],
  "abstract": "Autonomous navigation for insect-scale aerial robots requires visual perception and control under extreme size, speed, weight, and power (SSWaP) constraints. Motivated by these requirements, we present an event-based visual navigation system operating fully autonomously on a palm-sized quadrotor drone. The system combines a monocular event camera (Prophesee GENX320) with a microcontroller board equipped with a neural processing unit (OpenMV Cam N6). We trained an encoder-decoder network to estimate depth from ternary event masks; a simple steering controller aims in the direction of greater depth, relying on the quadrotor's onboard flight controller to maintain stable forward flight. Hardware-oriented architecture modifications and optimized event preprocessing enable operation at approximately 10 Hz fully onboard. In corridor navigation tasks with checkerboard-patterned walls, we obtained 100% success in turns of both directions ranging from 45 to 135 degrees, with initial heading offsets of up to 60 degrees. Architectural comparisons characterize the trade-off between depth accuracy and inference latency. The complete palm-sized event vision (PalmEV) system weighs 56.9 g, more than an order of magnitude less than any previous drone equipped with an event camera. The resource-constrained visual navigation demonstrated here is a step toward even more limited implementations at insect scale.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "measured-on-device",
+  "platforms": [
+   {
+    "name": "OpenMV Cam N6",
+    "role": "deployed-on",
+    "evidence": "a microcontroller board equipped with a neural processing unit (OpenMV Cam N6)",
+    "entity_id": "openmv-h7"
+   },
+   {
+    "name": "Prophesee GENX320",
+    "role": "deployed-on",
+    "evidence": "a monocular event camera (Prophesee GENX320)",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "event-based depth estimation for confined-space drone navigation",
+    "evidence": "We trained an encoder-decoder network to estimate depth from ternary event masks",
+    "entity_id": null
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": true,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:50:49Z"
+ }
 }

@@ -17,5 +17,43 @@
  "institutions": [],
  "abstract": "Industrial machines such as motors, pumps, fans and compressors are essential to manufacturing and production. Unexpected faults can interrupt production, increase repair costs and affect safety. This project presents an Industrial Equipment Health Monitoring System using Internet of Things (IoT) technology to observe important machine parameters.\nThe proposed system uses an STM32F103C8T6 microcontroller with three sensors: MPU6050 for vibration, LM35 for temperature and ACS712 for current. The microcontroller collects and processes sensor readings. An ESP8266 Wi-Fi module transfers the information to an IoT platform such as ThingSpeak or Blynk, where users can view readings through graphs and dashboards.\nAbnormal parameter values can be indicated through an LED or buzzer. The collected data may also be analysed using Artificial Intelligence (AI) and Machine Learning (ML) techniques to identify unusual operating patterns. The system is intended to support early fault identification, remote monitoring and better maintenance planning..",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [
+   {
+    "name": "STM32F103C8T6",
+    "role": "mentioned",
+    "evidence": "The proposed system uses an STM32F103C8T6 microcontroller with three sensors",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "The collected data may also be analysed using Artificial Intelligence (AI) and Machine Learning (ML) techniques to identify unusual operating patterns.",
+    "entity_id": "anomaly-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:21Z"
+ }
 }

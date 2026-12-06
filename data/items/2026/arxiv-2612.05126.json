@@ -18,5 +18,43 @@
  "institutions": [],
  "abstract": "In the modern digital age, the transmission and storage of secure digital images are essential for digital communication networks, cloud computing, healthcare information systems, and the Internet of Things (IoT). Software-based encryption methods securely protect images with high computational efficiency and flexibility. Still, it can be slow due to operating system overhead, consume more power, and offer limited real-time performance. Hardware implementation with a software-developed algorithm provides FPGA acceleration to achieve higher throughput, lower latency, and improved resource efficiency in power consumption, area utilization, and processing speed, with AI-ML integrated security to better protect images, including automated Adaptive Encryption, smart authentication, and anomaly detection. In this paper, an extensive overview of recent developments in image security is made. The survey highlighting the convergence of FPGA acceleration with software intelligence and AI-driven security mechanisms represents a promising direction for next-generation image protection applications.",
  "abstract_source": "arxiv",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [
+   {
+    "name": "FPGA",
+    "role": "mentioned",
+    "evidence": "Hardware implementation with a software-developed algorithm provides FPGA acceleration",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "smart authentication, and anomaly detection",
+    "entity_id": "anomaly-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:50:56Z"
+ }
 }

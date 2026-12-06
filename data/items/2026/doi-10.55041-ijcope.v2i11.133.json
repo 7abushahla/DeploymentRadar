@@ -20,5 +20,53 @@
  "institutions": [],
  "abstract": "A Slide and card blood typing is still read by eye in most blood camps and rural health centres, making the result dependent on lighting, operator experience and fatigue. Earlier camera-based readers relied on a laptop for processing, which increased cost, size and power consumption. This paper presents a stand-alone automated blood typing system in which a USB webcam, fixed on a 3D-printed stand with a GPIO-switched LED ring, captures the blood typing card, and a Raspberry Pi 5 with 2 GB RAM performs all processing. The pipeline locates and perspective-corrects the card, enhances contrast with CLAHE, extracts the Anti-A, Anti-B and Anti-D regions of interest (ROIs) and classifies each as agglutination present or absent using an INT8-quantised MobileNetV2 network in TensorFlow Lite. The three decisions are mapped to one of eight ABO/Rh blood groups and displayed with per-reagent confidence. On a held-out set of 300 ROIs from client-provided samples, the model achieved 96.3% accuracy, and end-to-end tests on 40 cards covering all eight groups gave 92.5% card-level accuracy, with most errors arising from weak Anti-D reactions and flagged for manual review. The full pipeline runs in about 0.41 s at roughly 6–7 W, showing that a low-cost edge device can provide fast, objective and offline blood typing support.\n\nKeywords: ABO and Rh, agglutination, blood typing, edge AI, image processing, MobileNetV2, Raspberry Pi 5, TensorFlow Lite.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "measured-on-device",
+  "platforms": [
+   {
+    "name": "Raspberry Pi 5",
+    "role": "deployed-on",
+    "evidence": "a Raspberry Pi 5 with 2 GB RAM performs all processing",
+    "entity_id": "raspberry-pi-5"
+   }
+  ],
+  "applications": [
+   {
+    "name": "blood typing (agglutination classification)",
+    "evidence": "classifies each as agglutination present or absent using an INT8-quantised MobileNetV2 network in TensorFlow Lite",
+    "entity_id": null
+   }
+  ],
+  "precision": [
+   "int8"
+  ],
+  "toolchains": [
+   {
+    "name": "TensorFlow Lite",
+    "evidence": "INT8-quantised MobileNetV2 network in TensorFlow Lite",
+    "entity_id": "tflite-micro"
+   }
+  ],
+  "method_families": [
+   "ptq"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": true,
+   "energy": false,
+   "latency": true,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:17Z"
+ }
 }

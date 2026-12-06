@@ -1,17 +1,17 @@
 {
- "id": "doi-10.1016-j.bspc.2026.111327",
+ "id": "doi-10.1016-j.measurement.2026.124072",
  "kind": "paper",
- "title": "Energy-efficient spiking neural network-based ECG signal quality assessment framework through comparative spike encoding analysis",
+ "title": "Edge-oriented breath measurement using surface acoustic wave humidity sensing and spiking neural networks for closed-set subject classification",
  "authors": [
-  "Soumen Maity",
-  "M. Rakshit",
-  "G. K. Gupta"
+  "Cheng-Zhi Zhang",
+  "Hui-Min Liu",
+  "Ming-Ji Li"
  ],
- "date": "2027-01-01",
- "url": "https://doi.org/10.1016/j.bspc.2026.111327",
- "venue": "Biomedical Signal Processing and Control",
+ "date": "2026-12-06",
+ "url": "https://doi.org/10.1016/j.measurement.2026.124072",
+ "venue": "Measurement",
  "ids": {
-  "doi": "10.1016/j.bspc.2026.111327",
+  "doi": "10.1016/j.measurement.2026.124072",
   "arxiv": null,
   "openalex": null
  },
@@ -20,14 +20,14 @@
  "abstract_source": "none",
  "low_confidence": true,
  "tags": {
-  "in_scope": false,
+  "in_scope": true,
   "execution_level": "none",
   "platforms": [],
   "applications": [
    {
-    "name": "biomedical signals",
-    "evidence": "Energy-efficient spiking neural network-based ECG signal quality assessment framework",
-    "entity_id": "ecg-biomedical"
+    "name": "breath-based subject classification",
+    "evidence": "closed-set subject classification",
+    "entity_id": null
    }
   ],
   "precision": [
@@ -50,6 +50,6 @@
   "prompt_version": "1",
   "model": "claude-sonnet-5-5",
   "input_mode": "title",
-  "tagged_at": "2026-12-06T10:48:38Z"
+  "tagged_at": "2026-12-06T10:47:46Z"
  }
 }

@@ -16,5 +16,36 @@
  "institutions": [],
  "abstract": "With the rapid growth of Internet of Things (IoT) systems, a large number of heterogeneous devices frequently request access to network infrastructures, which increases the risk of unauthorized access, device spoofing, and abnormal communication behavior. Existing anomaly detection methods usually rely on single-source traffic features and cannot fully represent complex device access patterns. To address this problem, this paper proposes a multimodal feature fusion-based anomaly detection method for IoT device network access. The proposed method extracts device identity features, traffic statistical features, protocol interaction features, temporal access sequences, and log-based behavioral information through modality-specific encoders, and then integrates them using an adaptive fusion mechanism. Experimental results show that the proposed method outperforms single-modality methods, conventional fusion methods, and mainstream deep learning baselines in detection accuracy, F1-score, AUC, abnormal behavior recognition, and edge deployment efficiency. Future work will focus on larger-scale distributed IoT environments and online adaptive detection.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": false,
+  "execution_level": "none",
+  "platforms": [],
+  "applications": [
+   {
+    "name": "anomaly detection",
+    "evidence": "an anomaly detection method for IoT device network access",
+    "entity_id": "anomaly-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:51:44Z"
+ }
 }

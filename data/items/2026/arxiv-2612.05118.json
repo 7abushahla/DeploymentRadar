@@ -18,5 +18,57 @@
  "institutions": [],
  "abstract": "A design choice shared by many hardware neural networks, including physical neural networks and analogue neuromorphic circuits, is how to organize the transformations a signal undergoes during inference. We distinguish two arrangements. In situ computing extracts features from a medium's collective response. In-journey computing connects physical elements so that a propagating signal undergoes the successive operations of a specified network. We examine three requirements for analogue in-memory inference along this path. Under static multiplicative weight errors with a relative standard deviation of 10\\%, 13 of 19 pretrained ImageNet classifiers with task-specific heads retained at least 90\\% of their clean accuracy in all 100 draws. Six networks with three tunnel-diode basis functions retained 94.32--97.79\\% of their clean accuracies at 31\\% coefficient error on MNIST and FashionMNIST. On FashionMNIST, a three-basis network achieved 88.65\\% accuracy with 134,980 logical edges, compared with 88.48\\% and 434,816 edges for a tunnel-diode multilayer perceptron. Floating-gate arrays demonstrate post-fabrication weight updates, and ionic devices retain changes in branch gain. Cold-metal transport simulations supply candidate nonlinear responses whose post-fabrication control remains unverified. These results tie the required precision to the trained model, the attainable connectivity to the choice of nonlinear basis, and the programming mechanism to the response parameter that must change.",
  "abstract_source": "arxiv",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "estimated",
+  "platforms": [
+   {
+    "name": "analogue in-memory inference",
+    "role": "mentioned",
+    "evidence": "We examine three requirements for analogue in-memory inference along this path.",
+    "entity_id": null
+   },
+   {
+    "name": "floating-gate arrays",
+    "role": "mentioned",
+    "evidence": "Floating-gate arrays demonstrate post-fabrication weight updates",
+    "entity_id": null
+   },
+   {
+    "name": "tunnel-diode",
+    "role": "mentioned",
+    "evidence": "Six networks with three tunnel-diode basis functions retained 94.32--97.79\\% of their clean accuracies at 31\\% coefficient error",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "image classification",
+    "evidence": "13 of 19 pretrained ImageNet classifiers with task-specific heads retained at least 90\\% of their clean accuracy",
+    "entity_id": "image-classification"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [
+   "other"
+  ],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:50:59Z"
+ }
 }

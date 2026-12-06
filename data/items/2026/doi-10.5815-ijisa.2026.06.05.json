@@ -6,7 +6,7 @@
   "N. G",
   "D. K. Sreekantha"
  ],
- "date": "2026-12-08",
+ "date": "2026-12-06",
  "url": "https://doi.org/10.5815/ijisa.2026.06.05",
  "venue": "International Journal of Intelligent Systems and Applications",
  "ids": {
@@ -17,5 +17,48 @@
  "institutions": [],
  "abstract": "Facial recognition methods have achieved accuracy approaching the human level in controlled environments; however, their application on edge devices constrained by limited resources is still quite a challenge due to high computing cost, inference delay and absence of system-level standardization. The proposed method is thus a lightweight detection-recognition two-in-one pipeline for real-time surveillance at the edge, which aims to close this gap with a Raspberry Pi environment. The proposed system utilizes region-level detection for facial features on lips and nose using the MobileNet- Single Shot MultiBox Detector (SSD) model which allows the system to ignore low-complexity localization. Since the regions are identified, they will be processed in a Convolutional Neural Network (CNN) based module to pull out discriminative feature representations for identity identification. This layered approach maintains low latency inference and computational efficiency while ensuring a clean separation between detection and identification. The detection performance is evaluated using standard object detection metrics, whereas the recognition performance is assessed through classification evaluations in real-time operational situations. The system is then compared with the standard methods in deployment scenarios when constrained by edge performance, specifically Viola-Jones combined Laplacian-based pre-processing (VJLPP) and Histogram of Oriented Gradients (HOG). The experimental results indicate that the proposed framework provides a real-time operation on embedded hardware; in addition, it also achieves an overall detection performance of 97.37%, recognition accuracy of 98.42%, precision as high as 97.56%, and a recall value of up to 98.36%. These results validate the effectiveness of this method in establishing an accurate and computationally efficient biometric recognition for everyday surveillance applications.",
  "abstract_source": "semanticscholar",
- "low_confidence": false
+ "low_confidence": false,
+ "tags": {
+  "in_scope": true,
+  "execution_level": "ran-on-device-unmeasured",
+  "platforms": [
+   {
+    "name": "Raspberry Pi",
+    "role": "deployed-on",
+    "evidence": "real-time surveillance at the edge, which aims to close this gap with a Raspberry Pi environment",
+    "entity_id": null
+   }
+  ],
+  "applications": [
+   {
+    "name": "face recognition",
+    "evidence": "lightweight detection-recognition two-in-one pipeline for real-time surveillance at the edge",
+    "entity_id": null
+   },
+   {
+    "name": "object detection",
+    "evidence": "The detection performance is evaluated using standard object detection metrics",
+    "entity_id": "object-detection"
+   }
+  ],
+  "precision": [],
+  "toolchains": [],
+  "method_families": [],
+  "training_on_device": false,
+  "measurements": {
+   "power": false,
+   "energy": false,
+   "latency": false,
+   "memory": false
+  },
+  "news_type": null,
+  "companies": []
+ },
+ "provenance": {
+  "tagger_version": "0.1.0",
+  "prompt_version": "1",
+  "model": "claude-sonnet-5-5",
+  "input_mode": "abstract",
+  "tagged_at": "2026-12-06T10:49:03Z"
+ }
 }

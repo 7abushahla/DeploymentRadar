@@ -1,17 +1,20 @@
 {
- "id": "doi-10.1016-j.measurement.2026.124072",
+ "id": "doi-10.1016-j.neucom.2026.135171",
  "kind": "paper",
- "title": "Edge-oriented breath measurement using surface acoustic wave humidity sensing and spiking neural networks for closed-set subject classification",
+ "title": "Event-based image occlusion removal with spiking neural networks and diffusion models",
  "authors": [
-  "Cheng-Zhi Zhang",
-  "Hui-Min Liu",
-  "Ming-Ji Li"
+  "Yu-Han Zhang",
+  "Yuan-Pei Chen",
+  "Jie Zhou",
+  "Wei-Hang Peng",
+  "Xiao-De Liu",
+  "Yu-Fei Guo"
  ],
- "date": "2027-02-01",
- "url": "https://doi.org/10.1016/j.measurement.2026.124072",
- "venue": "Measurement",
+ "date": "2026-12-06",
+ "url": "https://doi.org/10.1016/j.neucom.2026.135171",
+ "venue": "Neurocomputing",
  "ids": {
-  "doi": "10.1016/j.measurement.2026.124072",
+  "doi": "10.1016/j.neucom.2026.135171",
   "arxiv": null,
   "openalex": null
  },
@@ -20,13 +23,13 @@
  "abstract_source": "none",
  "low_confidence": true,
  "tags": {
-  "in_scope": true,
+  "in_scope": false,
   "execution_level": "none",
   "platforms": [],
   "applications": [
    {
-    "name": "breath-based subject classification",
-    "evidence": "closed-set subject classification",
+    "name": "image occlusion removal",
+    "evidence": "Event-based image occlusion removal with spiking neural networks and diffusion models",
     "entity_id": null
    }
   ],
@@ -50,6 +53,6 @@
   "prompt_version": "1",
   "model": "claude-sonnet-5-5",
   "input_mode": "title",
-  "tagged_at": "2026-12-06T10:47:46Z"
+  "tagged_at": "2026-12-06T10:48:17Z"
  }
 }
